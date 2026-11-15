@@ -1,0 +1,1312 @@
+{
+ "codes": [
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7fSwid3JvbmciOnt9LCJ1bml0cyI6WyJkcyIsImN4IiwiaXEiLCJpcyIsImltIl19",
+   "decoded": {
+    "days": {},
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {},
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "name": "空の記録",
+   "stored": {
+    "days": {}
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTEtMTAiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTEtMTEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTEtMTMiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH19LCJ3cm9uZyI6e30sInVuaXRzIjpbImRzIiwiY3giLCJpcSIsImlzIiwiaW0iXX0=",
+   "decoded": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "name": "スタンプ3日",
+   "stored": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTEtMTUiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn19LCJ3cm9uZyI6eyJBeCVDMiVCMiVFMiU4OCU5MjV4JUVGJUJDJThCNiVFRiVCQyU5RDAiOiIyMDI2LTExLTE2IiwiQXglQzIlQjIlRTIlODglOTJ4JUUyJTg4JTkyNiVFRiVCQyU5RDAiOiIyMDI2LTExLTE3In0sInVuaXRzIjpbImVxIiwiZHMiLCJjeCIsImlxIiwiaXMiLCJpbSIsImRmIiwiYXYiLCJxdCIsInZyIiwiY3IiXX0=",
+   "decoded": {
+    "days": {
+     "2026-11-15": {
+      "completed": true,
+      "score": 2
+     }
+    },
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "v": 1,
+    "wrong": {
+     "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2026-11-16",
+     "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0": "2026-11-17"
+    }
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-11-15": {
+      "completed": true,
+      "score": 2
+     }
+    },
+    "ok": true,
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "wrong": {
+     "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2026-11-16",
+     "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0": "2026-11-17"
+    }
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-15": {
+      "completed": true,
+      "score": 2
+     }
+    },
+    "ok": true,
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "wrong": {
+     "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2026-11-16",
+     "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0": "2026-11-17"
+    }
+   },
+   "name": "復習あり・すべての単元",
+   "stored": {
+    "days": {
+     "2026-11-15": {
+      "completed": true,
+      "score": 2
+     }
+    },
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "wrong": {
+     "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2026-11-16",
+     "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0": "2026-11-17"
+    }
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTEtMDEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX19LCJ3cm9uZyI6e30sInVuaXRzIjpbImNyIl19",
+   "decoded": {
+    "days": {
+     "2026-11-01": {
+      "completed": true,
+      "score": 5
+     }
+    },
+    "units": [
+     "cr"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-11-01": {
+      "completed": true,
+      "score": 5
+     }
+    },
+    "ok": true,
+    "units": [
+     "cr"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-01": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "cr"
+    ],
+    "wrong": {}
+   },
+   "name": "単元1つだけ",
+   "stored": {
+    "days": {
+     "2026-11-01": {
+      "completed": true,
+      "score": 5
+     }
+    },
+    "units": [
+     "cr"
+    ],
+    "wrong": {}
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7fSwid3JvbmciOnt9LCJ1bml0cyI6WyJlcSJdfQ==",
+   "decoded": {
+    "days": {},
+    "units": [
+     "eq"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {},
+    "ok": true,
+    "units": [
+     "eq"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "eq"
+    ],
+    "wrong": {}
+   },
+   "name": "知らない単元IDを含む",
+   "stored": {
+    "days": {},
+    "units": [
+     "zz",
+     "eq"
+    ],
+    "wrong": {}
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTEtMTQiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX19LCJ3cm9uZyI6eyJYdW5rbm93biI6IjIwMjYtMTEtMTYiLCJLeCVFRiVCQyU5QTElRUYlQkMlOEMzJUVGJUJDJThDNSVFRiVCQyU4QzclMjAlRUYlQkMlOEYlMjB5JUVGJUJDJTlBMiVFRiVCQyU4QzQlRUYlQkMlOEM0JUVGJUJDJThDNiU3QyVFNSU4NSVCMSVFNSU4OCU4NiVFNiU5NSVBMyVFMyU4MiU5MiVFNiVCMSU4MiVFMyU4MiU4MSVFMyU4MSVBQSVFMyU4MSU5NSVFMyU4MSU4NCI6IjIwMjYtMTEtMjAifSwidW5pdHMiOlsiZHMiLCJjeCIsImlxIiwiaXMiLCJpbSJdfQ==",
+   "decoded": {
+    "days": {
+     "2026-11-14": {
+      "completed": true,
+      "score": 1
+     }
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "v": 1,
+    "wrong": {
+     "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84": "2026-11-20",
+     "Xunknown": "2026-11-16"
+    }
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-11-14": {
+      "completed": true,
+      "score": 1
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {
+     "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84": "2026-11-20",
+     "Xunknown": "2026-11-16"
+    }
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-14": {
+      "completed": true,
+      "score": 1
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {
+     "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84": "2026-11-20",
+     "Xunknown": "2026-11-16"
+    }
+   },
+   "name": "知らない問題IDの復習を含む",
+   "stored": {
+    "days": {
+     "2026-11-14": {
+      "completed": true,
+      "score": 1
+     }
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {
+     "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84": "2026-11-20",
+     "Xunknown": "2026-11-16"
+    }
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTAtMDciOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTAtMDgiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTAtMDkiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTAtMTAiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTAtMTEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTAtMTIiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTAtMTMiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTAtMTQiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTAtMTUiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTAtMTYiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTAtMTciOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTAtMTgiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTAtMTkiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTAtMjAiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTAtMjEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTAtMjIiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTAtMjMiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTAtMjQiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTAtMjUiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTAtMjYiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTAtMjciOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTAtMjgiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTAtMjkiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTAtMzAiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTAtMzEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTEtMDEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTEtMDIiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTEtMDMiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTEtMDQiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTEtMDUiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTEtMDYiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTEtMDciOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTEtMDgiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTEtMDkiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M30sIjIwMjYtMTEtMTAiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NH0sIjIwMjYtMTEtMTEiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6NX0sIjIwMjYtMTEtMTIiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH0sIjIwMjYtMTEtMTMiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MX0sIjIwMjYtMTEtMTQiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6Mn0sIjIwMjYtMTEtMTUiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6M319LCJ3cm9uZyI6e30sInVuaXRzIjpbImRzIiwiY3giLCJpcSIsImlzIiwiaW0iXX0=",
+   "decoded": {
+    "days": {
+     "2026-10-07": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-08": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-09": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-10": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-11": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-12": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-13": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-14": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-15": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-16": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-17": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-18": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-19": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-20": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-21": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-22": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-23": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-24": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-25": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-26": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-27": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-28": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-29": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-30": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-31": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-01": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-02": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-03": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-04": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-05": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-06": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-07": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-08": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-09": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-10": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-14": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-15": {
+      "completed": true,
+      "score": 3
+     }
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-10-07": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-08": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-09": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-10": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-11": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-12": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-13": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-14": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-15": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-16": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-17": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-18": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-19": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-20": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-21": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-22": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-23": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-24": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-25": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-26": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-27": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-28": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-29": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-30": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-31": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-01": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-02": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-03": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-04": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-05": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-06": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-07": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-08": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-09": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-10": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-14": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-15": {
+      "completed": true,
+      "score": 3
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-10-07": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-08": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-09": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-10": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-11": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-12": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-13": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-14": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-15": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-16": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-17": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-18": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-19": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-20": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-21": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-22": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-23": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-24": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-25": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-26": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-27": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-28": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-29": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-30": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-31": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-01": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-02": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-03": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-04": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-05": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-06": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-07": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-08": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-09": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-14": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-15": {
+      "completed": true,
+      "score": 3
+     }
+    },
+    "ok": true,
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   },
+   "name": "40日連続・今日の問題セットあり",
+   "stored": {
+    "days": {
+     "2026-10-07": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-08": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-09": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-10": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-11": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-12": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-13": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-14": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-15": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-16": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-17": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-18": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-19": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-20": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-21": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-22": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-23": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-24": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-25": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-10-26": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-10-27": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-10-28": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-10-29": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-10-30": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-10-31": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-01": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-02": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-03": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-04": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-05": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-06": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-07": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-08": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-09": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-10": {
+      "completed": true,
+      "score": 4
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 1
+     },
+     "2026-11-14": {
+      "completed": true,
+      "score": 2
+     },
+     "2026-11-15": {
+      "completed": true,
+      "score": 3
+     }
+    },
+    "set": {
+     "d": "2026-11-16",
+     "ids": [
+      "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+     ],
+     "u": "x"
+    },
+    "units": [
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im"
+    ],
+    "wrong": {}
+   }
+  },
+  {
+   "code": "eyJ2IjoxLCJkYXlzIjp7IjIwMjYtMTEtMTIiOnsiY29tcGxldGVkIjp0cnVlLCJzY29yZSI6MH19LCJ3cm9uZyI6e30sInVuaXRzIjpbImVxIiwiZHMiLCJjeCIsImlxIiwiaXMiLCJpbSIsImRmIiwiYXYiLCJxdCIsInZyIiwiY3IiXX0=",
+   "decoded": {
+    "days": {
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     }
+    },
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "v": 1,
+    "wrong": {}
+   },
+   "importedIntoEmpty": {
+    "days": {
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     }
+    },
+    "ok": true,
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "wrong": {}
+   },
+   "importedIntoStamps3": {
+    "days": {
+     "2026-11-10": {
+      "completed": true,
+      "score": 5
+     },
+     "2026-11-11": {
+      "completed": true,
+      "score": 3
+     },
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     },
+     "2026-11-13": {
+      "completed": true,
+      "score": 4
+     }
+    },
+    "ok": true,
+    "units": [
+     "eq",
+     "ds",
+     "cx",
+     "iq",
+     "is",
+     "im",
+     "df",
+     "av",
+     "qt",
+     "vr",
+     "cr"
+    ],
+    "wrong": {}
+   },
+   "name": "単元が空",
+   "stored": {
+    "days": {
+     "2026-11-12": {
+      "completed": true,
+      "score": 0
+     }
+    },
+    "units": [],
+    "wrong": {}
+   }
+  }
+ ],
+ "invalid": [
+  {
+   "code": "",
+   "days": {},
+   "ok": false
+  },
+  {
+   "code": "abc",
+   "days": {},
+   "ok": false
+  },
+  {
+   "code": "e30=",
+   "days": {},
+   "ok": false
+  },
+  {
+   "code": "eyJ2IjoxfQ==",
+   "days": {},
+   "ok": false
+  }
+ ]
+}

@@ -1,0 +1,10722 @@
+[
+ {
+  "id": "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2，x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2 ，3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2，3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1，3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，−2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−2，x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 2，3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −2，3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−1，−3"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−3，x＝−1"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 3，−1"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −3，−1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−4，−1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，−1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−2"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3，−1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，＋1"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，−3"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−3，x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 3，3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −3，3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−4，3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3，3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%924x%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4，0"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0，x＝4"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0 ，4"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0，4 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1，4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9，4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，5"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0，4"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1＋√2，1−√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝1±√2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1 ±√2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 1±√2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0±√2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1±√2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B1%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−2±√3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−2＋√3，−2−√3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−2±√3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 2±√3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −2±√3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3±√3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1±√3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2±√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2＋√2，2−√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2±√2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2 ±√2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2±√2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3±√2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1±√2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2±√3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2±√2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ax%C2%B2%EF%BC%8B3x%EF%BC%8B1%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−3±√5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": " −3±√5 "
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "denominator": "−2",
+     "numerator": "3±√5"
+    },
+    "kind": "書き換え:符号を分母へ",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "−3±√5",
+     "numerator": "2"
+    },
+    "kind": "間違い:分子と分母",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−4±√5"
+    },
+    "kind": "間違い:分子の数字",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "3",
+     "numerator": "−3±√5"
+    },
+    "kind": "間違い:分母の数字",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−2±√5"
+    },
+    "kind": "間違い:分子の数字(1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "3±√5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−1±√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "1",
+     "numerator": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "f"
+ },
+ {
+  "id": "Ax%C2%B2%EF%BC%8Bx%E2%88%921%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−1±√5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": " −1±√5 "
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "denominator": "−2",
+     "numerator": "1±√5"
+    },
+    "kind": "書き換え:符号を分母へ",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "−1±√5",
+     "numerator": "2"
+    },
+    "kind": "間違い:分子と分母",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−2±√5"
+    },
+    "kind": "間違い:分子の数字",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "3",
+     "numerator": "−1±√5"
+    },
+    "kind": "間違い:分母の数字",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−0±√5"
+    },
+    "kind": "間違い:分子の数字(1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "1±√5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "2",
+     "numerator": "−3±√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "denominator": "1",
+     "numerator": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "f"
+ },
+ {
+  "id": "Ax%EF%BC%9D(%E2%88%92b%C2%B1%E2%88%9A%7B%E2%96%A1%7D)%2F2a%7C2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E8%A7%A3%E3%81%AE%E5%85%AC%E5%BC%8F%E3%81%A7%E3%81%99%E3%80%82%E2%96%A1%E3%81%AB%E5%85%A5%E3%82%8B%E5%BC%8F%E3%82%92%E7%AD%94%E3%81%88%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝b²−4ac"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "b ²−4ac"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " b²−4ac "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "b²−5ac"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−3ac"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−b²−4ac"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²＋4ac"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，−1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0，4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−16"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−16°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 16"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −16 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−26"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−06"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−17"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝1"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝25"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "25°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 25 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "26"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−25"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−7"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−7°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 7"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −7 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−8"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−6"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%EF%BC%8Bx%E2%88%921%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝16"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "16°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 6"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 16 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "26"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "06"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "17"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝1"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Bax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%7C%E3%81%93%E3%81%AE2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E5%88%A4%E5%88%A5%E5%BC%8F%20D%20%E3%82%92%20a%EF%BC%8Cb%EF%BC%8Cc%20%E3%81%A7%E8%A1%A8%E3%81%97%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "b²−4ac"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝b²−4ac"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "b ²−4ac"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " b²−4ac "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "b²−5ac"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²−3ac"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−b²−4ac"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "b²＋4ac"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−7"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2，x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2 ，3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2，3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1，3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3，−1"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−1，x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 1，3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −1，3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0，3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1，3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2，−2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−2，x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 2，2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −2，2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3，2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0，−2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−2，x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 2，0"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −2，0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3，0"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，0"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，1"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−1，2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2，−1"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−1，x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 1，2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −1，2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0，2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1，2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝1"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1，3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2，0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＜x，x＜1"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1＞x，x＞3"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＜1，3＜x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＜1，3＜x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＜2，3＜x"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜0，3＜x"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，4＜x"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x＜1，3＜x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＞x＞1"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1 ＜x＜3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 1＜x＜3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1＜x＜3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D(x%EF%BC%8B2)(x%E2%88%924)%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4≧x≧−2"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 2≦x≦4"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −2≦x≦4 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦x≦4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦5"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2≦x≦4"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5≦x，x≦−1"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−1≧x，x≧5"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ≦−1，5≦x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x≦−1，5≦x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x≦−2，5≦x"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−0，5≦x"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，6≦x"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x≦−1，5≦x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦＋1，5≦x"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx(x%E2%88%922)%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2＞x＞0"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0 ＜x＜2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0＜x＜2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1＜x＜2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9＜x＜2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0＜x＜2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＞x＞2"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2 ＜x＜3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2＜x＜3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＜x＜3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2＜x＜4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2＜x＜3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＜−2，3＜x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＜x，x＜−2"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−2＞x，x＞3"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＜−2，3＜x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＜−2，3＜x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＜−3，3＜x"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−1，3＜x"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜−2，4＜x"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x＜−2，3＜x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜＋2，3＜x"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx%C2%B2%E2%88%929%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−3≦x≦3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3≧x≧−3"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 3≦x≦3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −3≦x≦3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−4≦x≦3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3≦x≦4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3≦x≦3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx%C2%B2%E2%88%924x%E2%89%A70",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x≦0，4≦x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4≦x，x≦0"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0≧x，x≧4"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ≦0，4≦x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x≦0，4≦x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x≦1，4≦x"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦9，4≦x"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦0，5≦x"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x≦0，4≦x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−3＜x＜1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1＞x＞−3"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 3＜x＜1"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −3＜x＜1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−4＜x＜1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2＜x＜1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3＜x＜2"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3＜x＜1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D%E2%88%92x%C2%B2%EF%BC%8B4x%E2%88%923%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3＞x＞1"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1 ＜x＜3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 1＜x＜3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2＜x＜3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜4"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1＜x＜3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x≦−1，2≦x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2≦x，x≦−1"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−1≧x，x≧2"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ≦−1，2≦x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x≦−1，2≦x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x≦−2，2≦x"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−0，2≦x"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，3≦x"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x≦−1，2≦x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦＋1，2≦x"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜1，3＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1＜x＜3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2≦x≦4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦−1，5≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0＜x＜2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2 以外のすべての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2以外のすべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1以外のすべての実数"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2以外のすべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "E(x%E2%88%922)%C2%B2%E2%89%A70",
+  "inputs": [
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "す べての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " すべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−すべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "E(x%E2%88%922)%C2%B2%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "解 なし"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 解なし "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−解なし"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "E(x%E2%88%922)%C2%B2%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＝2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＝2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x＝2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3 以外のすべての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 3以外のすべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4以外のすべての実数"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3以外のすべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＝−2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＝−2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−x＝−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝＋2"
+    },
+    "kind": "間違い:途中の符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%EF%BC%8B1%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "す べての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " すべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−すべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "解 なし"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 解なし "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−解なし"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+  "inputs": [
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "す べての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " すべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−すべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Ex%C2%B2%E2%88%922x%EF%BC%8B5%E2%89%A60",
+  "inputs": [
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "解 なし"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 解なし "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−解なし"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝−2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "β＜x，x＜α"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "α＞x，x＞β"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＜α，β＜x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＜α，β＜x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−x＜α，β＜x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "β＞x＞α"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "α ＜x＜β"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " α＜x＜β "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−α＜x＜β"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "β≦x，x≦α"
+    },
+    "kind": "書き換え:「，」の入れかえ",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "α≧x，x≧β"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ≦α，β≦x"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x≦α，β≦x "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−x≦α，β≦x"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "β≧x≧α"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "α ≦x≦β"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " α≦x≦β "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−α≦x≦β"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "α 以外のすべての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " α以外のすべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−α以外のすべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "す べての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " すべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−すべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "解 なし"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 解なし "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−解なし"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "x＝α"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x ＝α"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " x＝α "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−x＝α"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "すべての実数"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "す べての実数"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " すべての実数 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−すべての実数"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "解なし"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "解 なし"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 解なし "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−解なし"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x＜α，β＜x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α＜x＜β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "x≦α，β≦x"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α≦x≦β"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "α以外のすべての実数"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝15"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "15°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 15 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "05"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−15"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G0%E4%BB%A5%E4%B8%8A5%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2.5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2.5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2 .5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2.5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3.5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1.5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.6"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2.5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝25"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "25°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 25 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "26"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−25"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G150%E4%BB%A5%E4%B8%8A160%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝155"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "155°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 55"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 155 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "255"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "055"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "156"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−155"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G%E5%BA%A6%E6%95%B0%205%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2020%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0.25"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0.25°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0 .25"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0.25 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1.25"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9.25"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.26"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.25"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0.16"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0.16"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0.16°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0 .16"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0.16 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1.16"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9.16"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.17"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.16"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "G%E5%BA%A6%E6%95%B0%203%EF%BC%8C5%EF%BC%8C8%7C%E5%BA%A6%E6%95%B0%E3%81%8C%E4%B8%8A%E3%81%AE%E9%A0%86%E3%81%AE%E3%81%A8%E3%81%8D%E3%80%813%E7%95%AA%E7%9B%AE%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%BE%E3%81%A7%E3%81%AE%E7%B4%AF%E7%A9%8D%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "16"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝16"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "16°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 6"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 16 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "26"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "06"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "17"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−16"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "155"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H3%EF%BC%8C5%EF%BC%8C7%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H10%EF%BC%8C20%EF%BC%8C30%EF%BC%8C40%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝25"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "25°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 25 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "15"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "26"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−25"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝9"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 9 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−9"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝8"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "8°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 8 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−8"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C9%EF%BC%8C10%EF%BC%8C12%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "6.5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝6.5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6.5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6 .5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 6.5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "7.5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5.5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6.6"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−6.5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H5%EF%BC%8C1%EF%BC%8C9%EF%BC%8C3%EF%BC%8C7%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "H1%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%EF%BC%8C6%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝4"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 4 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−4"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝12"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "12°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 12 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "22"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "02"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "13"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−12"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝11"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "11°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 1"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 11 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "21"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "01"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−11"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC2%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝9"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 9 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−9"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝4"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 4 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−4"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝12"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "12°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1 2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 12 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "22"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "02"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "13"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−12"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝8"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "8°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 8 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−8"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "35"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝35"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "35°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 35 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "45"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "25"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "36"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−35"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝8"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "8°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 8 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−8"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "40"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝40"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "40°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4 0"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 40 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "50"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "30"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "41"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−40"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "12"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "11"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%208%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%202%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 3"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝8"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "8°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 8 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "7"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−8"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C5%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝4"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 4 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−4"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝9"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "9°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 9 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−9"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J%E5%88%86%E6%95%A3%209%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C5%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "√5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝√5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "√5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√ 5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " √5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "√6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−√5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝√2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "√2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√ 2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " √2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "√3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "√1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−√2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "J3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2√2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2√2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2√2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2 √2"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 2√2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3√2"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1√2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2√3"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2√2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1≧r≧−1"
+    },
+    "kind": "書き換え:不等式の向き",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "− 1≦r≦1"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −1≦r≦1 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−2≦r≦1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0≦r≦1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦2"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1≦r≦1"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%206%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0.6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0.6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0 .6"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0.6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1.6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9.6"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.7"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−0.5"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−0.5°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 0.5"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −0.5 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−1.5"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−9.5"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.5"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%2012%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0.8"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0.8°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0 .8"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0.8 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1.8"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9.8"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.9"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.8"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝−0.6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−0.6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "− 0.6"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " −0.6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "−1.6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−9.6"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.7"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%200%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%203%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 0 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝0.6"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "0.6°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0 .6"
+    },
+    "kind": "書き換え:空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": " 0.6 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "1.6"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "9.6"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.7"
+    },
+    "kind": "間違い:数字(おわり)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝2"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "2°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 2 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "1"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−2"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ },
+ {
+  "id": "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+  "inputs": [
+   {
+    "input": {
+     "answer": "3"
+    },
+    "kind": "正解",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "x＝3"
+    },
+    "kind": "書き換え:x＝を付ける",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "3°"
+    },
+    "kind": "書き換え:°を付ける",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": " 3 "
+    },
+    "kind": "書き換え:前後に空白",
+    "ok": true
+   },
+   {
+    "input": {
+     "answer": "4"
+    },
+    "kind": "間違い:数字(はじめ)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "2"
+    },
+    "kind": "間違い:数字(はじめを1減らす)",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−3"
+    },
+    "kind": "間違い:符号",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−1≦r≦1"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.5"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "0.8"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   },
+   {
+    "input": {
+     "answer": "−0.6"
+    },
+    "kind": "間違い:ほかの問題",
+    "ok": false
+   }
+  ],
+  "m": "n"
+ }
+]

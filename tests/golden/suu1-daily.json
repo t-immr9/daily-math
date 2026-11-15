@@ -1,0 +1,2612 @@
+[
+ {
+  "date": "2026-11-16",
+  "ids": [
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-27",
+  "ids": [
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-08",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Dx(x%E2%88%922)%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-19",
+  "ids": [
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9C0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-30",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%922x%EF%BC%8B5%E2%89%A60",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-10",
+  "ids": [
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-21",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%929%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-01",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-12",
+  "ids": [
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9C0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-23",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%924x%E2%89%A70",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-06",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%924x%E2%89%A70",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-17",
+  "ids": [
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9C0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-28",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-08",
+  "ids": [
+   "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-19",
+  "ids": [
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-30",
+  "ids": [
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-11",
+  "ids": [
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-22",
+  "ids": [
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-02",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9C0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-13",
+  "ids": [
+   "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-24",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8Bx%E2%88%921%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-05",
+  "ids": [
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-16",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-27",
+  "ids": [
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "Bax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%7C%E3%81%93%E3%81%AE2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E5%88%A4%E5%88%A5%E5%BC%8F%20D%20%E3%82%92%20a%EF%BC%8Cb%EF%BC%8Cc%20%E3%81%A7%E8%A1%A8%E3%81%97%E3%81%AA%E3%81%95%E3%81%84",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-07",
+  "ids": [
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-18",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx(x%E2%88%922)%EF%BC%9C0",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-29",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-09",
+  "ids": [
+   "Ex%C2%B2%E2%88%922x%EF%BC%8B5%E2%89%A60",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-20",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-10-01",
+  "ids": [
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%EF%BC%8B2)(x%E2%88%924)%E2%89%A60"
+  ],
+  "scenario": "最初の設定(on の単元)",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-16",
+  "ids": [
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "G0%E4%BB%A5%E4%B8%8A5%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-27",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-08",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%206%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-19",
+  "ids": [
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C5%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-30",
+  "ids": [
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-10",
+  "ids": [
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-21",
+  "ids": [
+   "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-01",
+  "ids": [
+   "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "H3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-12",
+  "ids": [
+   "J1%EF%BC%8C5%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-23",
+  "ids": [
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%924x%E2%89%A70",
+   "Ax%C2%B2%EF%BC%8Bx%E2%88%921%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-06",
+  "ids": [
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-17",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-28",
+  "ids": [
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C1%EF%BC%8C9%EF%BC%8C3%EF%BC%8C7%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G150%E4%BB%A5%E4%B8%8A160%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-08",
+  "ids": [
+   "Ax%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-19",
+  "ids": [
+   "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-30",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%208%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%EF%BC%8C6%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-11",
+  "ids": [
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-22",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-02",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9C0"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-13",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "H2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0",
+   "J4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-24",
+  "ids": [
+   "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+   "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G0%E4%BB%A5%E4%B8%8A5%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-05",
+  "ids": [
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C9%EF%BC%8C10%EF%BC%8C12%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-16",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C1%EF%BC%8C9%EF%BC%8C3%EF%BC%8C7%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0",
+   "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-27",
+  "ids": [
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "Bax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%7C%E3%81%93%E3%81%AE2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E5%88%A4%E5%88%A5%E5%BC%8F%20D%20%E3%82%92%20a%EF%BC%8Cb%EF%BC%8Cc%20%E3%81%A7%E8%A1%A8%E3%81%97%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-07",
+  "ids": [
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-18",
+  "ids": [
+   "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-29",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "J2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-09",
+  "ids": [
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%E2%88%922x%EF%BC%8B5%E2%89%A60",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%200%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%203%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-20",
+  "ids": [
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%202%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+   "H3%EF%BC%8C5%EF%BC%8C7%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-10-01",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0"
+  ],
+  "scenario": "すべての単元",
+  "units": [
+   "eq",
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-16",
+  "ids": [
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G0%E4%BB%A5%E4%B8%8A5%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B3x%EF%BC%8B1%EF%BC%9D0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-27",
+  "ids": [
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-08",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%206%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%EF%BC%9D(%E2%88%92b%C2%B1%E2%88%9A%7B%E2%96%A1%7D)%2F2a%7C2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E8%A7%A3%E3%81%AE%E5%85%AC%E5%BC%8F%E3%81%A7%E3%81%99%E3%80%82%E2%96%A1%E3%81%AB%E5%85%A5%E3%82%8B%E5%BC%8F%E3%82%92%E7%AD%94%E3%81%88%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-19",
+  "ids": [
+   "G150%E4%BB%A5%E4%B8%8A160%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-12-30",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%EF%BC%9D(%E2%88%92b%C2%B1%E2%88%9A%7B%E2%96%A1%7D)%2F2a%7C2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E8%A7%A3%E3%81%AE%E5%85%AC%E5%BC%8F%E3%81%A7%E3%81%99%E3%80%82%E2%96%A1%E3%81%AB%E5%85%A5%E3%82%8B%E5%BC%8F%E3%82%92%E7%AD%94%E3%81%88%E3%81%AA%E3%81%95%E3%81%84",
+   "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-10",
+  "ids": [
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-01-21",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "H1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C9%EF%BC%8C10%EF%BC%8C12%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%206%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C5%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-01",
+  "ids": [
+   "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G150%E4%BB%A5%E4%B8%8A160%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%9D0"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-12",
+  "ids": [
+   "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "I3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-02-23",
+  "ids": [
+   "J4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-06",
+  "ids": [
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%928%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%204%20%E3%81%A8%204%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%208%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%92x%E2%88%926%EF%BC%9D0",
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-17",
+  "ids": [
+   "K%E5%85%B1%E5%88%86%E6%95%A3%200%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%203%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C1%EF%BC%8C9%EF%BC%8C3%EF%BC%8C7%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-03-28",
+  "ids": [
+   "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G150%E4%BB%A5%E4%B8%8A160%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C1%EF%BC%8C9%EF%BC%8C3%EF%BC%8C7%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%2012%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-08",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-19",
+  "ids": [
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-04-30",
+  "ids": [
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%208%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%EF%BC%9D(%E2%88%92b%C2%B1%E2%88%9A%7B%E2%96%A1%7D)%2F2a%7C2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E8%A7%A3%E3%81%AE%E5%85%AC%E5%BC%8F%E3%81%A7%E3%81%99%E3%80%82%E2%96%A1%E3%81%AB%E5%85%A5%E3%82%8B%E5%BC%8F%E3%82%92%E7%AD%94%E3%81%88%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%200%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%202%20%E3%81%A8%203%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%EF%BC%8C6%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-11",
+  "ids": [
+   "G%E5%BA%A6%E6%95%B0%205%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2020%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B3%EF%BC%9D0",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%20%E2%88%929%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-05-22",
+  "ids": [
+   "H5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-02",
+  "ids": [
+   "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J2%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H3%EF%BC%8C5%EF%BC%8C7%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-13",
+  "ids": [
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J4%EF%BC%8C4%EF%BC%8C4%EF%BC%8C4%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-06-24",
+  "ids": [
+   "G0%E4%BB%A5%E4%B8%8A5%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+   "IQ%E2%82%81%EF%BC%9D10%EF%BC%8CQ%E2%82%83%EF%BC%9D20%7C%E4%B8%8A%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H3%EF%BC%8C5%EF%BC%8C7%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-05",
+  "ids": [
+   "H1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C9%EF%BC%8C10%EF%BC%8C12%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Jx%C2%B2%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%2030%EF%BC%8Cx%E3%81%AE%E5%B9%B3%E5%9D%87%E5%80%A4%205%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-16",
+  "ids": [
+   "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%202%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%2012%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%203%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-07-27",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC1%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%204%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2025%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B3x%EF%BC%8B1%EF%BC%9D0",
+   "H2%EF%BC%8C3%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%7C%E6%9C%80%E9%A0%BB%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E5%85%B1%E5%88%86%E6%95%A3%203%EF%BC%8C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%201%20%E3%81%A8%205%7C%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-07",
+  "ids": [
+   "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AC%AC3%E5%9B%9B%E5%88%86%E4%BD%8D%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G10%E4%BB%A5%E4%B8%8A20%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%EF%BC%8B4x%EF%BC%8B1%EF%BC%9D0"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-18",
+  "ids": [
+   "Ax%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "J2%EF%BC%8C8%7C%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%EF%BC%8C15%7C%E5%9B%9B%E5%88%86%E4%BD%8D%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "K%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B0%20r%7Cr%20%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%86%E3%82%8B%E5%80%A4%E3%81%AE%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H4%EF%BC%8C6%EF%BC%8C6%EF%BC%8C8%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-08-29",
+  "ids": [
+   "G%E5%BA%A6%E6%95%B0%205%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2020%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "I3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H5%EF%BC%8C7%EF%BC%8C9%EF%BC%8C11%EF%BC%8C13%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Kx%EF%BC%9A1%EF%BC%8C3%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%924x%EF%BC%9D0"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-09",
+  "ids": [
+   "I1%EF%BC%8C3%EF%BC%8C4%EF%BC%8C6%EF%BC%8C8%EF%BC%8C9%EF%BC%8C12%7C%E7%AF%84%E5%9B%B2%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J1%EF%BC%8C5%7C%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Ax%C2%B2%E2%88%929%EF%BC%9D0",
+   "G20%E4%BB%A5%E4%B8%8A30%E6%9C%AA%E6%BA%80%7C%E3%81%93%E3%81%AE%E9%9A%8E%E7%B4%9A%E3%81%AE%E9%9A%8E%E7%B4%9A%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H1%EF%BC%8C2%EF%BC%8C3%EF%BC%8C4%EF%BC%8C5%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-09-20",
+  "ids": [
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "Kx%EF%BC%9A1%EF%BC%8C3%EF%BC%8C5%EF%BC%8C7%20%EF%BC%8F%20y%EF%BC%9A2%EF%BC%8C4%EF%BC%8C4%EF%BC%8C6%7C%E5%85%B1%E5%88%86%E6%95%A3%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%205%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2020%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%202%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H3%EF%BC%8C5%EF%BC%8C7%7C%E5%B9%B3%E5%9D%87%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2027-10-01",
+  "ids": [
+   "Ax%C2%B2%E2%88%924x%EF%BC%8B2%EF%BC%9D0",
+   "IQ%E2%82%81%EF%BC%9D20%EF%BC%8CQ%E2%82%83%EF%BC%9D28%7C%E4%B8%8B%E5%81%B4%E3%81%AE%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E5%9F%BA%E6%BA%96%E3%81%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "G%E5%BA%A6%E6%95%B0%205%EF%BC%8C%E5%BA%A6%E6%95%B0%E3%81%AE%E5%90%88%E8%A8%88%2020%7C%E7%9B%B8%E5%AF%BE%E5%BA%A6%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "H3%EF%BC%8C7%EF%BC%8C8%EF%BC%8C12%EF%BC%8C15%7C%E4%B8%AD%E5%A4%AE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "J%E5%B9%B3%E5%9D%87%E5%80%A4%205%EF%BC%8C%E5%80%A4%208%7C%E5%81%8F%E5%B7%AE%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初は off の単元だけ",
+  "units": [
+   "eq",
+   "df",
+   "av",
+   "qt",
+   "vr",
+   "cr"
+  ],
+  "wrong": {}
+ },
+ {
+  "date": "2026-11-16",
+  "ids": [
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "ids": [
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "ids": [
+   "Dx(x%E2%88%922)%EF%BC%9C0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "ids": [
+   "Dx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9C0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-01-10",
+  "ids": [
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-01-21",
+  "ids": [
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-02-01",
+  "ids": [
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%922x%E2%88%923",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-02-12",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924x%EF%BC%8B4%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-02-23",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Ex%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9E0",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-03-06",
+  "ids": [
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-03-17",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-03-28",
+  "ids": [
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9C0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-04-08",
+  "ids": [
+   "E(x%E2%88%922)%C2%B2%E2%89%A70",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%EF%BC%8B2x%EF%BC%8B3%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "B3x%C2%B2%E2%88%922x%E2%88%921%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-04-19",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9C0",
+   "Dx%C2%B2%E2%88%92x%E2%88%926%EF%BC%9E0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-04-30",
+  "ids": [
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60",
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-05-11",
+  "ids": [
+   "Cy%EF%BC%9D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-05-22",
+  "ids": [
+   "D(x%EF%BC%8B1)(x%E2%88%925)%E2%89%A70",
+   "Ex%C2%B2%EF%BC%8B1%EF%BC%9E0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-06-02",
+  "ids": [
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9C0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-06-13",
+  "ids": [
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A60%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Dx%C2%B2%EF%BC%8B2x%E2%88%923%EF%BC%9C0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-06-24",
+  "ids": [
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Bx%C2%B2%EF%BC%8Bx%E2%88%921%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-07-05",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%926x%EF%BC%8B9",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-07-16",
+  "ids": [
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-07-27",
+  "ids": [
+   "Bax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%7C%E3%81%93%E3%81%AE2%E6%AC%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E5%88%A4%E5%88%A5%E5%BC%8F%20D%20%E3%82%92%20a%EF%BC%8Cb%EF%BC%8Cc%20%E3%81%A7%E8%A1%A8%E3%81%97%E3%81%AA%E3%81%95%E3%81%84",
+   "E(x%E2%88%922)%C2%B2%E2%89%A60",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-08-07",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "D%E2%88%92x%C2%B2%EF%BC%8Bx%EF%BC%8B2%E2%89%A60",
+   "E(x%E2%88%922)%C2%B2%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-08-18",
+  "ids": [
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%923x%E2%88%921%7C%E6%94%BE%E7%89%A9%E7%B7%9A%E3%81%A8%20x%20%E8%BB%B8%E3%81%AE%E5%85%B1%E6%9C%89%E7%82%B9%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B4x%EF%BC%8B4%E2%89%A60"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-08-29",
+  "ids": [
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%82%92%E3%82%82%E3%81%9F%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "B2x%C2%B2%EF%BC%8Bx%EF%BC%8B1%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "D(x%E2%88%921)(x%E2%88%923)%EF%BC%9E0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-09-09",
+  "ids": [
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%925x%EF%BC%8B6",
+   "Dx%C2%B2%E2%88%929%E2%89%A60",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%E2%89%A70%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-09-20",
+  "ids": [
+   "Bx%C2%B2%EF%BC%8B3x%E2%88%924%EF%BC%9D0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9C0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E9%87%8D%E8%A7%A3%20%CE%B1%20%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Cy%EF%BC%9Dx%C2%B2%E2%88%924"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ },
+ {
+  "date": "2027-10-01",
+  "ids": [
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0",
+   "Bx%C2%B2%E2%88%926x%EF%BC%8B9%EF%BC%9D0%7C%E5%AE%9F%E6%95%B0%E8%A7%A3%E3%81%AE%E5%80%8B%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%81%AA%E3%81%95%E3%81%84",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0",
+   "Ex%C2%B2%EF%BC%8B2x%EF%BC%8B3%EF%BC%9E0",
+   "Fax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9E0%7Ca%EF%BC%9E0%20%E3%81%A7%E3%80%81ax%C2%B2%EF%BC%8Bbx%EF%BC%8Bc%EF%BC%9D0%20%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B2%E3%81%A4%E3%81%AE%E5%AE%9F%E6%95%B0%E8%A7%A3%20%CE%B1%EF%BC%8C%CE%B2(%CE%B1%EF%BC%9C%CE%B2)%E3%82%92%E3%82%82%E3%81%A4%E3%81%A8%E3%81%8D%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F%E3%82%92%E8%A7%A3%E3%81%8D%E3%81%AA%E3%81%95%E3%81%84"
+  ],
+  "scenario": "最初の設定+復習の問題3つ",
+  "units": [
+   "ds",
+   "cx",
+   "iq",
+   "is",
+   "im"
+  ],
+  "wrong": {
+   "Bx%C2%B2%E2%88%924x%EF%BC%8B4%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%E2%88%925x%EF%BC%8B6%EF%BC%9D0": "2000-01-01",
+   "Bx%C2%B2%EF%BC%8B2x%EF%BC%8B5%EF%BC%9D0": "2000-01-01"
+  }
+ }
+]
