@@ -237,14 +237,30 @@ function canon(v) {
     .replace(/[＋+]/g, '+').replace(/[−–—-]/g, '-').replace(/\^2/g, '²')
     .replace(/(\d+)\/(\d+)π/g, (_, n, d) => (n === '1' ? 'π' : n + 'π') + '/' + d));
 }
-// 「x＝2」のように、付けても付けなくても正解にする文字(問題で値を聞いている文字)
+// 「x＝2」のように、付けても付けなくても正解にできる文字。外してよいのは、その文字の値を聞いている問題だけ
 const VARS = ['x', 'd', 'r', 'θ'];
-// 答えの比較(3科目共通): 「，」区切りの順序、不等式の向き(x＞3 と 3＜x)、「x＝」の有無、「°」の有無を問わない
-function canonAns(v) {
-  let s = (v || '').replace(/\s/g, '').replace(/°/g, '');
+// 問題ごとに、「°」と「x＝」などを外して比べてよいかを決める(先生と決めた)
+//   °  : 答えが角度の問題だけ(正解の表示に ° が付く、または指示に「° は入力しなくてよい」がある)
+//   x＝ : その文字の値を聞いている問題だけ
+//         (正解に「x＝」などが含まれる / 「x の値」「x を求め」「x 座標」「を d とします」「r のとりうる」などのことばがある /
+//          その文字を含む方程式・不等式を「解きなさい」)
+function looseOf(q) {
+  const text = (q.q || '') + '|' + (q.i || '');
+  const deg = /°/.test(q.x || '') || /°\s*は入力しなくてよい/.test(q.i || '');
+  const asks = v => (q.a || []).some(a => a.includes(v + '＝')) ||
+    new RegExp(`${v} ?(の値|を求め|座標|のとりうる)|を ?${v} ?とします|，${v}( |$)`).test(text) ||
+    (/解きなさい/.test(q.i || '') && (q.q || '').includes(v));
+  return { deg, vars: VARS.filter(asks) };
+}
+// 答えの比較(3科目共通): 「，」区切りの順序、不等式の向き(x＞3 と 3＜x)を問わない。
+// loose(looseOf の結果)があれば、角度の問題は「°」の有無、値を聞いている文字は「x＝」の有無も問わない
+function canonAns(v, loose) {
+  loose = loose || { deg: false, vars: [] };
+  let s = (v || '').replace(/\s/g, '');
+  if (loose.deg) s = s.replace(/°/g, '');
   s = s.replace(/＜/g, '<').replace(/＞/g, '>').replace(/≤/g, '≦').replace(/≥/g, '≧').replace(/＝/g, '=').replace(/[，,、]/g, ',');
   const R = /(<|>|≦|≧|=)/;
-  const isVar = z => VARS.includes(z);
+  const isVar = z => loose.vars.includes(z);
   const part = p => {
     const m = /^(.+)以外のすべての実数$/.exec(p);
     if (m) return canon(m[1]) + '以外のすべての実数';
@@ -838,7 +854,7 @@ function check() {
   if (q.m === 'f') ok = q.f.some(([n, d]) => canon(raw.numerator) === canon(n) && canon(raw.denominator) === canon(d));
   else if (q.m === 's') ok = q.a.map(canon).includes(canon(fullRaw()));
   else if (q.exact) ok = q.a.includes(raw.answer.replace(/\s/g, ''));                 // 並び順まで完全一致
-  else ok = q.a.map(canonAns).includes(canonAns(raw.answer));
+  else { const L = looseOf(q); ok = q.a.map(a => canonAns(a, L)).includes(canonAns(raw.answer, L)); }
   // まちがえた問題は、明日以降の復習に回す
   if (ok) delete P.wrong[q.id]; else P.wrong[q.id] = dayKey(1);
   setStore(JSON.stringify(P));

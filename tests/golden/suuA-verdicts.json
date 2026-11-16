@@ -21,7 +21,7 @@
      "answer": "x＝50"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -125,7 +125,7 @@
      "answer": "x＝65"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -222,7 +222,7 @@
      "answer": "x＝38"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -326,7 +326,7 @@
      "answer": "x＝70"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -430,7 +430,7 @@
      "answer": "x＝42"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -534,7 +534,7 @@
      "answer": "x＝75"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -631,7 +631,7 @@
      "answer": "x＝90"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -735,7 +735,7 @@
      "answer": "x＝25"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -832,7 +832,7 @@
      "answer": "x＝50"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -929,7 +929,7 @@
      "answer": "x＝65"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1026,7 +1026,7 @@
      "answer": "x＝70"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1130,7 +1130,7 @@
      "answer": "x＝72"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1227,14 +1227,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1296,14 +1296,14 @@
      "answer": "x＝2"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "2°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1372,14 +1372,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1434,14 +1434,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1496,14 +1496,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1579,14 +1579,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1648,14 +1648,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1738,14 +1738,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1821,14 +1821,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -1911,14 +1911,14 @@
      "answer": "x＝3"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2001,14 +2001,14 @@
      "answer": "x＝3√2"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3√2°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2105,14 +2105,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2209,14 +2209,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2285,14 +2285,14 @@
      "answer": "x＝9"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "9°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2361,14 +2361,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2451,14 +2451,14 @@
      "answer": "x＝2"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "2°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2811,14 +2811,14 @@
      "answer": "x＝11"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "11°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -2915,14 +2915,14 @@
      "answer": "x＝3"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3095,14 +3095,14 @@
      "answer": "x＝17"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "17°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3199,14 +3199,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3289,14 +3289,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3372,14 +3372,14 @@
      "answer": "x＝3"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3448,14 +3448,14 @@
      "answer": "x＝2"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "2°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3531,14 +3531,14 @@
      "answer": "x＝1"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "1°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3607,14 +3607,14 @@
      "answer": "x＝0"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "0°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3690,14 +3690,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3773,14 +3773,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3856,14 +3856,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -3953,14 +3953,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4036,14 +4036,14 @@
      "answer": "x＝√91"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "√91°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4147,7 +4147,7 @@
      "answer": "x＝DC，x＝EF，x＝HG"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4230,7 +4230,7 @@
      "answer": "x＝BF，x＝CG，x＝DH"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4313,7 +4313,7 @@
      "answer": "x＝AD，x＝EH，x＝FG"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4396,7 +4396,7 @@
      "answer": "x＝CG，x＝DH，x＝EH，x＝FG"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4479,7 +4479,7 @@
      "answer": "x＝BC，x＝CD，x＝FG，x＝GH"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4562,7 +4562,7 @@
      "answer": "x＝AE，x＝DH，x＝EF，x＝GH"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4645,7 +4645,7 @@
      "answer": "x＝AD，x＝AE，x＝BC，x＝BF"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4728,7 +4728,7 @@
      "answer": "x＝AE，x＝BF，x＝EH，x＝FG"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4811,7 +4811,7 @@
      "answer": "x＝EF，x＝FG，x＝GH，x＝HE"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4894,7 +4894,7 @@
      "answer": "x＝AE，x＝BF，x＝CG，x＝DH"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -4977,7 +4977,7 @@
      "answer": "x＝CD，x＝CG，x＝GH，x＝DH"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5060,7 +5060,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5143,7 +5143,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5226,7 +5226,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5309,7 +5309,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5392,7 +5392,7 @@
      "answer": "x＝60"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5475,7 +5475,7 @@
      "answer": "x＝90"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5551,7 +5551,7 @@
      "answer": "x＝90"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5627,7 +5627,7 @@
      "answer": "x＝90"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5703,7 +5703,7 @@
      "answer": "x＝90"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5779,7 +5779,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5862,7 +5862,7 @@
      "answer": "x＝45"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -5938,14 +5938,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6014,14 +6014,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6111,14 +6111,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6180,14 +6180,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6263,14 +6263,14 @@
      "answer": "x＝9"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "9°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6339,14 +6339,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6408,14 +6408,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6491,14 +6491,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6567,14 +6567,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6650,14 +6650,14 @@
      "answer": "x＝7"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "7°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6726,14 +6726,14 @@
      "answer": "x＝15"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "15°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6823,14 +6823,14 @@
      "answer": "x＝10"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "10°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6913,14 +6913,14 @@
      "answer": "x＝7"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "7°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -6982,14 +6982,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7086,14 +7086,14 @@
      "answer": "x＝7"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "7°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7162,14 +7162,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7238,14 +7238,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7328,14 +7328,14 @@
      "answer": "x＝3"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7411,14 +7411,14 @@
      "answer": "x＝6"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "6°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7501,14 +7501,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7598,14 +7598,14 @@
      "answer": "x＝4"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "4°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7674,14 +7674,14 @@
      "answer": "x＝20"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "20°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7764,14 +7764,14 @@
      "answer": "x＝30"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "30°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7861,14 +7861,14 @@
      "answer": "x＝3"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "3°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -7937,14 +7937,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8041,14 +8041,14 @@
      "answer": "x＝30"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "30°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8138,14 +8138,14 @@
      "answer": "x＝5"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "5°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8221,14 +8221,14 @@
      "answer": "x＝2"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "2°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8304,14 +8304,14 @@
      "answer": "x＝12"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "12°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8401,14 +8401,14 @@
      "answer": "x＝8"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "8°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8477,14 +8477,14 @@
      "answer": "x＝20"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "20°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8581,14 +8581,14 @@
      "answer": "x＝20"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "20°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8685,14 +8685,14 @@
      "answer": "x＝15"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "15°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
@@ -8782,14 +8782,14 @@
      "answer": "x＝7"
     },
     "kind": "書き換え:x＝を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
      "answer": "7°"
     },
     "kind": "書き換え:°を付ける",
-    "ok": true
+    "ok": false
    },
    {
     "input": {
