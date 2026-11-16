@@ -29,12 +29,24 @@ const el = () => new Proxy(function () {}, {
   set: () => true
 });
 
+// 状態を覚えている画面部品(ボタンの disabled や文字を、あとで読める)。同じ名前の部品は同じ箱を返す
+function memoryDom() {
+  const boxes = {};
+  const box = () => { const s = {}; return new Proxy(function () {}, {
+    get: (t, p) => p in s ? s[p] : p === 'classList' ? { add() {}, remove() {}, toggle() {} } : p === 'style' ? {} :
+      ['appendChild', 'append', 'select', 'addEventListener', 'insertAdjacentHTML'].includes(p) ? () => {} : p === 'closest' ? () => null : undefined,
+    set: (t, p, v) => { s[p] = v; return true; }
+  }); };
+  return sel => boxes[sel] || (boxes[sel] = box());
+}
+
 // アプリを読みこむ。opt.date=[年,月(0から),日] で日付を固定、opt.stored で保存ずみの記録、opt.katex で仮の KaTeX を渡す
+// opt.dom=true で、状態を覚えている画面部品を使う
 function load(id, opt = {}) {
   const store = {};
   if (opt.stored !== undefined) store[SUBJECTS[id].storage] = opt.stored;
   const sandbox = {
-    document: { querySelector: () => el(), createElement: () => el(), body: el() },
+    document: { querySelector: opt.dom ? memoryDom() : () => el(), createElement: () => el(), body: el() },
     localStorage: { getItem: k => store[k] || null, setItem: (k, v) => { store[k] = v; } },
     btoa, atob, console
   };

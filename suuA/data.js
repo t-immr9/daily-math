@@ -14,15 +14,8 @@ const SUBJECT = {
     {id:'an',sec:'空間図形',name:'2直線・2平面のなす角',u:'space',t:'F',on:false},
     {id:'ph',sec:'空間図形',name:'多面体の面・辺・頂点',u:'space',t:'G',on:false},
     {id:'rp',sec:'空間図形',name:'正多面体・オイラーの多面体定理',u:'space',t:'H',on:false}],
-  judge: {
-    ineq: true,          // 不等式の向き・「，」の順・「x＝」の有無を問わずに比べる
-    vars: ['x', 'd'],    // 「x＝」「d＝」は付けても付けなくても正解
-    degree: true,        // 「°」は付けても付けなくても正解
-    decimal: true,       // 小数(2.5 など)を1つの数として読む
-  },
   extras: true,          // 問題の行の4番目が図、5番目が選択肢(選択肢のある問題は、並び順まで完全一致で判定)
   pointNames: true,      // 大文字(A、AB、△ABC)は点・図形の名前なので、立体(まっすぐの字)で表示する
-  monthNav: false,      // 月の移動ボタンは「記録」タブだけ(終了画面には出さない)
 };
 // bank(…) の呼び出しは、ここでは「ためておく」だけ。問題に直すのは core/drill.js(あとで読みこまれる)
 const Q = [];

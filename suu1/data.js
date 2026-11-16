@@ -15,13 +15,6 @@ const SUBJECT = {
     {id:'qt',sec:'データの分析',name:'範囲・四分位数・外れ値',u:'m1',t:'I',on:false},
     {id:'vr',sec:'データの分析',name:'分散・標準偏差',u:'m1',t:'J',on:false},
     {id:'cr',sec:'データの分析',name:'共分散・相関係数',u:'m1',t:'K',on:false}],
-  judge: {
-    ineq: true,          // 不等式の向き・「，」の順・「x＝」の有無を問わずに比べる
-    vars: ['x'],         // 「x＝」は付けても付けなくても正解
-    degree: false,       // 「°」は外さない
-    decimal: true,       // 小数(2.5 など)を1つの数として読む
-  },
-  monthNav: true,        // 月の移動ボタンを終了画面にも出し、今月より先へは進めないようにする
 };
 // bank(…) の呼び出しは、ここでは「ためておく」だけ。問題に直すのは core/drill.js(あとで読みこまれる)
 const Q = [];

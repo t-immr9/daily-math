@@ -5,11 +5,9 @@
 //   SUBJECT.storage      保存名(絶対に変えない)
 //   SUBJECT.plan         単元の一覧
 //   SUBJECT.keys         単元ごとの専用キー { byType:{型:キー}, byUnit:{単元:キー}, other:キー }
-//   SUBJECT.judge        答えの比べ方 { ineq, vars, degree, decimal }
 //   SUBJECT.explain      解説を作る関数(なければ解説は出さない)
 //   SUBJECT.extras       問題の行の4番目=図、5番目=選択肢 を読むか
 //   SUBJECT.pointNames   大文字(A、AB)を点・図形の名前として立体で表示するか(図形の科目)
-//   SUBJECT.monthNav     月の移動ボタンを終了画面にも出し、今月より先で止めるか
 //   SUBJECT.defaultUnit  u のない問題の単元
 //
 // 生徒の記録を守る約束(変えない): 保存名、P.days[日付]={completed:true,score}、問題 ID、
@@ -21,7 +19,6 @@
 const STORAGE = SUBJECT.storage;
 const PLAN = SUBJECT.plan;
 const DAILY = 5, REVIEW_MAX = 2;
-const JUDGE = SUBJECT.judge || {};
 const KEYSET = SUBJECT.keys || {};
 // 専用キーを決めていない問題で出す、すべてのキー
 const ALL = ['sin', 'cos', 'tan', '√', '分数', 'π', 'α', 'β', 'θ', '(', ')', '＋', '−', '²', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
@@ -75,13 +72,9 @@ Q.forEach(q => {
  * 3. 画面の部品を作る
  * ============================================================ */
 function pageHTML() {
-  // 月の移動ボタン。monthNav のときは終了画面にも出し、「次の月」は今月で止める
-  const menuNav = SUBJECT.monthNav
-    ? '<div class="mnav"><button id="mPrev" type="button" aria-label="前の月">◀</button><h3 id="month2"></h3><button id="mNext" type="button" aria-label="次の月" disabled>▶</button></div>'
-    : '<div class="mnav"><button id="mPrev">◀</button><h3 id="month2"></h3><button id="mNext">▶</button></div>';
-  const finishNav = SUBJECT.monthNav
-    ? '<div class="mnav"><button id="fPrev" type="button" aria-label="前の月">◀</button><h3 id="month"></h3><button id="fNext" type="button" aria-label="次の月" disabled>▶</button></div>'
-    : '<h3 id="month"></h3>';
+  // 月の移動ボタン(記録タブと終了画面の両方にある)。「次の月」は今月で止める
+  const menuNav = '<div class="mnav"><button id="mPrev" type="button" aria-label="前の月">◀</button><h3 id="month2"></h3><button id="mNext" type="button" aria-label="次の月" disabled>▶</button></div>';
+  const finishNav = '<div class="mnav"><button id="fPrev" type="button" aria-label="前の月">◀</button><h3 id="month"></h3><button id="fNext" type="button" aria-label="次の月" disabled>▶</button></div>';
   const stats = s => `<div class="stats"><div>🔥 連続<br><b id="current${s}"></b></div><div>🏆 最高<br><b id="best${s}"></b></div><div>🎖 累計<br><b id="total${s}"></b></div></div>`;
   return '<main><span class="tag">✨ 続けたことが今日の成果</span><h1>毎日3分数学</h1>' +
     '<p class="note">式は画面のボタンで入力します。縦向きでは「問題→入力欄→ボタン」、横向きでは問題と入力欄の右側にボタンを表示します。ボタンは常に横3列です。</p>' +
@@ -168,8 +161,8 @@ function arg(s, i) {
   }
   return [s[i] || '', i + 1];
 }
-// 数の読み方: decimal のときは 2.5 を1つの数として読む
-const NUMBER = JUDGE.decimal ? /^\d+(?:\.\d+)?/ : /^\d+/;
+// 数の読み方: 2.5 のような小数は、1つの数として読む
+const NUMBER = /^\d+(?:\.\d+)?/;
 // 積(かけ算でつながった部分)を因子に分け、並べかえてそろえる
 function prod(s) {
   const f = [];
@@ -244,13 +237,14 @@ function canon(v) {
     .replace(/[＋+]/g, '+').replace(/[−–—-]/g, '-').replace(/\^2/g, '²')
     .replace(/(\d+)\/(\d+)π/g, (_, n, d) => (n === '1' ? 'π' : n + 'π') + '/' + d));
 }
-// 答えの比較(judge.ineq のときに使う): 「，」区切りの順序、不等式の向き(x＞3 と 3＜x)、x＝ の有無を問わない
+// 「x＝2」のように、付けても付けなくても正解にする文字(問題で値を聞いている文字)
+const VARS = ['x', 'd', 'r', 'θ'];
+// 答えの比較(3科目共通): 「，」区切りの順序、不等式の向き(x＞3 と 3＜x)、「x＝」の有無、「°」の有無を問わない
 function canonAns(v) {
-  let s = (v || '').replace(/\s/g, '');
-  if (JUDGE.degree) s = s.replace(/°/g, '');
+  let s = (v || '').replace(/\s/g, '').replace(/°/g, '');
   s = s.replace(/＜/g, '<').replace(/＞/g, '>').replace(/≤/g, '≦').replace(/≥/g, '≧').replace(/＝/g, '=').replace(/[，,、]/g, ',');
   const R = /(<|>|≦|≧|=)/;
-  const isVar = z => (JUDGE.vars || []).includes(z);   // 「x＝」のように外してよい文字
+  const isVar = z => VARS.includes(z);
   const part = p => {
     const m = /^(.+)以外のすべての実数$/.exec(p);
     if (m) return canon(m[1]) + '以外のすべての実数';
@@ -844,8 +838,7 @@ function check() {
   if (q.m === 'f') ok = q.f.some(([n, d]) => canon(raw.numerator) === canon(n) && canon(raw.denominator) === canon(d));
   else if (q.m === 's') ok = q.a.map(canon).includes(canon(fullRaw()));
   else if (q.exact) ok = q.a.includes(raw.answer.replace(/\s/g, ''));                 // 並び順まで完全一致
-  else if (JUDGE.ineq) ok = q.a.map(canonAns).includes(canonAns(raw.answer));
-  else ok = q.a.map(canon).includes(canon(raw.answer));
+  else ok = q.a.map(canonAns).includes(canonAns(raw.answer));
   // まちがえた問題は、明日以降の復習に回す
   if (ok) delete P.wrong[q.id]; else P.wrong[q.id] = dayKey(1);
   setStore(JSON.stringify(P));
@@ -876,7 +869,8 @@ function showFinish(score) {
   showTab('q');
   const w = Object.keys(P.wrong).length;
   $('#score').textContent = `${score}/${daily.length}問正解` + (w ? `(復習に回る問題 ${w}問)` : '');
-  if (SUBJECT.monthNav) { foff = 0; $('#fNext').disabled = true; }
+  foff = 0;
+  $('#fNext').disabled = true;
   drawRecords('', 0);
   if (!storageOK) {
     $('#storageNote').className = 'note warn';
@@ -902,18 +896,12 @@ $('#action').onclick = () => checked ? next() : check();
 $('#retrySame').onclick = () => restart(randomShuffle(lastSet));
 $('#retryNew').onclick = () => restart(differentSet(lastSet));
 $('#tabQ').onclick = () => showTab('q');
-if (SUBJECT.monthNav) {
-  // 月の移動: 今月より先へは進めない(「次の月」ボタンを止める)。終了画面にもボタンがある
-  $('#tabR').onclick = () => { off = 0; $('#mNext').disabled = true; showTab('r'); };
-  $('#mPrev').onclick = () => { off--; drawRecords('2', off); $('#mNext').disabled = false; };
-  $('#mNext').onclick = () => { off = Math.min(0, off + 1); drawRecords('2', off); $('#mNext').disabled = off === 0; };
-  $('#fPrev').onclick = () => { foff--; drawRecords('', foff); $('#fNext').disabled = false; };
-  $('#fNext').onclick = () => { foff = Math.min(0, foff + 1); drawRecords('', foff); $('#fNext').disabled = foff === 0; };
-} else {
-  $('#tabR').onclick = () => { off = 0; showTab('r'); };
-  $('#mPrev').onclick = () => { off--; drawRecords('2', off); };
-  $('#mNext').onclick = () => { off = Math.min(0, off + 1); drawRecords('2', off); };
-}
+// 月の移動(記録タブと終了画面): 今月より先へは進めない(「次の月」ボタンを止める)
+$('#tabR').onclick = () => { off = 0; $('#mNext').disabled = true; showTab('r'); };
+$('#mPrev').onclick = () => { off--; drawRecords('2', off); $('#mNext').disabled = false; };
+$('#mNext').onclick = () => { off = Math.min(0, off + 1); drawRecords('2', off); $('#mNext').disabled = off === 0; };
+$('#fPrev').onclick = () => { foff--; drawRecords('', foff); $('#fNext').disabled = false; };
+$('#fNext').onclick = () => { foff = Math.min(0, foff + 1); drawRecords('', foff); $('#fNext').disabled = foff === 0; };
 $('#copy').onclick = () => {
   const t = $('#code');
   t.select();

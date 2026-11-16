@@ -14,13 +14,7 @@ const SUBJECT = {
     {id:'rt',sec:'指数・対数',name:'累乗根',u:'exlog',t:'r',on:false},
     {id:'rn',sec:'指数・対数',name:'有理数の指数',u:'exlog',t:'q',on:false},
     {id:'xf',sec:'指数・対数',name:'指数関数(xを求める)',u:'exlog',t:'x',on:false}],
-  judge: {
-    ineq: false,         // 不等式用の比べ方は使わない(式の項・因子の順だけを問わない)
-    degree: false,       // 「°」は外さない
-    decimal: true,       // 小数を1つの数として読む(数学IIに小数の答えはないので、どちらでも判定は同じ)
-  },
   defaultUnit: 'trig',   // u を書いていない問題(はじめの三角関数の問題)の単元
-  monthNav: true,        // 月の移動ボタンを終了画面にも出し、今月より先へは進めないようにする
 };
 // bank(…) の呼び出しは、ここでは「ためておく」だけ。問題に直すのは core/drill.js(あとで読みこまれる)
 function bank(u, t, g, rows, ins) { Q.push({ bank: [u, t, g, rows, ins] }); }
