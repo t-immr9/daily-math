@@ -1,40 +1,47 @@
 <!doctype html>
-<!-- リポジトリ: daily-math / 先生用: 表示の確認ページ(生徒には見せない。入口のページからリンクしない) -->
-<!-- 数学I・数学Aの全問題について、今までの表示(visual)と新しい表示(KaTeX)を並べて見る。review.html?s=suuA で数学A -->
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>表示の確認(先生用)</title>
+<!-- リポジトリ: daily-math / 先生用: 解説の確認ページ(生徒には見せない。入口のページからリンクしない) -->
+<!-- 数学I・数学Aの全問題について、問題文・正解・解説を単元ごとに並べる。review.html?s=suuA で数学A -->
+<!-- 「直したい」のチェックとひとことは、生徒の記録と別の名前(daily-math-review)で保存する。生徒の保存名には読みも書きもしない -->
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>解説の確認(先生用)</title>
 <link rel="stylesheet" href="core/katex/katex.min.css"><script src="core/katex/katex.min.js"></script>
 <link rel="stylesheet" href="core/drill.css">
 <style>
-#rv{max-width:1100px;margin:auto;padding:12px}
+#rv{max-width:760px;margin:auto;padding:12px 12px 190px}
 #rv h1{font-size:20px;margin:6px 0}
 #rv .pick{display:flex;gap:8px;margin:10px 0}
 #rv .pick a{flex:1;text-align:center;text-decoration:none;line-height:44px;border-radius:13px;background:#e2e8f0;color:#334155;font-weight:800}
 #rv .pick a.on{background:#4f46e5;color:#fff}
 #rv h2{font-size:16px;margin:22px 0 6px;padding:8px 12px;background:#e0e7ff;color:#3730a3;border-radius:10px}
 #rv .row{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:10px 12px;margin:8px 0}
-#rv .ins{color:#64748b;font-size:12px;font-weight:700;margin-bottom:6px}
-#rv .ins b{color:#4f46e5;margin-right:6px}
-#rv .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#rv .cell{border:1px dashed #cbd5e1;border-radius:10px;padding:8px;min-width:0;overflow-x:auto}
-#rv .cell.new{border:1px solid #818cf8;background:#f8fafc}
-#rv .lab{font-size:11px;font-weight:800;color:#94a3b8;margin-bottom:4px}
-#rv .cell.new .lab{color:#4f46e5}
+#rv .row.marked{border:2px solid #f59e0b;background:#fffbeb}
+#rv .no{color:#4f46e5;font-size:12px;font-weight:800;margin-bottom:4px}
+#rv .no span{color:#94a3b8;font-weight:600;margin-left:6px}
 /* アプリの問題文と同じ文字の大きさ・太さで見る */
-#rv .formula{display:block;white-space:normal;min-width:0;max-width:100%;line-height:1.45}
+#rv .formula{display:block;white-space:normal;min-width:0;max-width:100%;line-height:1.45;font-variant-numeric:lining-nums;overflow-x:auto}
 #rv.suuA .formula{font-size:clamp(18px,4.8vw,27px)}
-#rv .cell .katex{font-size:1.25em}
-#rv .cell .mixed .katex{font-size:1.08em}
-#rv .ansline{margin-top:8px;padding:8px 10px;border-radius:10px;background:#fff1f2;color:#be123c;font-weight:800}
-#rv .ansline .ans{font-size:1.2em;vertical-align:middle;color:#172033;padding:.3em 0;display:inline-block}
-#rv .choices{font-weight:400}
-#rv .cell.new .formula,#rv .cell.new .instruction{font-variant-numeric:lining-nums}
-/* スマホの幅では上下に並べる */
-@media (max-width:699px){#rv .pair{grid-template-columns:1fr}}
+#rv .row .katex{font-size:1.25em}
+#rv .row .mixed .katex,#rv .row .kai .katex{font-size:1.08em}
+#rv .instruction{font-variant-numeric:lining-nums}
+#rv .figbox svg{max-height:112px}
+#rv .feedback{margin:8px 0 6px}
+#rv .fix{display:flex;gap:8px;align-items:center;margin-top:6px}
+#rv .fix label{display:flex;gap:6px;align-items:center;font-size:13px;font-weight:800;color:#b45309;white-space:nowrap}
+#rv .fix input[type=checkbox]{width:22px;height:22px}
+#rv .fix input[type=text]{flex:1;min-width:0;font:14px system-ui;border:1px solid #cbd5e1;border-radius:9px;padding:8px}
+/* 下に固定する、まとめの帯 */
+#bar2{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e2e8f0;box-shadow:0 -6px 18px #0001;padding:8px 12px;z-index:9}
+#bar2 .in{max-width:760px;margin:2px auto;display:flex;gap:8px;align-items:center}
+#bar2 b{font-size:13px;white-space:nowrap}
+#bar2 button{min-height:44px;border:0;border-radius:12px;font-weight:800;padding:0 12px;font-size:14px;white-space:nowrap}
+#bar2 #copyAll{flex:1;background:#4f46e5;color:#fff}
+#bar2 #onlyMarked{background:#e2e8f0;color:#334155}
+#out{width:100%;font:12px monospace;border:1px solid #cbd5e1;border-radius:10px;padding:8px;margin:6px 0 0}
 </style>
 </head><body>
 <div id="rv"></div>
+<div id="bar2"><div class="in"><b id="markCount"></b></div><div class="in"><button id="onlyMarked" type="button">チェックだけ見る</button><button id="copyAll" type="button">チェックした問題をコピー</button></div><div class="in"><textarea id="out" rows="3" readonly class="hide"></textarea></div></div>
 <script>
-// このページは生徒の記録にさわらない(保存場所を、何も入っていない箱に差しかえてからアプリを読みこむ)
+// このページは生徒の記録にさわらない: アプリが使う保存場所を、何も入っていない箱に差しかえてからアプリを読みこむ
 const localStorage = { getItem: () => null, setItem() {} };
 const REVIEW = new URLSearchParams(location.search).get('s') === 'suuA' ? 'suuA' : 'suu1';
 document.write('<script src="core/figs.js"><\/script><script src="' + REVIEW + '/data.js"><\/script><script src="core/drill.js"><\/script>');
@@ -43,23 +50,76 @@ document.write('<script src="core/figs.js"><\/script><script src="' + REVIEW + '
 // アプリの画面(drill.js が作ったもの)は使わないので消し、確認用の一覧を作る
 document.querySelector('main').remove();
 (() => {
+  // チェックとひとことの保存(生徒の記録と別の名前。ほんものの保存場所は window.localStorage)
+  const KEY = 'daily-math-review', NAMES = { suu1: '数学I', suuA: '数学A' };
+  const readAll = () => { try { return JSON.parse(window.localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } };
+  let memory = readAll();
+  const save = () => { try { window.localStorage.setItem(KEY, JSON.stringify(memory)); } catch (e) {} };
+  const mine = () => memory[REVIEW] || (memory[REVIEW] = {});
+
   const rv = document.querySelector('#rv');
   rv.className = REVIEW;
-  const choices = (q, fn) => q.ch ? '<ol class="choices">' + q.ch.map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${fn(c)}</span></li>`).join('') + '</ol>' : '';
-  // 今までの表示(visual)と、新しい表示(KaTeX)
-  const oldCell = q => `<div class="cell"><div class="lab">今までの表示</div><div class="formula math">${visual(q.q)}</div><div class="instruction">${esc(q.i || '')}</div>${choices(q, esc)}<div class="ansline">正解は <span class="math ans">${visual(q.x)}</span></div></div>`;
-  const newCell = q => `<div class="cell new"><div class="lab">新しい表示(KaTeX)</div><div class="formula math">${questionHTML(q.q)}</div><div class="instruction">${instructionHTML(q.i || '')}</div>${choices(q, choiceHTML)}<div class="ansline">正解は ${answerHTML(q.x)}</div></div>`;
-  let n = 0, html = `<h1>表示の確認(先生用)— ${esc(SUBJECT.title)}</h1>` +
+  let n = 0, html = `<h1>解説の確認(先生用)— ${esc(SUBJECT.title)}</h1>` +
     `<div class="pick"><a href="?s=suu1" class="${REVIEW === 'suu1' ? 'on' : ''}">数学I</a><a href="?s=suuA" class="${REVIEW === 'suuA' ? 'on' : ''}">数学A</a></div>` +
-    `<p class="note">全 ${Q.length} 問を単元ごとに並べています。左(スマホでは上)が今までの表示、右(下)が新しい表示です。問題文の下の小さい字が指示の文です。変わるのは問題文・指示・正解・選択肢の表示だけで、入力欄・キー・判定は変わりません。</p>`;
+    `<p class="note">全 ${Q.length} 問の問題文・正解・解説を、単元ごとに並べています。アプリでは、答え合わせのあとに「解説」の欄が出ます(正解でも不正解でも)。直したい問題にチェックを付け、ひとこと書いてください。下のボタンで、チェックした問題をまとめてコピーできます。</p>`;
+  const rows = [];
   PLAN.forEach(e => {
     html += `<h2>${esc(e.sec)}:${esc(e.name)}(${pool(e).length}問)</h2>`;
     pool(e).forEach(q => {
       n++;
-      html += `<div class="row"><div class="ins"><b>${n}</b></div><div class="pair">${oldCell(q)}${newCell(q)}</div></div>`;
+      rows.push({ n, q });
+      const kai = explainOf(q);
+      html += `<div class="row" data-id="${esc(q.id)}"><div class="no">${n}番<span>${q.kai ? '問題ごとの解説' : '自動の解説'}</span></div>` +
+        `<div class="formula math">${questionHTML(q.q)}</div><div class="instruction">${instructionHTML(q.i || '')}</div>` +
+        (q.ch ? '<ol class="choices">' + q.ch.map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${choiceHTML(c)}</span></li>`).join('') + '</ol>' : '') +
+        (q.fig ? `<div class="figbox">${FIG[q.fig[0]](...q.fig.slice(1))}</div>` : '') +
+        `<div class="feedback ok">正解は ${answerHTML(q.x)}` + (kai.length ? '<div class="kai"><b>解説</b>' + kai.map(l => '<div>' + lineHTML(l) + '</div>').join('') + '</div>' : '<div class="kai"><b>解説がありません</b></div>') + '</div>' +
+        `<div class="fix"><label><input type="checkbox">直したい</label><input type="text" placeholder="ひとこと(どう直したいか)"></div></div>`;
     });
   });
   rv.innerHTML = html;
+
+  // チェックとひとことを、保存してあるものにもどす
+  const els = [...rv.querySelectorAll('.row')];
+  els.forEach((el, k) => {
+    const { n, q } = rows[k], box = el.querySelector('input[type=checkbox]'), text = el.querySelector('input[type=text]');
+    const cur = mine()[q.id];
+    if (cur) { box.checked = !!cur.c; text.value = cur.t || ''; el.classList.toggle('marked', !!cur.c); }
+    const store = () => {
+      if (!box.checked && !text.value.trim()) delete mine()[q.id];
+      else mine()[q.id] = { c: box.checked, t: text.value.trim(), n, q: q.q };
+      el.classList.toggle('marked', box.checked);
+      save(); count();
+    };
+    box.onchange = store;
+    text.oninput = () => { if (text.value.trim() && !box.checked) box.checked = true; store(); };   // 書きはじめたら、チェックも付ける
+  });
+
+  // チェックした問題の一覧(「数学A 47番(問題文): ひとこと」の形。2科目分をまとめる)
+  const listText = () => Object.keys(NAMES).flatMap(s => Object.values(memory[s] || {}).filter(x => x.c).sort((a, b) => a.n - b.n)
+    .map(x => `${NAMES[s]} ${x.n}番(${x.q}): ${x.t || '(ひとことなし)'}`)).join('\n');
+  function count() {
+    const all = Object.keys(NAMES).map(s => Object.values(memory[s] || {}).filter(x => x.c).length);
+    document.querySelector('#markCount').textContent = `チェック ${all[0] + all[1]}件(数学I ${all[0]}・数学A ${all[1]})`;
+  }
+  count();
+  let only = false;
+  document.querySelector('#onlyMarked').onclick = e => {
+    only = !only;
+    e.target.textContent = only ? '全部見る' : 'チェックだけ見る';
+    els.forEach(el => el.classList.toggle('hide', only && !el.classList.contains('marked')));
+    rv.querySelectorAll('h2').forEach(h => h.classList.toggle('hide', only));
+  };
+  document.querySelector('#copyAll').onclick = e => {
+    const out = document.querySelector('#out'), text = listText();
+    out.value = text || '(チェックした問題はありません)';
+    out.classList.remove('hide');
+    out.select();
+    const done = () => { e.target.textContent = 'コピーしました'; setTimeout(() => e.target.textContent = 'チェックした問題をコピー', 1500); };
+    if (!text) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => { document.execCommand('copy'); done(); });
+    else { document.execCommand('copy'); done(); }
+  };
 })();
 </script>
 </body></html>

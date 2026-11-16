@@ -14,6 +14,7 @@ const SUBJECT = {
     {id:'rt',sec:'指数・対数',name:'累乗根',u:'exlog',t:'r',on:false},
     {id:'rn',sec:'指数・対数',name:'有理数の指数',u:'exlog',t:'q',on:false},
     {id:'xf',sec:'指数・対数',name:'指数関数(xを求める)',u:'exlog',t:'x',on:false}],
+  explainAsFormula: true, // 解説の1行を、1つの式として表示する(今までの数学IIの表示のまま)
   defaultUnit: 'trig',   // u を書いていない問題(はじめの三角関数の問題)の単元
 };
 // bank(…) の呼び出しは、ここでは「ためておく」だけ。問題に直すのは core/drill.js(あとで読みこまれる)

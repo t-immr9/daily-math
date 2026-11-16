@@ -31,6 +31,9 @@ parts.push(...require('./display')(ids));
 // 5. 段階3.5: 3科目の判定(x＝・°・1/−2)と、月の移動がそろっている
 parts.push(...require('./unify')(ids));
 
+// 6. 段階4: 解説(全問題にある、最後の行が正解と同じ、途中の計算が正しい、KaTeX で表示できる)
+parts.push(...require('./kai')(ids));
+
 let pass = 0, fail = 0;
 console.log('');
 for (const c of parts) {

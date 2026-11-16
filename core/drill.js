@@ -5,8 +5,9 @@
 //   SUBJECT.storage      保存名(絶対に変えない)
 //   SUBJECT.plan         単元の一覧
 //   SUBJECT.keys         単元ごとの専用キー { byType:{型:キー}, byUnit:{単元:キー}, other:キー }
-//   SUBJECT.explain      解説を作る関数(なければ解説は出さない)
-//   SUBJECT.extras       問題の行の4番目=図、5番目=選択肢 を読むか
+//   SUBJECT.explain      自動の解説を作る関数(問題の行に kai がない問題で使う。どちらもなければ解説は出さない)
+//   SUBJECT.explainAsFormula  解説の1行を、1つの式として表示するか(数学II。ほかは問題文と同じく「文」と「式」に分ける)
+//   SUBJECT.extras       図・選択肢のある科目か(fig・ch・exact を、ない問題にも持たせる)
 //   SUBJECT.pointNames   大文字(A、AB)を点・図形の名前として立体で表示するか(図形の科目)
 //   SUBJECT.defaultUnit  u のない問題の単元
 //
@@ -28,13 +29,15 @@ const CHOICE_MARKS = ['ア', 'イ', 'ウ', 'エ'];
 /* ============================================================
  * 2. 問題を作る
  *    data.js の bank(単元, 型, グループ名, 行, 指示) を、1問ずつの形に直す。
- *    行は [問題文, 答え, 指示, 図, 選択肢]。答えの | は別の書き方、/ があれば分数入力。
+ *    行は [問題文, 答え, 指示, オプション]。答えの | は別の書き方、/ があれば分数入力。
+ *    オプションは { fig: 図, ch: 選択肢, kai: 解説(1行ずつの配列) }。どれも書かなくてよい。指示がないときは 0 と書く。
  *    問題 ID は「型 + 問題文(+指示)」から作る。ここを変えると生徒の復習リストがこわれる。
  * ============================================================ */
 function makeQuestions(u, t, g, rows, ins) {
   const minus = s => s.replace(/-/g, '−');
   const wrap = s => /.[+\-±]/.test(s) ? '(' + s + ')' : s;   // 式が2項以上なら、分数の表示でかっこを付ける
-  return rows.map(([q, a, i, fig, ch]) => {
+  return rows.map(([q, a, i, opt]) => {
+    const { fig, ch, kai } = opt || {};
     const alts = a.split('|');
     const o = { id: t + encodeURIComponent(q + (i ? '|' + i : '')), g, u, t, q, i: i || ins || '値を求めなさい' };
     if (SUBJECT.extras) {
@@ -42,6 +45,7 @@ function makeQuestions(u, t, g, rows, ins) {
       o.ch = ch;
       o.exact = !!ch;          // 選択肢のある問題は、並び順まで完全一致で判定する
     }
+    if (kai) o.kai = kai;      // 問題ごとの解説(図・選択肢・解説は、問題 ID に影響しない)
     if (alts[0].includes('/')) {
       const f = alts.map(z => z.split('/'));
       o.m = 'f';               // 分数入力
@@ -471,10 +475,10 @@ function KX(v) {
 // (1つの式にまとめると、長い問題文がスマホの画面で折り返せないため)。問題のデータは変えず、表示するときだけ分ける。
 //   文: 日本語の文字、「，」などの区切り、空白、日本語を囲むかっこ
 //   式: それ以外(数字・英字・記号)
-const JP = /[ぁ-んァ-ヶー一-龠々、。，「」・／]/;
+const JP = /[ぁ-んァ-ヶー一-龠々、。，「」・／→]/;
 // 数え方のことば(助数詞)。数字のすぐ後ろにこれが続くとき、その数字は「数え方の数字」
 // 「2直線」「2辺」も、「2点」と同じ「数+もの」の形なので入れてある(先生と決めた)
-const COUNTERS = ['つ', '点', '本', '組', '個', '通り', '回', '次', '番目', '直線', '辺'];
+const COUNTERS = ['つ', '点', '本', '組', '個', '通り', '回', '次', '番目', '直線', '辺', '乗'];
 const COUNTED = new RegExp('^\\d+(?=' + COUNTERS.join('|') + ')');
 function parts(v) {
   const out = [];
@@ -536,8 +540,10 @@ const answerHTML = v => '<span class="ans">' + mathHTML(v) + '</span>';
 const choiceHTML = v => mathHTML(v, esc);
 // 指示の文(問題文の下の小さい字)。式がまったくない文は、今までどおりの文字だけ
 const instructionHTML = v => parts(v).some(p => p[0] === 'math') ? mathHTML(v, esc) : esc(v);
-// 解説の1行(1行を1つの式として表示する)
-const lineHTML = v => KX(v);
+// 解説の1行。ふつうは問題文と同じ決まり(日本語はふつうの文字、式だけ KaTeX)。explainAsFormula の科目は、1行を1つの式として表示する
+const lineHTML = v => SUBJECT.explainAsFormula ? KX(v) : mathHTML(v);
+// その問題の解説(1行ずつの配列)。問題の行の kai → 科目の自動の解説 → どちらもなければ空
+const explainOf = q => q.kai || (SUBJECT.explain ? SUBJECT.explain(q) : []) || [];
 
 /* ============================================================
  * 7. 入力欄
@@ -861,8 +867,9 @@ function check() {
   results.push(ok);
   checked = true;
   let html = ok ? '✓ 正解です' : 'もう一歩。正解は ' + answerHTML(q.x);
-  // 解説(科目にあるときだけ。正解でも不正解でも出す)
-  if (SUBJECT.explain) html += '<div class="kai"><b>解説</b>' + SUBJECT.explain(q).map(l => '<div>' + lineHTML(l) + '</div>').join('') + '</div>';
+  // 解説(あるときだけ。正解でも不正解でも出す)
+  const kai = explainOf(q);
+  if (kai.length) html += '<div class="kai"><b>解説</b>' + kai.map(l => '<div>' + lineHTML(l) + '</div>').join('') + '</div>';
   $('#feedback').className = 'feedback ' + (ok ? 'ok' : 'ng');
   $('#feedback').innerHTML = html;
   $('#action').textContent = index < daily.length - 1 ? '次の問題' : 'スタンプを押す';
