@@ -1,0 +1,127 @@
+/* 毎日3分数学: 3科目に共通の見た目。科目ごとの小さな違いは、各科目の index.html の <style> に書く */
+/* ルールの順番には意味がある(あとのルールが前のルールを上書きする)。並べかえない */
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans JP",sans-serif;color:#172033;background:linear-gradient(#eef2ff,#fff7ed)}
+main{max-width:760px;margin:auto;padding:16px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:18px;box-shadow:0 8px 28px #0001}
+.tag,.group{display:inline-block;padding:6px 11px;border-radius:999px;background:#e0e7ff;color:#3730a3;font-size:12px;font-weight:800}
+h1{margin:8px 0}
+.head{display:flex;justify-content:space-between}
+.bar{height:7px;background:#eef2f7;border-radius:9px;margin:12px 0}
+.bar i{display:block;height:100%;background:#6366f1;border-radius:9px}
+.question{min-height:120px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow-x:auto}
+.formula{display:inline-flex;align-items:baseline;white-space:nowrap;min-width:max-content;font:700 clamp(22px,5vw,31px) Georgia,serif}
+.instruction{margin-top:8px;color:#64748b;font-size:13px;font-weight:700}
+.hide{display:none!important}
+.box{border:2px solid #e2e8f0;background:#f8fafc;border-radius:16px;padding:8px}
+.box.focus{border-color:#818cf8;box-shadow:0 0 0 4px #eef2ff}
+.field{min-height:48px;width:100%;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow-x:auto;font:700 23px Georgia,serif;cursor:text}
+.field:empty:before{content:attr(data-placeholder);color:#94a3b8;font:500 13px system-ui}
+.frac{max-width:430px;margin:auto}
+.line{height:2px;background:#334155;margin:2px 12px}
+.hint{text-align:center;color:#4f46e5;font-size:12px;font-weight:800;margin:7px}
+.full{justify-content:flex-start;padding:0 8px}
+.vroot{display:inline-flex;align-items:flex-start;margin:0 1px}
+.vroot:before{content:'√';font-size:1.12em;line-height:1.05}
+.rad{border-top:1.8px solid currentColor;line-height:1.05;padding:1px 2px 0 1px;min-width:.45em}
+.ifrac{display:inline-flex;vertical-align:middle;flex-direction:column;min-width:42px;margin:0 3px}
+.ifrac span{text-align:center;min-height:20px;line-height:20px}
+.ifrac .num{border-bottom:1.8px solid currentColor}
+.ifrac.active{outline:2px solid #818cf8;border-radius:5px}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.keys button{min-height:43px;border:0;border-radius:11px;background:#f1f5f9;font-weight:800}
+.keys button:active{background:#e0e7ff}
+.action{width:100%;min-height:50px;border:0;border-radius:15px;background:#4f46e5;color:#fff;font-weight:900}
+.action:disabled{opacity:.4}
+.feedback{padding:12px;margin:10px 0;border-radius:13px;font-weight:800}
+.ok{background:#ecfdf5;color:#047857}
+.ng{background:#fff1f2;color:#be123c}
+.finish{text-align:center}
+.stamp{font-size:62px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.stats div{padding:10px;background:#f8fafc;border-radius:14px}
+.retryChoices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.retryChoices .action:nth-child(2){background:#0f766e}
+@media(max-width:520px) {
+  .retryChoices{grid-template-columns:1fr}
+}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 0}
+.day{aspect-ratio:1;display:grid;place-items:center;background:#f8fafc;border-radius:9px;font-size:12px}
+.done{background:#fef3c7;font-size:19px}
+.note{color:#64748b;font-size:12px;line-height:1.6}
+.warn{color:#b45309;background:#fffbeb;border:1px solid #fde68a;padding:8px;border-radius:9px}
+@media(max-width:430px) {
+  main{padding:10px}
+  .card{padding:14px}
+}
+@media (orientation:landscape) and (min-width:700px) {
+  main{max-width:1180px}
+  #quiz{display:grid;grid-template-columns:minmax(0,1fr) 390px;grid-template-areas:"head head" "bar bar" "question keys" "input keys" "feedback keys" "action keys";column-gap:18px;align-items:start}
+  #quiz>.head{grid-area:head}
+  #quiz>.bar{grid-area:bar}
+  #quiz>.question{grid-area:question;min-height:150px}
+  #quiz>#normal,#quiz>#fraction,#quiz>#synthesis{grid-area:input;width:100%}
+  #quiz>#keys{grid-area:keys;margin:0;align-self:start;grid-template-columns:repeat(3,minmax(0,1fr))}
+  #quiz>#feedback{grid-area:feedback}
+  #quiz>#action{grid-area:action;margin-top:4px}
+  .keys button{min-height:48px}
+}
+@media (orientation:portrait), (max-width:699px) {
+  #quiz{display:block}
+  .keys{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.tabs button{min-height:44px;border:0;border-radius:13px;background:#e2e8f0;font-weight:800;color:#334155}
+.tabs .on{background:#4f46e5;color:#fff}
+.sec{font-size:13px;color:#64748b;margin:14px 0 2px;font-weight:800}
+.unit{display:flex;gap:10px;align-items:center;padding:11px 12px;margin:6px 0;background:#f8fafc;border-radius:12px;font-weight:700}
+.unit input{width:22px;height:22px}
+.unit small{margin-left:auto;color:#64748b;font-weight:600}
+.mnav{display:flex;justify-content:space-between;align-items:center}
+.mnav button{width:44px;height:40px;border:0;border-radius:10px;background:#f1f5f9;font-weight:900}
+#menu h2{font-size:18px;margin:18px 0 6px}
+#menu h2:first-child{margin-top:0}
+textarea{width:100%;font:12px monospace;border:1px solid #cbd5e1;border-radius:10px;padding:8px;margin:6px 0}
+.day.today{outline:2px solid #818cf8}
+.formula sup{font-size:.6em;position:relative;top:-.5em;line-height:1;margin:0 1px}
+.formula sup.idx{top:-.35em;margin-right:-3px}
+.keys .wide{grid-column:1/-1}
+.math{font-family:Georgia,"Times New Roman",serif;font-weight:700;white-space:nowrap;line-height:1.3}
+.formula.math{display:inline-block}
+.field .math,.feedback .math{display:inline-block}
+.math sup{font-size:.62em;vertical-align:baseline;position:relative;top:-.62em;line-height:0;margin:0 .04em}
+.math sup.idx{top:-.5em;margin-right:-.2em}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .1em;line-height:1.15}
+.fr>span{padding:0 .12em}
+.fr .fn{border-bottom:.075em solid currentColor}
+.math sup .fr{margin:0 .04em}
+.pg{display:inline-flex;align-items:center;vertical-align:middle}
+.pp{font-size:1.5em;font-weight:400;line-height:1;transform:scaleX(.75)}
+#feedback{overflow-x:auto}
+@media (max-width:699px),(max-height:520px) {
+  main>.tag,main>h1,main>h1+.note{display:none}
+  main{padding-top:8px}
+  .tabs{margin-top:0}
+  .question{min-height:92px}
+  #quiz>.question{min-height:92px}
+}
+@media (orientation:portrait),(max-width:699px) {
+  #quiz{display:flex;flex-direction:column}
+  #quiz>#keys{order:2}
+  #quiz>#action{order:3}
+  #quiz>#fraction{width:100%;align-self:center}
+  #quiz>#action{position:sticky;bottom:8px;z-index:5;box-shadow:0 6px 18px #4f46e555}
+}
+
+/* 図(.figbox)と選択肢(.choices)。問題に図・選択肢がないときは表示されない */
+.figbox:empty{display:none}
+.figbox{margin-top:6px;text-align:center}
+.figbox svg{display:inline-block;width:100%;max-width:330px;height:auto;max-height:200px}
+.choices:empty{display:none}
+.choices{list-style:none;margin:8px 0 0;padding:0;width:100%;text-align:left;font-size:15px;line-height:1.45}
+.choices li{display:flex;gap:8px;padding:6px 10px;margin:4px 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px}
+.choices b{flex:none;color:#4f46e5}
+@media (orientation:portrait),(max-width:699px) {
+  .figbox svg{max-height:112px}
+  .figbox{margin-top:4px}
+}

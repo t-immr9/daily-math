@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- リポジトリ: daily-math / 毎日3分数学(数学I)。画面と動きは ../core/drill.js、問題は data.js -->
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>毎日3分数学(数学I)</title>
+<link rel="stylesheet" href="../core/drill.css">
+<style>
+/* 数学Iだけの見た目 */
+.feedback .ans{font-size:1.2em;vertical-align:middle;color:#172033;padding:.3em 0}
+#question.math{white-space:normal;line-height:1.5}
+/* 月の移動ボタン(終了画面にもある) */
+.mnav{margin:14px 0 6px}
+.mnav button:disabled{opacity:.3;cursor:default}
+</style>
+</head><body>
+<!-- 画面の部品は ../core/drill.js が作る -->
+<script src="../core/figs.js"></script>
+<script src="data.js"></script>
+<script src="../core/drill.js"></script>
+</body></html>

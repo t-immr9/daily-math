@@ -1,0 +1,16 @@
+<!doctype html>
+<!-- リポジトリ: daily-math / 毎日3分数学(数学A)。画面と動きは ../core/drill.js、問題は data.js -->
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>毎日3分数学(数学A)</title>
+<link rel="stylesheet" href="../core/drill.css">
+<style>
+/* 数学Aだけの見た目(問題文が長いので、文字を少し小さくして折り返す) */
+.feedback .ans{font-size:1.2em;vertical-align:middle;color:#172033;padding:.3em 0}
+#question.math{white-space:normal;line-height:1.5}
+#question.formula{display:block;white-space:normal;min-width:0;max-width:100%;font-size:clamp(18px,4.8vw,27px);line-height:1.45}
+</style>
+</head><body>
+<!-- 画面の部品は ../core/drill.js が作る -->
+<script src="../core/figs.js"></script>
+<script src="data.js"></script>
+<script src="../core/drill.js"></script>
+</body></html>
