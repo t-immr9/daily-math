@@ -17,7 +17,7 @@ function render(id) {
   const c = counter(id + ' 表示(KaTeX)');
   const app = load(id, { date: BASE, katex });
   const Q = app.json('Q.map(q=>({q:q.q,x:q.x,i:q.i||"",ch:q.ch||[]}))');
-  const counted = new RegExp('\\d+(?=' + app.json('COUNTERS').join('|') + ')', 'g');   // 数え方の数字(ふつうの文字で出すのが正しい)
+  const counted = new RegExp('\\d+(?=' + app.json('COUNTERS').join('|') + ')|(?<=第)\\d+', 'g');   // 数え方の数字・「第1」の数字(ふつうの文字で出すのが正しい)
   let shown = 0;
   Q.forEach(q => [['問題文', q.q, 'questionHTML'], ['正解', q.x, 'answerHTML'], ...(q.i ? [['指示', q.i, 'instructionHTML']] : []), ...q.ch.map(s => ['選択肢', s, 'choiceHTML'])].forEach(([kind, s, fn]) => {
     shown++;
@@ -100,6 +100,11 @@ function symbols() {
     ['正四面体の1つの頂点に集まる面の数', [['text', '正四面体の1つの頂点に集まる面の数']]],
     ['2点A，Bから等しい距離にある点の集まり', [['text', '2点'], ['math', 'A'], ['text', '，'], ['math', 'B'], ['text', 'から等しい距離にある点の集まり']]],
     ['△ABCの重心は，どの3本の線の交点か', [['math', '△ABC'], ['text', 'の重心は，どの3本の線の交点か']]],
+    ['2直線AB，EG', [['text', '2直線'], ['math', 'AB'], ['text', '，'], ['math', 'EG']]],
+    ['点Pを通る2直線が，円とA，B', [['text', '点'], ['math', 'P'], ['text', 'を通る2直線が，円と'], ['math', 'A'], ['text', '，'], ['math', 'B']]],
+    ['∠AOBの2辺OA，OBから等しい距離にある点の集まり', [['math', '∠AOB'], ['text', 'の2辺'], ['math', 'OA'], ['text', '，'], ['math', 'OB'], ['text', 'から等しい距離にある点の集まり']]],
+    ['第1四分位数を求めなさい', [['text', '第1四分位数を求めなさい']]], ['第3四分位数を求めなさい', [['text', '第3四分位数を求めなさい']]],
+    ['Q₁＝10，Q₃＝20', [['math', 'Q₁＝10'], ['text', '，'], ['math', 'Q₃＝20']]],
     ['2組の辺', [['text', '2組の辺']]], ['何個ありますか', [['text', '何個ありますか']]], ['12個', [['text', '12個']]], ['3通り', [['text', '3通り']]], ['2回', [['text', '2回']]],
     ['2次方程式を解きなさい(解が2つのときは「，」で区切る)', [['text', '2次方程式を解きなさい(解が2つのときは「，」で区切る)']]],
     ['度数が上の順のとき、3番目の階級までの累積度数を求めなさい', [['text', '度数が上の順のとき、3番目の階級までの累積度数を求めなさい']]],

@@ -133,3 +133,5 @@ textarea{width:100%;font:12px monospace;border:1px solid #cbd5e1;border-radius:1
 .mixed{white-space:normal}
 .mixed .katex,.question .mixed .katex{font-size:1.08em}
 .mixed .nb{white-space:nowrap}
+/* 問題文・指示の文の日本語の字の数字を、高さのそろった形にする(書体・太さ・大きさは変えない) */
+#question,.instruction{font-variant-numeric:lining-nums}

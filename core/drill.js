@@ -463,7 +463,8 @@ function KX(v) {
 //   式: それ以外(数字・英字・記号)
 const JP = /[ぁ-んァ-ヶー一-龠々、。，「」・／]/;
 // 数え方のことば(助数詞)。数字のすぐ後ろにこれが続くとき、その数字は「数え方の数字」
-const COUNTERS = ['つ', '点', '本', '組', '個', '通り', '回', '次', '番目'];
+// 「2直線」「2辺」も、「2点」と同じ「数+もの」の形なので入れてある(先生と決めた)
+const COUNTERS = ['つ', '点', '本', '組', '個', '通り', '回', '次', '番目', '直線', '辺'];
 const COUNTED = new RegExp('^\\d+(?=' + COUNTERS.join('|') + ')');
 function parts(v) {
   const out = [];
@@ -480,7 +481,8 @@ function parts(v) {
   for (let i = 0; i < v.length; i++) {
     const c = v[i];
     // 数え方の数字(2つ、2点、3本 …)は、式にしないで日本語と同じふつうの文字で出す。量の数字(半径5、x＝2)は式
-    const count = /\d/.test(c) && !/[\d.]/.test(v[i - 1] || '') ? COUNTED.exec(v.slice(i)) : null;
+    // 「第1四分位数」のように「第」のすぐ後ろの数字も、用語の一部なのでふつうの文字
+    const count = !/\d/.test(c) || /[\d.]/.test(v[i - 1] || '') ? null : v[i - 1] === '第' ? /^\d+/.exec(v.slice(i)) : COUNTED.exec(v.slice(i));
     if (count) { add('text', count[0]); i += count[0].length - 1; }
     else if (JP.test(c) || (c === ' ' && spaceIsText(i))) add('text', c);
     else if (c === '：' && !(/\d/.test(v[i - 1] || '') && /\d/.test(v[i + 1] || ''))) add('text', c);   // 比(1：2)でない「：」は区切り
