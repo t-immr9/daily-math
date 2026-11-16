@@ -1,0 +1,99 @@
+// 表示(KaTeX)の検査。node tests/run.js から呼ばれる
+//  1. 3科目の全問題について、問題文・正解・選択肢を KaTeX で表示して、エラーが1つもないこと(throwOnError: true)
+//  2. 数学I・Aの表示に、KaTeX に直されずに残った「式のための書き方」(^{ ² / √ など)がそのまま出ていないこと
+//  3. 数学IIは、全問題の表示(問題文・正解・解説)が、段階2のときと文字どおり同じであること
+//  4. 教科書の形になっていること(不等号は ≦ ≧、点の名前は立体、∠ △ ° など)
+'use strict';
+const fs = require('fs'), path = require('path');
+const { ROOT, SUBJECTS, load, counter } = require('./lib');
+const katex = require(path.join(ROOT, 'core', 'katex', 'katex.min.js'));
+const J = JSON.stringify;
+const BASE = [2026, 10, 16];
+// KaTeX の HTML から、画面に見える文字だけを取り出す(読み上げ用の MathML と、もとの式の控えは除く)
+const visible = html => html.replace(/<span class="katex-mathml">[\s\S]*?<\/math><\/span>/g, '').replace(/<[^>]+>/g, '');
+
+// ---- 1・2. 全問題が KaTeX で表示できるか、式の書き方が残っていないか ----
+function render(id) {
+  const c = counter(id + ' 表示(KaTeX)');
+  const app = load(id, { date: BASE, katex });
+  const Q = app.json('Q.map(q=>({q:q.q,x:q.x,ch:q.ch||[]}))');
+  let shown = 0;
+  Q.forEach(q => [['問題文', q.q, 'questionHTML'], ['正解', q.x, 'answerHTML'], ...q.ch.map(s => ['選択肢', s, 'choiceHTML'])].forEach(([kind, s, fn]) => {
+    shown++;
+    // 式の部分を1つずつ、エラーを止めない設定(throwOnError: true)で KaTeX にかける
+    const ps = app.json(`parts(${J(s)})`), pure = !ps.some(p => p[0] === 'text');
+    const maths = pure ? [s] : ps.filter(p => p[0] === 'math').map(p => p[1]);
+    let err = '';
+    for (const m of maths) { try { katex.renderToString('\\displaystyle ' + app.run(`tex(${J(m)})`), { throwOnError: true }); } catch (e) { err = m + ' → ' + e.message; } }
+    c.ok(`KaTeX でエラーにならない(${kind}): ${s}`, !err, err);
+    // アプリが実際に画面に出す HTML
+    const html = app.run(`${fn}(${J(s)})`);
+    c.ok(`KaTeX の表示になっている(${kind}): ${s}`, !/class="math"|katex-error/.test(html) && (maths.length === 0 || /class="katex"/.test(html)), html.slice(0, 80));
+    // 式のための書き方が、そのまま画面に出ていない
+    const texts = ps.filter(p => p[0] === 'text').map(p => p[1]).join('');
+    const left = (pure ? '' : texts).match(/[\^{}²√\/_\\A-Za-z0-9＝＋−＜＞≦≧±∠△°′₀-₉]/) || visible(html).match(/[\^{}²\/_\\₀-₉]|√\{/);
+    c.ok(`式の書き方が残っていない(${kind}): ${s}`, !left, left && ('残った文字「' + left[0] + '」 画面の文字: ' + visible(html)));
+  }));
+  c.note = `問題文・正解・選択肢 ${shown} 個`;
+  return c;
+}
+
+// ---- 3. 数学IIは段階2のときと同じ表示か ----
+function suu2Same() {
+  const c = counter('suu2 表示が段階2と同じ');
+  const G = JSON.parse(fs.readFileSync(path.join(__dirname, 'display', 'suu2-stage2.json'), 'utf8'));
+  const app = load('suu2', { date: BASE, katex });
+  const ids = app.json('Q.map(q=>q.id)');
+  c.ok('問題の数が同じ', ids.length === G.length);
+  G.forEach(g => {
+    const i = ids.indexOf(g.id);
+    c.ok('問題文の表示が同じ: ' + g.id, i >= 0 && app.run(`questionHTML(Q[${i}].q)`) === g.question);
+    c.ok('正解の表示が同じ: ' + g.id, i >= 0 && app.run(`answerHTML(Q[${i}].x)`) === g.answer);
+    c.ok('解説の表示が同じ: ' + g.id, i >= 0 && J(app.json(`SUBJECT.explain(Q[${i}]).map(lineHTML)`)) === J(g.explain));
+  });
+  return c;
+}
+
+// ---- 4. 教科書の形(記号の直し方) ----
+function symbols() {
+  const c = counter('表示の約束(記号)');
+  const app = load('suuA', { date: BASE, katex });
+  const tex = s => app.run(`tex(${J(s)})`);
+  const cases = [
+    ['不等号は ≦ ≧(≤ ≥ にしない)', '−2≦x≦4', '-2\\leqq x\\leqq 4'], ['≧', 'x≧2', 'x\\geqq 2'], ['≥ と書いても ≧', 'x≥2', 'x\\geqq 2'], ['＞', 'd＞8', 'd>8'],
+    ['± はそのまま', '1±√2', '1\\pm \\sqrt{2}'], ['分数は縦・√ は根号の中まで', '(−1±√5)/2', '\\frac{-1\\pm \\sqrt{5}}{2}'],
+    ['解の公式', 'x＝(−b±√{□})/2a', 'x=\\frac{-b\\pm \\sqrt{\\square }}{2a}'], ['指数は上付き', 'x²−5x＋6＝0', 'x^{2}-5x+6=0'],
+    ['∠ と °、点の名前は立体', '∠ACB＝50°', '\\angle \\mathrm{ACB}=50^{\\circ}'], ['△', '△ABC', '\\triangle \\mathrm{ABC}'],
+    ['相似 ∽', '△ABC∽△DEF', '\\triangle \\mathrm{ABC}\\backsim \\triangle \\mathrm{DEF}'], ['平行 ∥', 'AB∥CD', '\\mathrm{AB}\\parallel \\mathrm{CD}'], ['垂直 ⊥', 'AB⊥CD', '\\mathrm{AB}\\perp \\mathrm{CD}'],
+    ['弧(弧の記号を上に)', '⌒AB', '\\overset{\\frown}{\\mathrm{AB}}'], ['積 AB·AC', 'AB·AC＝AD·AE', '\\mathrm{AB}\\cdot \\mathrm{AC}=\\mathrm{AD}\\cdot \\mathrm{AE}'],
+    ['O′', 'OO′＝5', "\\mathrm{OO}'=5"], ['直線 ℓ', 'ℓ', '\\ell '], ['平均 x̄', 'x̄＝5', '\\bar{x}=5'], ['s²', 's²＝4', 's^{2}=4'],
+    ['四分位数 Q₁(量の記号は斜体)', 'Q₁＝10', 'Q_{1}=10'], ['比', '1：2', '1:2'], ['小数', '0.25', '0.25'],
+  ];
+  cases.forEach(([name, s, want]) => {
+    const got = tex(s);
+    let err = ''; try { katex.renderToString(got, { throwOnError: true }); } catch (e) { err = e.message; }
+    c.ok(`${name}: ${s}`, got === want && !err, `できた形 ${got} / 決めた形 ${want} ${err}`);
+  });
+  // 日本語まじりの文は「文」と「式」に分かれ、日本語はふつうの文字のまま
+  const parts = s => app.json(`parts(${J(s)})`);
+  const split = [
+    ['∠ACB＝50° のとき，∠BAT', [['math', '∠ACB＝50°'], ['text', ' のとき，'], ['math', '∠BAT']]],
+    ['2以外のすべての実数', [['math', '2'], ['text', '以外のすべての実数']]], ['解なし', [['text', '解なし']]],
+    ['x＜1，3＜x', [['math', 'x＜1'], ['text', '，'], ['math', '3＜x']]],
+    ['(頂点の数)−(辺の数)＋(面の数)', [['text', '(頂点の数)'], ['math', '−'], ['text', '(辺の数)'], ['math', '＋'], ['text', '(面の数)']]],
+    ['線分ABを1：2に内分する点Cの作図', [['text', '線分'], ['math', 'AB'], ['text', 'を'], ['math', '1：2'], ['text', 'に内分する点'], ['math', 'C'], ['text', 'の作図']]],
+    ['x：1，3 ／ y：2，6', [['math', 'x'], ['text', '：'], ['math', '1'], ['text', '，'], ['math', '3'], ['text', ' ／ '], ['math', 'y'], ['text', '：'], ['math', '2'], ['text', '，'], ['math', '6']]],
+    ['(x−1)(x−3)＞0', [['math', '(x−1)(x−3)＞0']]],
+  ];
+  split.forEach(([s, want]) => c.ok('文と式の分け方: ' + s, J(parts(s)) === J(want), J(parts(s))));
+  // KaTeX が読めないときは、今までの visual() の表示になる
+  const noK = load('suuA', { date: BASE });
+  c.ok('KaTeX が読めないときは visual() の表示', noK.run(`questionHTML('x²')`) === noK.run('`<span class="math">${visual("x²")}</span>`'));
+  // 入力欄は visual() のまま(KaTeX にしない)
+  c.ok('入力欄は visual() のまま', /function draw\(id\) \{[\s\S]{0,160}visual\(v\)/.test(fs.readFileSync(path.join(ROOT, 'core', 'drill.js'), 'utf8')));
+  return c;
+}
+
+module.exports = ids => [...ids.map(render), ...(ids.includes('suu2') ? [suu2Same()] : []), symbols()];
+// 単独でも使える部品(review.html の確認用ではなく、テスト用)
+module.exports.visible = visible;

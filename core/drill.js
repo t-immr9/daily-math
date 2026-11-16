@@ -6,7 +6,6 @@
 //   SUBJECT.plan         単元の一覧
 //   SUBJECT.keys         単元ごとの専用キー { byType:{型:キー}, byUnit:{単元:キー}, other:キー }
 //   SUBJECT.judge        答えの比べ方 { ineq, vars, degree, decimal }
-//   SUBJECT.display      問題・正解の表示 'visual' / 'katex'
 //   SUBJECT.explain      解説を作る関数(なければ解説は出さない)
 //   SUBJECT.extras       問題の行の4番目=図、5番目=選択肢 を読むか
 //   SUBJECT.monthNav     月の移動ボタンを終了画面にも出し、今月より先で止めるか
@@ -272,7 +271,8 @@ function canonAns(v) {
 /* ============================================================
  * 6. 式の表示
  *    式の書き方: ^{…} が上付き、[3]√{…} が3乗根、√{…} が平方根、A/B が縦の分数。
- *    visual() は HTML で、tex() + KX() は KaTeX で表示する。入力欄はいつも visual()。
+ *    問題文・正解・選択肢・解説は KaTeX(tex() で LaTeX に直して KX() で表示)。入力欄は visual()(HTML)。
+ *    KaTeX が読めないときは、どこも visual() の表示になる。
  * ============================================================ */
 function visual(v) {
   const it = [];
@@ -357,9 +357,17 @@ function tex(v) {
     }
     return v.length;
   };
-  const G = { α: '\\alpha ', β: '\\beta ', θ: '\\theta ', π: '\\pi ' };
-  const O = { '＝': '=', '=': '=', '＋': '+', '+': '+', '−': '-', '-': '-', '×': '\\times ', '÷': '\\div ', '＜': '<', '≤': '\\leqq ', '：': ':', ',': ',\\ ' };
-  const isT = c => c && /[^\x00-\x7f]/.test(c) && !G[c] && !O[c] && !'²°√'.includes(c);   // 日本語などの文字
+  // 1文字で1つのかたまりになる記号(ギリシャ文字、∠ △ など)
+  const G = { α: '\\alpha ', β: '\\beta ', θ: '\\theta ', π: '\\pi ', '∠': '\\angle ', '△': '\\triangle ', 'ℓ': '\\ell ', '□': '\\square ' };
+  // 演算・関係の記号。不等号は教科書の形(≦ ≧)にする
+  const O = {
+    '＝': '=', '=': '=', '＋': '+', '+': '+', '−': '-', '-': '-', '×': '\\times ', '÷': '\\div ', '±': '\\pm ', '·': '\\cdot ', '⋅': '\\cdot ',
+    '＜': '<', '＞': '>', '≤': '\\leqq ', '≦': '\\leqq ', '≥': '\\geqq ', '≧': '\\geqq ',
+    '∽': '\\backsim ', '∥': '\\parallel ', '⊥': '\\perp ', '：': ':', ',': ',\\ '
+  };
+  const SUB = { '₀': 0, '₁': 1, '₂': 2, '₃': 3, '₄': 4, '₅': 5, '₆': 6, '₇': 7, '₈': 8, '₉': 9 };   // 下付きの数字(Q₁ など)
+  const BAR = '̄̅';                                                                       // 文字の上の横線(x̄ など)
+  const isT = c => c && /[^\x00-\x7f]/.test(c) && !G[c] && !O[c] && !(c in SUB) && !('²°√′⌒' + BAR).includes(c);   // 日本語などの文字
   // 直前のかたまりに上付きを付ける
   const up = h => {
     const L = it[it.length - 1];
@@ -400,6 +408,19 @@ function tex(v) {
     else if (c === '/') { it.push({ s: true }); i++; }
     else if (G[c]) { it.push({ t: G[c], a: true }); i++; }
     else if (O[c]) { it.push({ t: O[c] }); i++; }
+    else if (c in SUB) { up(`_{${SUB[c]}}`); i++; }                       // Q₁ → Q_{1}
+    else if (c === '′') { up("'"); i++; }                                 // O′
+    else if (v[i + 1] && BAR.includes(v[i + 1])) { it.push({ t: `\\bar{${c}}`, a: true }); i += 2; }   // x̄(平均)
+    else if (c === '⌒' && (m = /^[A-Z]+/.exec(v.slice(i + 1)))) {        // ⌒AB → 弧AB(弧の記号を上に)
+      it.push({ t: `\\overset{\\frown}{\\mathrm{${m[0]}}}`, a: true });
+      i += 1 + m[0].length;
+    }
+    else if (m = /^[A-Z]+/.exec(v.slice(i))) {
+      // 大文字は点・図形の名前なので立体(A、AB、ABC)。下付きが付く1文字(Q₁)は量の記号なので斜体
+      const quantity = m[0].length === 1 && v[i + 1] in SUB;
+      it.push({ t: quantity ? c : `\\mathrm{${m[0]}}`, a: true });
+      i += m[0].length;
+    }
     else if (isT(c) || (c === ' ' && isT(v.slice(i).trimStart()[0]))) {
       let j = i;
       while (j < v.length && (isT(v[j]) || v[j] === ' ')) j++;
@@ -429,11 +450,67 @@ function KX(v) {
   if (typeof katex !== 'undefined') try { return katex.renderToString('\\displaystyle ' + tex(v), { throwOnError: true }); } catch (e) {}
   return `<span class="math">${visual(v)}</span>`;
 }
-// 問題・正解・解説を、科目の表示のしかた(SUBJECT.display)で HTML にする
-const KATEX = SUBJECT.display === 'katex';
-const questionHTML = v => KATEX ? KX(v) : visual(v);
-const answerHTML = v => KATEX ? '<span class="ans">' + KX(v) + '</span>' : '<span class="math ans">' + visual(v) + '</span>';
-const lineHTML = v => KATEX ? KX(v) : `<span class="math">${visual(v)}</span>`;
+// 日本語まじりの文字列を、「文」と「式」に分ける。式だけを KaTeX にし、日本語はふつうの文字のまま出す
+// (1つの式にまとめると、長い問題文がスマホの画面で折り返せないため)。問題のデータは変えず、表示するときだけ分ける。
+//   文: 日本語の文字、「，」などの区切り、空白、日本語を囲むかっこ
+//   式: それ以外(数字・英字・記号)
+const JP = /[ぁ-んァ-ヶー一-龠々、。，「」・／]/;
+function parts(v) {
+  const out = [];
+  const add = (kind, s) => {
+    if (!s) return;
+    const last = out[out.length - 1];
+    if (last && last[0] === kind) last[1] += s; else out.push([kind, s]);
+  };
+  // 空白は、前後のどちらかが日本語(または端)のときだけ「文」。式の中の空白(sin θ)は式のまま
+  const spaceIsText = i => {
+    const before = v.slice(0, i).trimEnd().slice(-1), after = v.slice(i).trimStart()[0];
+    return !before || !after || JP.test(before) || JP.test(after);
+  };
+  for (let i = 0; i < v.length; i++) {
+    const c = v[i];
+    if (JP.test(c) || (c === ' ' && spaceIsText(i))) add('text', c);
+    else if (c === '：' && !(/\d/.test(v[i - 1] || '') && /\d/.test(v[i + 1] || ''))) add('text', c);   // 比(1：2)でない「：」は区切り
+    else if (c === '(') {
+      const e = close(v, i), inner = v.slice(i + 1, e);
+      if (e < v.length && JP.test(inner)) {            // (外接円の中心) のように、日本語を囲むかっこ
+        add('text', '(');
+        parts(inner).forEach(p => add(p[0], p[1]));
+        add('text', ')');
+      } else add('math', v.slice(i, e + 1));           // 式のかっこは、中身ごと式にする
+      i = e;
+    }
+    else add('math', c);
+  }
+  return out;
+}
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+// 問題文・正解・選択肢を HTML にする。式だけの文字列は KX() と同じ。KaTeX が読めないときは plain() の表示になる
+function mathHTML(v, plain) {
+  plain = plain || (s => `<span class="math">${visual(s)}</span>`);
+  if (typeof katex === 'undefined') return plain(v);
+  const ps = parts(v);
+  if (!ps.some(p => p[0] === 'text')) return KX(v);
+  try {
+    let html = '';
+    ps.forEach(([kind, s], k) => {
+      if (kind === 'text') { html += esc(s); return; }
+      const math = katex.renderToString('\\displaystyle ' + tex(s), { throwOnError: true });
+      // 式のすぐ後ろの「，」「。」などは、式と同じ行に置く(区切りの記号が行の先頭に来ないように)
+      const next = ps[k + 1], glue = next ? /^[，、。)]+/.exec(next[1]) : null;
+      if (glue) {
+        html += '<span class="nb">' + math + esc(glue[0]) + '</span>';
+        next[1] = next[1].slice(glue[0].length);
+      } else html += math;
+    });
+    return '<span class="mixed">' + html + '</span>';
+  } catch (e) { return plain(v); }
+}
+const questionHTML = v => mathHTML(v);
+const answerHTML = v => '<span class="ans">' + mathHTML(v) + '</span>';
+const choiceHTML = v => mathHTML(v, esc);
+// 解説の1行(1行を1つの式として表示する)
+const lineHTML = v => KX(v);
 
 /* ============================================================
  * 7. 入力欄
@@ -731,7 +808,7 @@ function render() {
   $('#question').innerHTML = questionHTML(q.q);
   $('#instruction').textContent = q.i || '';
   // 選択肢と図(問題にあるときだけ)
-  $('#choices').innerHTML = (q.ch || []).map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${c.replace(/[&<>]/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[s]))}</span></li>`).join('');
+  $('#choices').innerHTML = (q.ch || []).map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${choiceHTML(c)}</span></li>`).join('');
   $('#figure').innerHTML = q.fig ? FIG[q.fig[0]](...q.fig.slice(1)) : '';
   // 入力欄は、ふつう(n)・分数(f)・合成(s)のどれか1つを出す
   ['normal', 'fraction', 'synthesis'].forEach(x => $('#' + x).classList.add('hide'));

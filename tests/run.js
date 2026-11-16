@@ -25,6 +25,9 @@ for (const id of ids) {
 // 3. 科目の混ざりがないこと
 if (!only) parts.push(core.storage());
 
+// 4. 表示(KaTeX): 全問題がエラーなく表示できる、数学IIは段階2と同じ、記号は教科書の形
+parts.push(...require('./display')(ids));
+
 let pass = 0, fail = 0;
 console.log('');
 for (const c of parts) {

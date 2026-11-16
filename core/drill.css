@@ -125,3 +125,11 @@ textarea{width:100%;font:12px monospace;border:1px solid #cbd5e1;border-radius:1
   .figbox svg{max-height:112px}
   .figbox{margin-top:4px}
 }
+
+/* 問題文・正解の表示(KaTeX)。3科目共通 */
+.feedback .ans{font-size:1.2em;vertical-align:middle;color:#172033;padding:.3em 0;display:inline-block}
+.question .katex{font-size:1.25em}
+/* 日本語まじりの文(.mixed): 日本語はふつうの文字、式だけ KaTeX。文の途中で折り返せる */
+.mixed{white-space:normal}
+.mixed .katex,.question .mixed .katex{font-size:1.08em}
+.mixed .nb{white-space:nowrap}

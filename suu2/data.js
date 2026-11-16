@@ -19,7 +19,6 @@ const SUBJECT = {
     degree: false,       // 「°」は外さない
     decimal: true,       // 小数を1つの数として読む(数学IIに小数の答えはないので、どちらでも判定は同じ)
   },
-  display: 'katex',      // 問題・正解・解説を KaTeX で表示する
   defaultUnit: 'trig',   // u を書いていない問題(はじめの三角関数の問題)の単元
   monthNav: true,        // 月の移動ボタンを終了画面にも出し、今月より先へは進めないようにする
 };

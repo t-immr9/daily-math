@@ -21,7 +21,6 @@ const SUBJECT = {
     degree: false,       // 「°」は外さない
     decimal: true,       // 小数(2.5 など)を1つの数として読む
   },
-  display: 'visual',     // 問題・正解の表示のしかた(段階3で katex にそろえる)
   monthNav: true,        // 月の移動ボタンを終了画面にも出し、今月より先へは進めないようにする
 };
 // bank(…) の呼び出しは、ここでは「ためておく」だけ。問題に直すのは core/drill.js(あとで読みこまれる)

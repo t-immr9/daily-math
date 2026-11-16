@@ -20,7 +20,6 @@ const SUBJECT = {
     degree: true,        // 「°」は付けても付けなくても正解
     decimal: true,       // 小数(2.5 など)を1つの数として読む
   },
-  display: 'visual',     // 問題・正解の表示のしかた(段階3で katex にそろえる)
   extras: true,          // 問題の行の4番目が図、5番目が選択肢(選択肢のある問題は、並び順まで完全一致で判定)
   monthNav: false,       // 月の移動ボタンは「記録」タブだけ(終了画面には出さない)
 };
