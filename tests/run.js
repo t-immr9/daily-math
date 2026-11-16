@@ -34,6 +34,9 @@ parts.push(...require('./unify')(ids));
 // 6. 段階4: 解説(全問題にある、最後の行が正解と同じ、途中の計算が正しい、KaTeX で表示できる)
 parts.push(...require('./kai')(ids));
 
+// 7. 段階5: 引き継ぎコードの科目の印(同じ科目は読みこむ、違う科目は読みこまない、今までのコードは読める)
+parts.push(...require('./codes')(ids));
+
 let pass = 0, fail = 0;
 console.log('');
 for (const c of parts) {

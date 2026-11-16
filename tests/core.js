@@ -76,8 +76,11 @@ function codes(id) {
   };
   G.codes.forEach(g => {
     const made = load(id, { date: BASE, katex: katexStub, stored: J(g.stored) }).run('exportCode()');
-    // 記録ファイルはキーの順をそろえて書き出してあるので、コードの文字列ではなく中身で比べる
-    c.ok('同じ記録から同じ中身のコードができる: ' + g.name, same(JSON.parse(atob(made)), g.decoded), atob(made));
+    // 段階5で、新しく書き出すコードは v:2 になり、科目の印 s が付いた。スタンプ・復習・単元の中身は、今までのコード(記録の decoded)と同じ
+    const now = JSON.parse(atob(made));
+    c.ok('同じ記録から、中身(スタンプ・復習・単元)が同じコードができる: ' + g.name,
+      now.v === 2 && now.s === id && same({ days: now.days, wrong: now.wrong, units: now.units }, { days: g.decoded.days, wrong: g.decoded.wrong, units: g.decoded.units }), atob(made));
+    c.ok('記録にある今までのコードは v:1(科目の印なし)のまま: ' + g.name, g.decoded.v === 1 && !('s' in g.decoded) && same(JSON.parse(atob(g.code)), g.decoded));
     c.ok('今までのコードを空の端末に読みこめる: ' + g.name, same(imported(g.code), g.importedIntoEmpty), J(imported(g.code)));
     c.ok('今までのコードを記録のある端末に読みこめる: ' + g.name, same(imported(g.code, stamps3), g.importedIntoStamps3), J(imported(g.code, stamps3)));
   });
@@ -100,11 +103,12 @@ function storage() {
     c.ok(`${SUBJECTS[id].name}の科目の印(id)`, app.run('SUBJECT.id') === id);
     c.ok(`${SUBJECTS[id].name}: 1日5問・復習は2問まで`, app.run('DAILY') === 5 && app.run('REVIEW_MAX') === 2);
     c.ok(`${SUBJECTS[id].name}: 記録はその科目の保存名にだけ書く`, same(Object.keys(app.store), [SUBJECTS[id].storage]), J(Object.keys(app.store)));
-    c.ok(`${SUBJECTS[id].name}: 引き継ぎコードの形は v:1 のまま`, same(Object.keys(JSON.parse(atob(app.run('exportCode()')))), ['v', 'days', 'wrong', 'units']) && JSON.parse(atob(app.run('exportCode()'))).v === 1);
+    c.ok(`${SUBJECTS[id].name}: 新しい引き継ぎコードの形は {v:2, s:科目, days, wrong, units}`, same(Object.keys(JSON.parse(atob(app.run('exportCode()')))), ['v', 's', 'days', 'wrong', 'units']) && JSON.parse(atob(app.run('exportCode()'))).v === 2 && JSON.parse(atob(app.run('exportCode()'))).s === id);
   }
   c.ok('3科目の保存名が互いに違う', new Set(names).size === 3, names.join(' / '));
   const drill = source('core/drill.js');
-  c.ok('共通エンジンに科目名で分ける if がない', !/SUBJECT\.id\s*[!=]==?|['"]suu[12A]['"]/.test(drill));
+  // 科目の印(suu1 など)と比べて動きを分けていない。引き継ぎコードの科目の印を SUBJECT.id と比べるのと、科目名の表(SUBJECT_NAMES)はよい
+  c.ok('共通エンジンに科目名で分ける if がない', !/SUBJECT\.id\s*[!=]==?\s*['"]|['"]suu[12A]['"]/.test(drill));
   c.ok('外部のサーバー・CDN を使っていない', ['index.html', 'suu1/index.html', 'suu2/index.html', 'suuA/index.html', 'core/drill.js', 'core/drill.css', 'core/figs.js']
     .every(f => !/(src|href)\s*=\s*["']?(https?:)?\/\//.test(source(f)) && !/url\(\s*["']?https?:/.test(source(f))));
   return c;

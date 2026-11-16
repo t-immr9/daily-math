@@ -12,7 +12,7 @@
 //   SUBJECT.defaultUnit  u のない問題の単元
 //
 // 生徒の記録を守る約束(変えない): 保存名、P.days[日付]={completed:true,score}、問題 ID、
-// 引き継ぎコード {v:1,days,wrong,units}、1日5問(DAILY)、復習は2問まで(REVIEW_MAX)
+// 今までの引き継ぎコード {v:1,days,wrong,units} が読めること、1日5問(DAILY)、復習は2問まで(REVIEW_MAX)
 
 /* ============================================================
  * 1. 科目の設定を受け取る
@@ -25,6 +25,8 @@ const KEYSET = SUBJECT.keys || {};
 const ALL = ['sin', 'cos', 'tan', '√', '分数', 'π', 'α', 'β', 'θ', '(', ')', '＋', '−', '²', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
 // 選択肢の記号(選択肢はこの順に表示する)
 const CHOICE_MARKS = ['ア', 'イ', 'ウ', 'エ'];
+// 科目の印(引き継ぎコードに入れる)と、画面に出す科目名
+const SUBJECT_NAMES = { suu1: '数学I', suu2: '数学II', suuA: '数学A' };
 
 /* ============================================================
  * 2. 問題を作る
@@ -87,7 +89,7 @@ function pageHTML() {
     // --- 「記録・単元」タブ ---
     '<div id="menu" class="hide"><h2>記録</h2>' + stats('2') + menuNav + '<div class="calendar" id="calendar2"></div>' +
     '<h2>出題する単元</h2><p class="note">習った単元だけを選んでください。選んだ単元から、毎日の問題が出ます。</p><div id="units"></div><p class="note" id="unitNote"></p>' +
-    '<h2>記録の引き継ぎ</h2><p class="note">機種変更やブラウザのデータ削除に備えて、コードを保存しておけます。新しい端末では、下の欄に貼り付けて読み込みます。</p>' +
+    '<h2>記録の引き継ぎ</h2><p class="note">機種変更やブラウザのデータ削除に備えて、コードを保存しておけます。新しい端末では、下の欄に貼り付けて読み込みます。コードは科目ごとに別です(これは' + SUBJECT_NAMES[SUBJECT.id] + 'のコード)。</p>' +
     '<textarea id="code" rows="3" readonly></textarea><button class="action" id="copy">コードをコピー</button>' +
     '<textarea id="codeIn" rows="2" placeholder="保存したコードをここに貼り付け"></textarea><button class="action" id="load">コードを読み込む</button><p class="note" id="codeNote"></p></div>' +
     // --- 「今日の問題」タブ ---
@@ -798,14 +800,28 @@ function showTab(t) {
     $('#unitNote').textContent = '';
   }
 }
-// 引き継ぎコード(今までのコードが読めなくなるので、形を変えない)
+// 引き継ぎコード
+//   新しいコード(v:2): 科目の印 s が入っている。違う科目のコードは読みこまない(スタンプが混ざらないように)
+//   今までのコード(v:1): 科目の印がない。今までどおり読みこむ(生徒が控えてあるコードを使えるように)
+const READ_ERROR = 'コードを読み取れませんでした。';
+let importMessage = '';   // 読みこめなかったときに画面に出す文
 function exportCode() {
-  return btoa(JSON.stringify({ v: 1, days: P.days, wrong: P.wrong, units: P.units }));
+  return btoa(JSON.stringify({ v: 2, s: SUBJECT.id, days: P.days, wrong: P.wrong, units: P.units }));
 }
 function importCode(t) {
+  importMessage = READ_ERROR;
   try {
     const o = JSON.parse(atob(t.trim()));
     if (!o || typeof o.days !== 'object') throw 0;
+    if (o.v !== 1 && o.v !== 2) throw 0;
+    if (o.v === 2) {
+      const name = SUBJECT_NAMES[o.s];
+      if (!name) throw 0;
+      if (o.s !== SUBJECT.id) {   // 違う科目のコード: 記録は1つも変えない
+        importMessage = `これは${name}の記録のコードです。${name}の毎日3分数学で入力してください。`;
+        return false;
+      }
+    }
     // スタンプは、この端末にない日・この端末でまだ終わっていない日だけを足す
     for (const k in o.days) if (!P.days[k] || (o.days[k].completed && !P.days[k].completed)) P.days[k] = o.days[k];
     Object.assign(P.wrong, o.wrong || {});
@@ -814,6 +830,7 @@ function importCode(t) {
       if (u.length) P.units = u;
     }
     setStore(JSON.stringify(P));
+    importMessage = '';
     return true;
   } catch (e) { return false; }
 }
@@ -935,7 +952,7 @@ $('#load').onclick = () => {
   if (importCode($('#codeIn').value)) {
     $('#codeNote').textContent = '読み込みました。画面を更新します。';
     setTimeout(() => location.reload(), 600);
-  } else $('#codeNote').textContent = 'コードを読み取れませんでした。';
+  } else $('#codeNote').textContent = importMessage || READ_ERROR;
 };
 
 /* ============================================================
