@@ -46,16 +46,16 @@ document.querySelector('main').remove();
   rv.className = REVIEW;
   const choices = (q, fn) => q.ch ? '<ol class="choices">' + q.ch.map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${fn(c)}</span></li>`).join('') + '</ol>' : '';
   // 今までの表示(visual)と、新しい表示(KaTeX)
-  const oldCell = q => `<div class="cell"><div class="lab">今までの表示</div><div class="formula math">${visual(q.q)}</div>${choices(q, esc)}<div class="ansline">正解は <span class="math ans">${visual(q.x)}</span></div></div>`;
-  const newCell = q => `<div class="cell new"><div class="lab">新しい表示(KaTeX)</div><div class="formula math">${questionHTML(q.q)}</div>${choices(q, choiceHTML)}<div class="ansline">正解は ${answerHTML(q.x)}</div></div>`;
+  const oldCell = q => `<div class="cell"><div class="lab">今までの表示</div><div class="formula math">${visual(q.q)}</div><div class="instruction">${esc(q.i || '')}</div>${choices(q, esc)}<div class="ansline">正解は <span class="math ans">${visual(q.x)}</span></div></div>`;
+  const newCell = q => `<div class="cell new"><div class="lab">新しい表示(KaTeX)</div><div class="formula math">${questionHTML(q.q)}</div><div class="instruction">${instructionHTML(q.i || '')}</div>${choices(q, choiceHTML)}<div class="ansline">正解は ${answerHTML(q.x)}</div></div>`;
   let n = 0, html = `<h1>表示の確認(先生用)— ${esc(SUBJECT.title)}</h1>` +
     `<div class="pick"><a href="?s=suu1" class="${REVIEW === 'suu1' ? 'on' : ''}">数学I</a><a href="?s=suuA" class="${REVIEW === 'suuA' ? 'on' : ''}">数学A</a></div>` +
-    `<p class="note">全 ${Q.length} 問を単元ごとに並べています。左(スマホでは上)が今までの表示、右(下)が新しい表示です。変わるのは問題文・正解・選択肢の表示だけで、入力欄・キー・判定は変わりません。</p>`;
+    `<p class="note">全 ${Q.length} 問を単元ごとに並べています。左(スマホでは上)が今までの表示、右(下)が新しい表示です。問題文の下の小さい字が指示の文です。変わるのは問題文・指示・正解・選択肢の表示だけで、入力欄・キー・判定は変わりません。</p>`;
   PLAN.forEach(e => {
     html += `<h2>${esc(e.sec)}:${esc(e.name)}(${pool(e).length}問)</h2>`;
     pool(e).forEach(q => {
       n++;
-      html += `<div class="row"><div class="ins"><b>${n}</b>${esc(q.i || '')}</div><div class="pair">${oldCell(q)}${newCell(q)}</div></div>`;
+      html += `<div class="row"><div class="ins"><b>${n}</b></div><div class="pair">${oldCell(q)}${newCell(q)}</div></div>`;
     });
   });
   rv.innerHTML = html;

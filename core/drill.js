@@ -8,6 +8,7 @@
 //   SUBJECT.judge        答えの比べ方 { ineq, vars, degree, decimal }
 //   SUBJECT.explain      解説を作る関数(なければ解説は出さない)
 //   SUBJECT.extras       問題の行の4番目=図、5番目=選択肢 を読むか
+//   SUBJECT.pointNames   大文字(A、AB)を点・図形の名前として立体で表示するか(図形の科目)
 //   SUBJECT.monthNav     月の移動ボタンを終了画面にも出し、今月より先で止めるか
 //   SUBJECT.defaultUnit  u のない問題の単元
 //
@@ -416,10 +417,16 @@ function tex(v) {
       i += 1 + m[0].length;
     }
     else if (m = /^[A-Z]+/.exec(v.slice(i))) {
-      // 大文字は点・図形の名前なので立体(A、AB、ABC)。下付きが付く1文字(Q₁)は量の記号なので斜体
-      const quantity = m[0].length === 1 && v[i + 1] in SUB;
-      it.push({ t: quantity ? c : `\\mathrm{${m[0]}}`, a: true });
-      i += m[0].length;
+      // 大文字: 図形の科目(SUBJECT.pointNames)では点・図形の名前なので立体(A、AB、ABC)。
+      // ほかの科目では量の記号(判別式 D など)なので斜体。下付きが付く1文字(Q₁)も量の記号なので斜体
+      const quantity = !SUBJECT.pointNames || (m[0].length === 1 && v[i + 1] in SUB);
+      if (quantity) { it.push({ t: c, a: true }); i++; }
+      else {
+        it.push({ t: `\\mathrm{${m[0]}}`, a: true });
+        i += m[0].length;
+        // 立方体ABCD−EFGH の「−」は名前のつなぎなので、引き算のような間隔をあけない
+        if (/^[−-][A-Z]/.test(v.slice(i))) { it.push({ t: '{-}' }); i++; }
+      }
     }
     else if (isT(c) || (c === ' ' && isT(v.slice(i).trimStart()[0]))) {
       let j = i;
@@ -455,6 +462,9 @@ function KX(v) {
 //   文: 日本語の文字、「，」などの区切り、空白、日本語を囲むかっこ
 //   式: それ以外(数字・英字・記号)
 const JP = /[ぁ-んァ-ヶー一-龠々、。，「」・／]/;
+// 数え方のことば(助数詞)。数字のすぐ後ろにこれが続くとき、その数字は「数え方の数字」
+const COUNTERS = ['つ', '点', '本', '組', '個', '通り', '回', '次', '番目'];
+const COUNTED = new RegExp('^\\d+(?=' + COUNTERS.join('|') + ')');
 function parts(v) {
   const out = [];
   const add = (kind, s) => {
@@ -469,7 +479,10 @@ function parts(v) {
   };
   for (let i = 0; i < v.length; i++) {
     const c = v[i];
-    if (JP.test(c) || (c === ' ' && spaceIsText(i))) add('text', c);
+    // 数え方の数字(2つ、2点、3本 …)は、式にしないで日本語と同じふつうの文字で出す。量の数字(半径5、x＝2)は式
+    const count = /\d/.test(c) && !/[\d.]/.test(v[i - 1] || '') ? COUNTED.exec(v.slice(i)) : null;
+    if (count) { add('text', count[0]); i += count[0].length - 1; }
+    else if (JP.test(c) || (c === ' ' && spaceIsText(i))) add('text', c);
     else if (c === '：' && !(/\d/.test(v[i - 1] || '') && /\d/.test(v[i + 1] || ''))) add('text', c);   // 比(1：2)でない「：」は区切り
     else if (c === '(') {
       const e = close(v, i), inner = v.slice(i + 1, e);
@@ -509,6 +522,8 @@ function mathHTML(v, plain) {
 const questionHTML = v => mathHTML(v);
 const answerHTML = v => '<span class="ans">' + mathHTML(v) + '</span>';
 const choiceHTML = v => mathHTML(v, esc);
+// 指示の文(問題文の下の小さい字)。式がまったくない文は、今までどおりの文字だけ
+const instructionHTML = v => parts(v).some(p => p[0] === 'math') ? mathHTML(v, esc) : esc(v);
 // 解説の1行(1行を1つの式として表示する)
 const lineHTML = v => KX(v);
 
@@ -806,7 +821,7 @@ function render() {
   $('#count').textContent = `${index + 1}/${daily.length}`;
   $('#bar').style.width = (index + 1) / daily.length * 100 + '%';
   $('#question').innerHTML = questionHTML(q.q);
-  $('#instruction').textContent = q.i || '';
+  $('#instruction').innerHTML = instructionHTML(q.i || '');
   // 選択肢と図(問題にあるときだけ)
   $('#choices').innerHTML = (q.ch || []).map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${choiceHTML(c)}</span></li>`).join('');
   $('#figure').innerHTML = q.fig ? FIG[q.fig[0]](...q.fig.slice(1)) : '';

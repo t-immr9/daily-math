@@ -1,0 +1,27 @@
+[
+ {
+  "instruction": "sin θ と cos θ を使って表しなさい",
+  "questions": 1,
+  "html": "<span class=\"mixed\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\sin \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">sin</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> と <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\cos \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">cos</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> を使って表しなさい</span>"
+ },
+ {
+  "instruction": "sin θ と cos θ の両方を使って表しなさい",
+  "questions": 1,
+  "html": "<span class=\"mixed\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\sin \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">sin</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> と <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\cos \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">cos</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> の両方を使って表しなさい</span>"
+ },
+ {
+  "instruction": "cos θ だけを使って表しなさい",
+  "questions": 1,
+  "html": "<span class=\"mixed\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\cos \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">cos</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> だけを使って表しなさい</span>"
+ },
+ {
+  "instruction": "sin θ だけを使って表しなさい",
+  "questions": 1,
+  "html": "<span class=\"mixed\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle \\sin \\theta </annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mop\">sin</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.02778em;\">θ</span></span></span></span> だけを使って表しなさい</span>"
+ },
+ {
+  "instruction": "x の値を求めなさい",
+  "questions": 12,
+  "html": "<span class=\"mixed\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>x</mi></mstyle></mrow><annotation encoding=\"application/x-tex\">\\displaystyle x</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span></span></span></span> の値を求めなさい</span>"
+ }
+]

@@ -16,9 +16,10 @@ const visible = html => html.replace(/<span class="katex-mathml">[\s\S]*?<\/math
 function render(id) {
   const c = counter(id + ' 表示(KaTeX)');
   const app = load(id, { date: BASE, katex });
-  const Q = app.json('Q.map(q=>({q:q.q,x:q.x,ch:q.ch||[]}))');
+  const Q = app.json('Q.map(q=>({q:q.q,x:q.x,i:q.i||"",ch:q.ch||[]}))');
+  const counted = new RegExp('\\d+(?=' + app.json('COUNTERS').join('|') + ')', 'g');   // 数え方の数字(ふつうの文字で出すのが正しい)
   let shown = 0;
-  Q.forEach(q => [['問題文', q.q, 'questionHTML'], ['正解', q.x, 'answerHTML'], ...q.ch.map(s => ['選択肢', s, 'choiceHTML'])].forEach(([kind, s, fn]) => {
+  Q.forEach(q => [['問題文', q.q, 'questionHTML'], ['正解', q.x, 'answerHTML'], ...(q.i ? [['指示', q.i, 'instructionHTML']] : []), ...q.ch.map(s => ['選択肢', s, 'choiceHTML'])].forEach(([kind, s, fn]) => {
     shown++;
     // 式の部分を1つずつ、エラーを止めない設定(throwOnError: true)で KaTeX にかける
     const ps = app.json(`parts(${J(s)})`), pure = !ps.some(p => p[0] === 'text');
@@ -30,11 +31,11 @@ function render(id) {
     const html = app.run(`${fn}(${J(s)})`);
     c.ok(`KaTeX の表示になっている(${kind}): ${s}`, !/class="math"|katex-error/.test(html) && (maths.length === 0 || /class="katex"/.test(html)), html.slice(0, 80));
     // 式のための書き方が、そのまま画面に出ていない
-    const texts = ps.filter(p => p[0] === 'text').map(p => p[1]).join('');
+    const texts = ps.filter(p => p[0] === 'text').map(p => p[1]).join('|').replace(counted, '');
     const left = (pure ? '' : texts).match(/[\^{}²√\/_\\A-Za-z0-9＝＋−＜＞≦≧±∠△°′₀-₉]/) || visible(html).match(/[\^{}²\/_\\₀-₉]|√\{/);
     c.ok(`式の書き方が残っていない(${kind}): ${s}`, !left, left && ('残った文字「' + left[0] + '」 画面の文字: ' + visible(html)));
   }));
-  c.note = `問題文・正解・選択肢 ${shown} 個`;
+  c.note = `問題文・正解・指示・選択肢 ${shown} 個`;
   return c;
 }
 
@@ -51,6 +52,16 @@ function suu2Same() {
     c.ok('正解の表示が同じ: ' + g.id, i >= 0 && app.run(`answerHTML(Q[${i}].x)`) === g.answer);
     c.ok('解説の表示が同じ: ' + g.id, i >= 0 && J(app.json(`SUBJECT.explain(Q[${i}]).map(lineHTML)`)) === J(g.explain));
   });
+  // 指示の文: 式のない文は今までどおりの文字だけ。式のある文(表示が変わったもの)は、記録した新しい表示と同じ
+  const C = JSON.parse(fs.readFileSync(path.join(__dirname, 'display', 'suu2-instructions.json'), 'utf8'));
+  const all = [...new Set(app.json('Q.map(q=>q.i||"")'))].filter(Boolean);
+  const esc = s => s.replace(/[&<>]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[x]));
+  all.forEach(s => {
+    const html = app.run(`instructionHTML(${J(s)})`), rec = C.find(x => x.instruction === s);
+    if (rec) c.ok('指示の表示が、記録した新しい表示と同じ: ' + s, html === rec.html);
+    else c.ok('指示の表示が今までと同じ(文字だけ): ' + s, html === esc(s), html);
+  });
+  c.ok('表示が変わった指示は、記録にあるものだけ', C.every(x => all.includes(x.instruction)));
   return c;
 }
 
@@ -84,7 +95,31 @@ function symbols() {
     ['線分ABを1：2に内分する点Cの作図', [['text', '線分'], ['math', 'AB'], ['text', 'を'], ['math', '1：2'], ['text', 'に内分する点'], ['math', 'C'], ['text', 'の作図']]],
     ['x：1，3 ／ y：2，6', [['math', 'x'], ['text', '：'], ['math', '1'], ['text', '，'], ['math', '3'], ['text', ' ／ '], ['math', 'y'], ['text', '：'], ['math', '2'], ['text', '，'], ['math', '6']]],
     ['(x−1)(x−3)＞0', [['math', '(x−1)(x−3)＞0']]],
+    // 数え方の数字(2つ・2点・3本 …)はふつうの文字。量の数字(半径5、3)は式のまま
+    ['半径5と3の2つの円が2点で交わるとき，d の値の範囲', [['text', '半径'], ['math', '5'], ['text', 'と'], ['math', '3'], ['text', 'の2つの円が2点で交わるとき，'], ['math', 'd'], ['text', ' の値の範囲']]],
+    ['正四面体の1つの頂点に集まる面の数', [['text', '正四面体の1つの頂点に集まる面の数']]],
+    ['2点A，Bから等しい距離にある点の集まり', [['text', '2点'], ['math', 'A'], ['text', '，'], ['math', 'B'], ['text', 'から等しい距離にある点の集まり']]],
+    ['△ABCの重心は，どの3本の線の交点か', [['math', '△ABC'], ['text', 'の重心は，どの3本の線の交点か']]],
+    ['2組の辺', [['text', '2組の辺']]], ['何個ありますか', [['text', '何個ありますか']]], ['12個', [['text', '12個']]], ['3通り', [['text', '3通り']]], ['2回', [['text', '2回']]],
+    ['2次方程式を解きなさい(解が2つのときは「，」で区切る)', [['text', '2次方程式を解きなさい(解が2つのときは「，」で区切る)']]],
+    ['度数が上の順のとき、3番目の階級までの累積度数を求めなさい', [['text', '度数が上の順のとき、3番目の階級までの累積度数を求めなさい']]],
+    ['PA＝3，PB＝4，PC＝2', [['math', 'PA＝3'], ['text', '，'], ['math', 'PB＝4'], ['text', '，'], ['math', 'PC＝2']]],
+    ['2，4，6，8', [['math', '2'], ['text', '，'], ['math', '4'], ['text', '，'], ['math', '6'], ['text', '，'], ['math', '8']]],
+    ['10以上20未満', [['math', '10'], ['text', '以上'], ['math', '20'], ['text', '未満']]], ['x＝2', [['math', 'x＝2']]],
+    // 指示の文
+    ['x の値を求めなさい', [['math', 'x'], ['text', ' の値を求めなさい']]],
+    ['sin θ と cos θ を使って表しなさい', [['math', 'sin θ'], ['text', ' と '], ['math', 'cos θ'], ['text', ' を使って表しなさい']]],
   ];
+  // 数え方の数字は KaTeX にならず、量の数字は KaTeX になる(画面に出す HTML で確かめる)
+  const htmlOf = s => app.run(`questionHTML(${J(s)})`);
+  const h1 = htmlOf('半径5と3の2つの円が2点で交わるとき');
+  c.ok('数え方の数字は KaTeX になっていない(2つ・2点)', h1.includes('の2つの円が2点で交わるとき') && (h1.match(/class="katex"/g) || []).length === 2, h1.replace(/<span class="katex-mathml">[\s\S]*?<\/math><\/span>/g, '').slice(0, 200));
+  c.ok('式のない指示は文字だけ(span も付けない)', app.run(`instructionHTML('正しいものを1つ選び、記号を入力しなさい')`) === '正しいものを1つ選び、記号を入力しなさい');
+  c.ok('式のある指示は、式だけ KaTeX', /^<span class="mixed"><span class="katex">.*<\/span> の値を求めなさい<\/span>$/.test(app.run(`instructionHTML('x の値を求めなさい')`)));
+  // 大文字: 図形の科目(数学A)は点の名前で立体、ほかの科目は量の記号で斜体
+  const s1 = load('suu1', { date: BASE, katex });
+  c.ok('数学Iの判別式 D は斜体', s1.run(`tex('D')`) === 'D' && s1.run(`tex('Q₁＝10')`) === 'Q_{1}=10');
+  c.ok('立方体ABCD−EFGH の「−」は名前のつなぎ', tex('ABCD−EFGH') === '\\mathrm{ABCD}{-}\\mathrm{EFGH}' && tex('AB−CD') === '\\mathrm{AB}{-}\\mathrm{CD}' && tex('a−b') === 'a-b');
   split.forEach(([s, want]) => c.ok('文と式の分け方: ' + s, J(parts(s)) === J(want), J(parts(s))));
   // KaTeX が読めないときは、今までの visual() の表示になる
   const noK = load('suuA', { date: BASE });
