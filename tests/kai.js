@@ -125,4 +125,22 @@ function mechanism() {
   return c;
 }
 
-module.exports = ids => [...ids.filter(id => id !== 'suu2').map(explanations), mechanism()];
+// ---- 6. 数学A: 半径を表す R は全角の「Ｒ」で書く(半角の R は点の名前としてだけ使う) ----
+// 数学Aでは半角の大文字が点の名前(立体)で表示されるので、半径の R を半角で書くと、点の名前の字になってしまう。
+// 半径として使われた半角の R: ほかの大文字とつながっていない R で、すぐとなりが式の記号(＋ − × ÷ / ＝ ＜ ＞ ≦ ≧)か、すぐ前が「半径」
+const HALF_R = /(?<![A-Z])R(?![A-Z′])\s*[＋−×÷\/＝＜＞≦≧]|[＋−×÷\/＝＜＞≦≧]\s*(?<![A-Z])R(?![A-Z′])|半径\s*R(?![A-Z])/;
+function radiusLetter() {
+  const c = counter('suuA 半径の R は全角');
+  const app = load('suuA', { date: BASE, katex });
+  const all = app.json('Q.flatMap(q=>[explainOf(q),...betsuOf(q)].flat().map(l=>[q.q,l]))');
+  all.forEach(([q, line]) => c.ok(`半径の R が半角で書かれていない: ${q} → ${line}`, !HALF_R.test(line), line));
+  // 検査そのものの確かめ: 半径の R(半角)は見つけ、点の名前の R は見のがす
+  ['d＝R＋r', 'R−r＜d＜R＋r', 'd＞R＋r', '半径 R の円', '半径を、大きい方から R，r とする'.replace('R，', 'R＋'), 'd＜R − r'].forEach(s => c.ok('検査が半角の R(半径)を見つける: ' + s, HALF_R.test(s)));
+  ['d＝Ｒ＋r', 'Ｒ−r＜d＜Ｒ＋r', '半径を、大きい方から Ｒ，r とする', '点R を作る', 'PC∥RB だから AC：CB＝AP：PR＝1：2', '半直線ORを引く', '3点P，Q，Rをとり，線分RBを引く', '半径ORの円'].forEach(s => c.ok('検査が点の名前の R・全角の Ｒ を見のがす: ' + s, !HALF_R.test(s)));
+  c.ok('全角の Ｒ を使った解説がある(2つの円の単元)', all.filter(([, l]) => l.includes('Ｒ')).length >= 10, all.filter(([, l]) => l.includes('Ｒ')).length + '行');
+  c.ok('全角の Ｒ は斜体の R、半角の R は立体(点の名前)で表示される', app.run(`tex('Ｒ−r')`) === 'R-r' && app.run(`tex('R')`) === '\\mathrm{R}');
+  c.note = `解説・別解 ${all.length}行`;
+  return c;
+}
+
+module.exports = ids => [...ids.filter(id => id !== 'suu2').map(explanations), mechanism(), ...(ids.includes('suuA') ? [radiusLetter()] : [])];
