@@ -1,5 +1,5 @@
 // 毎日3分数学: 3科目に共通のエンジン
-// 読みこむ順番: core/figs.js(図) → 各科目の data.js(SUBJECT と問題) → このファイル
+// 読みこむ順番: core/figs.js(図) → core/ids.js(3科目の ID の表) → 各科目の data.js(SUBJECT と問題) → このファイル
 //
 // 科目ごとの違いは、data.js の SUBJECT(科目の設定)で決める。このファイルに科目名で分ける if を書かない。
 //   SUBJECT.storage      保存名(絶対に変えない)
@@ -827,9 +827,28 @@ function showTab(t) {
 }
 // 引き継ぎコード
 //   新しいコード(v:2): 科目の印 s が入っている。違う科目のコードは読みこまない(スタンプが混ざらないように)
-//   今までのコード(v:1): 科目の印がない。今までどおり読みこむ(生徒が控えてあるコードを使えるように)
+//   今までのコード(v:1): 科目の印がない。中の単元 ID・復習の問題 ID で科目を見分ける。
+//     この科目の ID が1つでもあるか、見分けられない(空・知らない ID だけ)ときは、今までどおり読みこむ。
+//     ほかの科目にしかない ID があり、この科目の ID が1つもないときは、ほかの科目のコードとして読みこまない。
 const READ_ERROR = 'コードを読み取れませんでした。';
 let importMessage = '';   // 読みこめなかったときに画面に出す文
+// ID の指紋(core/ids.js の表と同じ作り方。FNV-1a の32ビットを36進で書いたもの)
+function idHash(s) {
+  let h = 0x811c9dc5;
+  for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(36);
+}
+// 今までのコード(v:1)が、どの科目のものかを見分ける。この科目のもの・見分けられないときは null、ほかの科目のものならその科目の印
+function subjectOfOldCode(o) {
+  // 単元 ID は単元 ID どうし、復習の問題 ID は問題 ID どうしで比べる(数学Iの単元「ds」と数学IIの問題「ds」のように、種類がちがうと同じ文字のことがある)
+  const units = Array.isArray(o.units) ? o.units : [], wrong = Object.keys(o.wrong && typeof o.wrong === 'object' ? o.wrong : {});
+  // この科目の ID が1つでもあれば、この科目のコード(この科目の ID は、表ではなく今の単元・問題そのものと比べる)
+  if (units.some(id => PLAN.some(e => e.id === id)) || wrong.some(id => Q.some(q => q.id === id))) return null;
+  if (typeof ID_TABLE === 'undefined') return null;
+  const other = Object.keys(ID_TABLE).find(s => s !== SUBJECT.id &&
+    (units.some(id => ID_TABLE[s].units.includes(id)) || wrong.some(id => ID_TABLE[s].q.split(',').includes(idHash(id)))));
+  return other || null;
+}
 function exportCode() {
   return btoa(JSON.stringify({ v: 2, s: SUBJECT.id, days: P.days, wrong: P.wrong, units: P.units }));
 }
@@ -839,13 +858,13 @@ function importCode(t) {
     const o = JSON.parse(atob(t.trim()));
     if (!o || typeof o.days !== 'object') throw 0;
     if (o.v !== 1 && o.v !== 2) throw 0;
-    if (o.v === 2) {
-      const name = SUBJECT_NAMES[o.s];
-      if (!name) throw 0;
-      if (o.s !== SUBJECT.id) {   // 違う科目のコード: 記録は1つも変えない
-        importMessage = `これは${name}の記録のコードです。${name}の毎日3分数学で入力してください。`;
-        return false;
-      }
+    // 科目の印: v:2 はコードに入っているもの、v:1 は中の ID から見分けたもの(見分けられなければ、この科目とみなす)
+    const s = o.v === 2 ? o.s : subjectOfOldCode(o) || SUBJECT.id;
+    if (!SUBJECT_NAMES[s]) throw 0;
+    if (s !== SUBJECT.id) {   // 違う科目のコード: 記録は1つも変えない
+      const name = SUBJECT_NAMES[s];
+      importMessage = `これは${name}の記録のコードです。${name}の毎日3分数学で入力してください。`;
+      return false;
     }
     // スタンプは、この端末にない日・この端末でまだ終わっていない日だけを足す
     for (const k in o.days) if (!P.days[k] || (o.days[k].completed && !P.days[k].completed)) P.days[k] = o.days[k];

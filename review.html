@@ -44,7 +44,7 @@
 // このページは生徒の記録にさわらない: アプリが使う保存場所を、何も入っていない箱に差しかえてからアプリを読みこむ
 const localStorage = { getItem: () => null, setItem() {} };
 const REVIEW = new URLSearchParams(location.search).get('s') === 'suuA' ? 'suuA' : 'suu1';
-document.write('<script src="core/figs.js"><\/script><script src="' + REVIEW + '/data.js"><\/script><script src="core/drill.js"><\/script>');
+document.write('<script src="core/figs.js"><\/script><script src="core/ids.js"><\/script><script src="' + REVIEW + '/data.js"><\/script><script src="core/drill.js"><\/script>');
 </script>
 <script>
 // アプリの画面(drill.js が作ったもの)は使わないので消し、確認用の一覧を作る

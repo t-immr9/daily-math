@@ -1,5 +1,5 @@
 // テストの共通部品: 新しいアプリを、ブラウザの代わりの「空の画面部品」で読みこむ
-// 読みこむ順番はブラウザと同じ: core/figs.js → <科目>/data.js → core/drill.js
+// 読みこむ順番はブラウザと同じ: core/figs.js → core/ids.js → <科目>/data.js → core/drill.js
 'use strict';
 const vm = require('vm'), fs = require('fs'), path = require('path');
 
@@ -53,7 +53,9 @@ function load(id, opt = {}) {
   if (opt.date) sandbox.Date = fixedDate(...opt.date);
   if (opt.katex) sandbox.katex = opt.katex;
   const ctx = vm.createContext(sandbox);
-  for (const rel of ['core/figs.js', id + '/data.js', 'core/drill.js']) vm.runInContext(source(rel), ctx, { filename: rel });
+  // core/ids.js(3科目の ID の表)は、表を作るとき(opt.noIds)は読まない
+  const files = ['core/figs.js', ...(opt.noIds || !fs.existsSync(path.join(ROOT, 'core', 'ids.js')) ? [] : ['core/ids.js']), id + '/data.js', 'core/drill.js'];
+  for (const rel of files) vm.runInContext(source(rel), ctx, { filename: rel });
   const run = c => vm.runInContext(c, ctx);
   return { run, json: c => JSON.parse(run('JSON.stringify(' + c + ')')), store };
 }

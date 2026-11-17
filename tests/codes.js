@@ -3,6 +3,9 @@
 //  2. 違う科目のコードは読みこまない。記録は1つも変わらず、出る文に正しい科目名が入っている(3科目×2通り=6組)
 //  3. 今までのコード(v:1。科目の印なし)は、今までどおり読みこめる(golden の記録のコードで)
 //  4. 読めないコード、v が 1・2 以外のコードは失敗する
+//  5. 今までのコード(v:1)でも、中の単元 ID・復習の問題 ID で科目を見分ける
+//     ほかの科目の v:1 コード(units だけ・wrong だけ・両方)は読みこまない。見分けられないコードは今までどおり読みこむ
+//  6. core/ids.js(3科目の ID の表)が、今の問題・単元と合っている
 'use strict';
 const fs = require('fs'), path = require('path');
 const { SUBJECTS, load, counter } = require('./lib');
@@ -76,10 +79,7 @@ function oldAndBroken(id) {
     const ok = app.run(`importCode(${J(g.code)})`);
     c.ok('今までのコード(v:1)は今までどおり読みこめる: ' + g.name, g.decoded.v === 1 && ok === g.importedIntoEmpty.ok && same(state(app), { days: g.importedIntoEmpty.days, wrong: g.importedIntoEmpty.wrong, units: g.importedIntoEmpty.units }));
   });
-  // v:1 のコードは科目がわからないので、どの科目のアプリでも読みこむ(今までと同じ動き)
-  const other = Object.keys(SUBJECTS).find(x => x !== id), og = JSON.parse(fs.readFileSync(path.join(__dirname, 'golden', other + '-codes.json'), 'utf8')).codes[1];
-  const mixed = load(id, { date: BASE });
-  c.ok(`今までのコード(v:1)は科目の印がないので、${SUBJECTS[other].name}のコードでも読みこむ(今までと同じ)`, mixed.run(`importCode(${J(og.code)})`) === true && same(mixed.json('P.days'), og.decoded.days));
+
   // 4. 読めないコード
   const rec = { days: { '2026-11-10': day(5) }, wrong: {}, units: [app0(id)] };
   const bad = [
@@ -97,4 +97,57 @@ function oldAndBroken(id) {
   return c;
 }
 
-module.exports = ids => [...ids.map(sameSubject), ...(ids.length === IDS.length ? [otherSubject()] : []), ...ids.map(oldAndBroken)];
+// ---- 5. 今までのコード(v:1)の科目を見分ける ----
+function oldOtherSubject() {
+  const c = counter('今までのコード(v:1)の科目を見分ける');
+  const ids = id => { const a = load(id, { date: BASE }); return { units: a.json('PLAN.map(e=>e.id)'), q: a.json('Q.map(q=>q.id)') }; };
+  const I = Object.fromEntries(IDS.map(id => [id, ids(id)]));
+  const days = { '2026-11-10': day(5), '2026-11-11': day(4) };
+  // ほかの科目の v:1 コード: units だけ・wrong だけ・両方(3科目×ほかの2科目×3通り)
+  for (const from of IDS) for (const to of IDS) {
+    if (from === to) continue;
+    const w = { [I[from].q[0]]: '2026-11-17', [I[from].q[I[from].q.length - 1]]: '2026-11-18' };
+    const kinds = [['units だけ', { v: 1, days, wrong: {}, units: I[from].units.slice(0, 2) }], ['wrong だけ', { v: 1, days, wrong: w, units: [] }], ['両方', { v: 1, days, wrong: w, units: I[from].units.slice(-1) }]];
+    for (const [kind, code] of kinds) {
+      const app = load(to, { date: BASE, stored: J(sample(to)) }), before = state(app), saved = app.store[SUBJECTS[to].storage];
+      const ok = app.run(`importCode(${J(b64(code))})`), msg = app.run('importMessage');
+      c.ok(`${SUBJECTS[from].name}の v:1 コード(${kind}) → ${SUBJECTS[to].name}のアプリ: 読みこまず、記録も変わらない`, ok === false && same(state(app), before) && app.store[SUBJECTS[to].storage] === saved);
+      c.ok(`${SUBJECTS[from].name}の v:1 コード(${kind}) → ${SUBJECTS[to].name}のアプリ: 出る文は v:2 と同じで、科目名は${SUBJECTS[from].name}`, msg === `これは${SUBJECTS[from].name}の記録のコードです。${SUBJECTS[from].name}の毎日3分数学で入力してください。`, msg);
+    }
+  }
+  // 見分けられない・この科目の ID があるコードは、今までどおり読みこむ
+  for (const id of IDS) {
+    const other = IDS.find(x => x !== id), other2 = IDS.find(x => x !== id && x !== other);
+    const cases = [
+      ['units も wrong も空', { v: 1, days, wrong: {}, units: [] }],
+      ['units も wrong もない', { v: 1, days }],
+      ['知らない ID だけ', { v: 1, days, wrong: { Xunknown: '2026-11-17' }, units: ['zz'] }],
+      ['この科目の単元が1つある(ほかの科目の ID もある)', { v: 1, days, wrong: { [I[other].q[0]]: '2026-11-17' }, units: [I[other].units[0], I[id].units[0]] }],
+      ['この科目の問題が1つある(ほかの科目の ID もある)', { v: 1, days, wrong: { [I[other].q[0]]: '2026-11-17', [I[id].q[0]]: '2026-11-18' }, units: [I[other2].units[0]] }],
+    ];
+    for (const [kind, code] of cases) {
+      const app = load(id, { date: BASE });
+      c.ok(`${SUBJECTS[id].name}のアプリ: ${kind} の v:1 コードは今までどおり読みこむ`, app.run(`importCode(${J(b64(code))})`) === true && same(app.json('P.days'), days) && app.run('importMessage') === '');
+    }
+  }
+  // 種類のちがう ID が同じ文字でも、まちがえない(数学Iの単元「ds」と、数学IIの問題「ds」)
+  const s2 = load('suu2', { date: BASE }), s1 = load('suu1', { date: BASE });
+  c.ok('数学Iの単元「ds」だけのコードは、数学IIでは数学Iのコードとして読みこまない', s2.run(`importCode(${J(b64({ v: 1, days, wrong: {}, units: ['ds'] }))})`) === false && s2.run('importMessage').startsWith('これは数学Iの'));
+  c.ok('数学IIの問題「ds」の復習だけのコードは、数学Iでは数学IIのコードとして読みこまない', s1.run(`importCode(${J(b64({ v: 1, days, wrong: { ds: '2026-11-17' }, units: [] }))})`) === false && s1.run('importMessage').startsWith('これは数学IIの'));
+  return c;
+}
+
+// ---- 6. core/ids.js が今の問題・単元と合っている ----
+function idTable() {
+  const c = counter('ID の表(core/ids.js)');
+  const M = require('./make-ids'), t = M.table();
+  c.ok('core/ids.js が今の問題・単元と合っている(問題を足したら node tests/make-ids.js を実行する)', fs.existsSync(M.file) && fs.readFileSync(M.file, 'utf8') === M.source(t));
+  const all = Object.values(t).flatMap(v => v.q.split(','));
+  c.ok('問題 ID の指紋が、3科目で1つも重ならない', new Set(all).size === all.length, all.length + '個');
+  const units = Object.values(t).flatMap(v => v.units);
+  c.ok('単元 ID が、3科目で1つも重ならない', new Set(units).size === units.length);
+  c.note = `問題 ${all.length}・単元 ${units.length}`;
+  return c;
+}
+
+module.exports = ids => [...ids.map(sameSubject), ...(ids.length === IDS.length ? [otherSubject(), oldOtherSubject(), idTable()] : []), ...ids.map(oldAndBroken)];
