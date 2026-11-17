@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- リポジトリ: daily-math / 先生用: 解説の確認ページ(生徒には見せない。入口のページからリンクしない) -->
-<!-- 数学I・数学Aの全問題について、問題文・正解・解説を単元ごとに並べる。review.html?s=suuA で数学A -->
+<!-- 数学I・数学Aの全問題について、問題文・正解・解説・別解を単元ごとに並べる。review.html?s=suuA で数学A -->
 <!-- 「直したい」のチェックとひとことは、生徒の記録と別の名前(daily-math-review)で保存する。生徒の保存名には読みも書きもしない -->
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>解説の確認(先生用)</title>
 <link rel="stylesheet" href="core/katex/katex.min.css"><script src="core/katex/katex.min.js"></script>
@@ -61,19 +61,19 @@ document.querySelector('main').remove();
   rv.className = REVIEW;
   let n = 0, html = `<h1>解説の確認(先生用)— ${esc(SUBJECT.title)}</h1>` +
     `<div class="pick"><a href="?s=suu1" class="${REVIEW === 'suu1' ? 'on' : ''}">数学I</a><a href="?s=suuA" class="${REVIEW === 'suuA' ? 'on' : ''}">数学A</a></div>` +
-    `<p class="note">全 ${Q.length} 問の問題文・正解・解説を、単元ごとに並べています。アプリでは、答え合わせのあとに「解説」の欄が出ます(正解でも不正解でも)。直したい問題にチェックを付け、ひとこと書いてください。下のボタンで、チェックした問題をまとめてコピーできます。</p>`;
+    `<p class="note">全 ${Q.length} 問の問題文・正解・解説・別解を、単元ごとに並べています。アプリでは、答え合わせのあとに「解説」の欄が出ます(正解でも不正解でも)。別解は、解説のあとに「別解」の小見出しで出ます。直したい問題にチェックを付け、ひとこと書いてください。下のボタンで、チェックした問題をまとめてコピーできます。</p>`;
   const rows = [];
   PLAN.forEach(e => {
     html += `<h2>${esc(e.sec)}:${esc(e.name)}(${pool(e).length}問)</h2>`;
     pool(e).forEach(q => {
       n++;
       rows.push({ n, q });
-      const kai = explainOf(q);
-      html += `<div class="row" data-id="${esc(q.id)}"><div class="no">${n}番<span>${q.kai ? '問題ごとの解説' : '自動の解説'}</span></div>` +
+      const kai = kaiHTML(q), nb = betsuOf(q).length;
+      html += `<div class="row" data-id="${esc(q.id)}"><div class="no">${n}番<span>${q.kai ? '問題ごとの解説' : '自動の解説'}${nb ? '・別解' + (nb > 1 ? nb + 'つ' : 'あり') : ''}</span></div>` +
         `<div class="formula math">${questionHTML(q.q)}</div><div class="instruction">${instructionHTML(q.i || '')}</div>` +
         (q.ch ? '<ol class="choices">' + q.ch.map((c, j) => `<li><b>${CHOICE_MARKS[j]}</b><span>${choiceHTML(c)}</span></li>`).join('') + '</ol>' : '') +
         (q.fig ? `<div class="figbox">${FIG[q.fig[0]](...q.fig.slice(1))}</div>` : '') +
-        `<div class="feedback ok">正解は ${answerHTML(q.x)}` + (kai.length ? '<div class="kai"><b>解説</b>' + kai.map(l => '<div>' + lineHTML(l) + '</div>').join('') + '</div>' : '<div class="kai"><b>解説がありません</b></div>') + '</div>' +
+        `<div class="feedback ok">正解は ${answerHTML(q.x)}` + (kai || '<div class="kai"><b>解説がありません</b></div>') + '</div>' +
         `<div class="fix"><label><input type="checkbox">直したい</label><input type="text" placeholder="ひとこと(どう直したいか)"></div></div>`;
     });
   });

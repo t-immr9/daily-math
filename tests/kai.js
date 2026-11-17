@@ -26,11 +26,13 @@ const near = (a, b) => Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.a
 function explanations(id) {
   const c = counter(id + ' 解説');
   const app = load(id, { date: BASE, katex });
-  const Q = app.json('Q.map(q=>({id:q.id,q:q.q,i:q.i||"",x:q.x,a:q.a||null,kai:!!q.kai,lines:explainOf(q)}))');
+  const Q = app.json('Q.map(q=>({id:q.id,q:q.q,i:q.i||"",x:q.x,a:q.a||null,kai:!!q.kai,lines:explainOf(q),betsu:betsuOf(q)}))');
+  // 別解にも、解説と同じ検査をかける(2〜4行、最後の行が正解と同じ、途中の計算、KaTeX)
+  const ALL = Q.flatMap(q => [{ ...q, kind: '' }, ...q.betsu.map((b, k) => ({ ...q, lines: b, kind: '[別解' + (q.betsu.length > 1 ? k + 1 : '') + '] ' }))]);
   const counted = new RegExp('\\d+(?=' + app.json('COUNTERS').join('|') + ')|(?<=第)\\d+', 'g');
   let chains = 0, checkedQ = 0, lines = 0;
-  Q.forEach(q => {
-    const tag = q.q + (q.i ? '(' + q.i.slice(0, 16) + ')' : '');
+  ALL.forEach(q => {
+    const tag = q.kind + q.q + (q.i ? '(' + q.i.slice(0, 16) + ')' : '');
     // 1. 解説がある
     c.ok('解説がある: ' + tag, q.lines.length > 0);
     if (!q.lines.length) return;
@@ -84,8 +86,9 @@ function explanations(id) {
       }
     });
   });
-  const kai = Q.filter(q => q.kai).length;
-  c.note = `${Q.length}問(問題ごと ${kai}・自動 ${Q.length - kai})、解説 ${lines}行、途中の計算 ${chains}個、数で確かめた問題 ${checkedQ}・確かめられなかった問題 ${Q.length - checkedQ}`;
+  const kai = Q.filter(q => q.kai).length, nb = ALL.length - Q.length;
+  c.ok('別解は、解説のある問題にだけ付いている', Q.every(q => !q.betsu.length || q.lines.length > 0));
+  c.note = `${Q.length}問(問題ごと ${kai}・自動 ${Q.length - kai})、別解 ${nb}個(${Q.filter(q => q.betsu.length).length}問)、解説と別解 ${lines}行、途中の計算 ${chains}個、数で確かめた解説・別解 ${checkedQ}・確かめられなかったもの ${ALL.length - checkedQ}`;
   c.stats = { id, questions: Q.length, kai, auto: Q.length - kai, lines, chains, checkedQ, unchecked: Q.filter(q => !q._n).length };
   return c;
 }
@@ -107,6 +110,17 @@ function mechanism() {
   }
   const s2 = load('suu2', { date: BASE, katex });
   c.ok('suu2: 解説の1行は、今までどおり1つの式として表示する', s2.run(`lineHTML('単位円で 0° の点は (1, 0)')`) === s2.run(`KX('単位円で 0° の点は (1, 0)')`));
+  // 別解
+  const B = `makeQuestions('u','T','g',[['問題','1',0,{kai:['k1','k2'],betsu:[['b1','b2'],['c1','c2']]}]])[0]`;
+  c.ok('オプションの betsu(別解)を読む。別解は問題 ID に影響しない', J(app.json(`betsuOf(${B})`)) === J([['b1', 'b2'], ['c1', 'c2']]) && app.run(`${B}.id`) === app.run(`makeQuestions('u','T','g',[['問題','1']])[0].id`));
+  const h2 = app.run(`kaiHTML(${B})`), h1 = app.run(`kaiHTML(makeQuestions('u','T','g',[['問題','1',0,{kai:['k1','k2'],betsu:[['b1','b2']]}]])[0])`), h0 = app.run(`kaiHTML(makeQuestions('u','T','g',[['問題','1',0,{kai:['k1','k2']}]])[0])`);
+  c.ok('別解は、解説のあとに小見出し「別解」で区切って出す', /^<div class="kai"><b>解説<\/b>(<div>.*?<\/div>){2}<b class="betsu">別解<\/b>(<div>.*?<\/div>){2}<\/div>$/.test(h1), h1.replace(/<span[\s\S]*?<\/span>/g, '').slice(0, 200));
+  c.ok('別解が2つ以上あれば「別解1」「別解2」', h2.includes('<b class="betsu">別解1</b>') && h2.includes('<b class="betsu">別解2</b>') && !h2.includes('別解</b>'));
+  c.ok('別解がなければ、今までと同じ(解説だけ)', /^<div class="kai"><b>解説<\/b>(<div>.*?<\/div>){2}<\/div>$/.test(h0) && !h0.includes('別解'));
+  c.ok('解説がなければ、欄を出さない', app.run(`kaiHTML({q:'どの型にも当てはまらない問題',t:'Z'})`) === '');
+  c.ok('自動の解説は、配列でも { kai, betsu } でも返せる', (() => { const a = load('suu1', { date: BASE, katex }); return a.run(`Array.isArray(SUBJECT.explain(Q.find(q=>q.t==='G')))`) && a.run(`betsuOf(Q.find(q=>q.t==='D')).length`) === 1 && a.run(`betsuOf(Q.find(q=>q.t==='G')).length`) === 0; })());
+  c.ok('suu2: 解説の欄は今までと同じ形(別解なし)', s2.run(`kaiHTML(Q[0])`) === s2.run(`'<div class="kai"><b>解説</b>' + SUBJECT.explain(Q[0]).map(l => '<div>' + KX(l) + '</div>').join('') + '</div>'`) && s2.run('Q.every(q=>betsuOf(q).length===0)'));
+  c.ok('量の記号の R(全角の Ｒ)は斜体、点の名前の R は立体', app.run(`tex('d＝Ｒ＋r')`) === 'd=R+r' && app.run(`tex('OR')`) === '\\mathrm{OR}');
   c.ok('数え方の数字(2点・3本・2乗)は、解説でもふつうの文字', J(app.json(`parts('2点A，B')`)[0]) === J(['text', '2点']) && J(app.json(`parts('偏差の2乗の平均値')`)) === J([['text', '偏差の2乗の平均値']]));
   return c;
 }

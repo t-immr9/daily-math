@@ -146,3 +146,5 @@ textarea{width:100%;font:12px monospace;border:1px solid #cbd5e1;border-radius:1
 /* 長い式の行は、その行だけ横にスクロールできる(答え合わせの欄からはみ出さない) */
 .kai>div{overflow-x:auto;overflow-y:hidden;margin:4px 0;padding:2px 0}
 .kai,.kai .mixed{font-variant-numeric:lining-nums}
+/* 別解(解説のあとに、小見出しで区切って出す) */
+.kai>b.betsu{margin-top:10px;padding-top:8px;border-top:1px dashed #cbd5e1;color:#4f46e5}

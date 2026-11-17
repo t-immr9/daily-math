@@ -1,5 +1,5 @@
 // 図の部品(毎日3分数学・共通)。問題の行に [図の名前, 引数…] を書くと、FIG[名前](引数…) が SVG(線の図)を返す
-// 画像ファイルは使わない。中身は、移す前の数学Aのアプリの FIG を文字どおりに写したもの
+// 画像ファイルは使わない。中身は、移す前の数学Aのアプリの FIG を写したもの(共通接線の図だけ、解説で使う点 H と垂線 O′H を描き足した)
 /* 図(SVG)を作る関数。画像ファイルは使わず、問題ごとに FIG[名前](強調) で描く */
 const FIG=(()=>{
 const C1='#dc2626',C2='#2563eb',INK='#172033';
@@ -37,8 +37,9 @@ F.powerTan=()=>{const c=[80,64],r=50,P=[205,118],dx=P[0]-c[0],dy=P[1]-c[1],L=Mat
 F.circles=k=>{const r=44,q=24,d=[0,88,68,40,20,9][k],O=[62,62],Q=[62+d,62],ins=k>3;
  return svg(220,124,circ(O,r)+circ(Q,q)+dot(O)+dot(Q)+txt([O[0]-(ins?6:4),O[1]+12],'O')+txt([Q[0]+5,Q[1]+(ins?-12:12)],'O′'))};
 /* 共通接線 AB */
-F.common=()=>{const O=[60,82],Q=[170,92],r=40,q=16,dx=Q[0]-O[0],dy=Q[1]-O[1],d=Math.hypot(dx,dy),base=Math.atan2(dy,dx),a=base-Math.acos((r-q)/d),n=[Math.cos(a),Math.sin(a)],A=[O[0]+r*n[0],O[1]+r*n[1]],B=[Q[0]+q*n[0],Q[1]+q*n[1]];
- return svg(220,135,circ(O,r)+circ(Q,q)+line(add(A,B,-.35),add(A,B,1.4))+line(O,A,{dash:1})+line(Q,B,{dash:1})+line(O,Q,{dash:1})+dot(O)+dot(Q)+txt([O[0]-2,O[1]+13],'O')+txt([Q[0]+3,Q[1]+13],'O′')+txt([A[0]-4,A[1]-11],'A')+txt([B[0]+4,B[1]-11],'B'))};
+F.common=()=>{const O=[60,82],Q=[170,92],r=40,q=16,dx=Q[0]-O[0],dy=Q[1]-O[1],d=Math.hypot(dx,dy),base=Math.atan2(dy,dx),a=base-Math.acos((r-q)/d),n=[Math.cos(a),Math.sin(a)],A=[O[0]+r*n[0],O[1]+r*n[1]],B=[Q[0]+q*n[0],Q[1]+q*n[1]],H=[O[0]+(r-q)*n[0],O[1]+(r-q)*n[1]];
+ /* H は、O′から OA に引いた垂線の足(解説で使う) */
+ return svg(220,135,circ(O,r)+circ(Q,q)+line(add(A,B,-.35),add(A,B,1.4))+line(O,A,{dash:1})+line(Q,B,{dash:1})+line(O,Q,{dash:1})+line(Q,H,{dash:1})+dot(O)+dot(Q)+txt([O[0]-2,O[1]+13],'O')+txt([Q[0]+3,Q[1]+13],'O′')+txt([A[0]-4,A[1]-11],'A')+txt([B[0]+4,B[1]-11],'B')+txt([H[0]-9,H[1]+1],'H'))};
 
 /* ---- 立体(凸多面体を頂点だけから描く。見えない辺は点線) ---- */
 const sub=(a,b)=>a.map((x,i)=>x-b[i]),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dotp=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];

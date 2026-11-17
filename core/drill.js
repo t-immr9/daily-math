@@ -32,14 +32,15 @@ const SUBJECT_NAMES = { suu1: '数学I', suu2: '数学II', suuA: '数学A' };
  * 2. 問題を作る
  *    data.js の bank(単元, 型, グループ名, 行, 指示) を、1問ずつの形に直す。
  *    行は [問題文, 答え, 指示, オプション]。答えの | は別の書き方、/ があれば分数入力。
- *    オプションは { fig: 図, ch: 選択肢, kai: 解説(1行ずつの配列) }。どれも書かなくてよい。指示がないときは 0 と書く。
+ *    オプションは { fig: 図, ch: 選択肢, kai: 解説(1行ずつの配列), betsu: 別解(解説と同じ形の配列を、いくつでも) }。
+ *    どれも書かなくてよい。指示がないときは 0 と書く。
  *    問題 ID は「型 + 問題文(+指示)」から作る。ここを変えると生徒の復習リストがこわれる。
  * ============================================================ */
 function makeQuestions(u, t, g, rows, ins) {
   const minus = s => s.replace(/-/g, '−');
   const wrap = s => /.[+\-±]/.test(s) ? '(' + s + ')' : s;   // 式が2項以上なら、分数の表示でかっこを付ける
   return rows.map(([q, a, i, opt]) => {
-    const { fig, ch, kai } = opt || {};
+    const { fig, ch, kai, betsu } = opt || {};
     const alts = a.split('|');
     const o = { id: t + encodeURIComponent(q + (i ? '|' + i : '')), g, u, t, q, i: i || ins || '値を求めなさい' };
     if (SUBJECT.extras) {
@@ -48,6 +49,7 @@ function makeQuestions(u, t, g, rows, ins) {
       o.exact = !!ch;          // 選択肢のある問題は、並び順まで完全一致で判定する
     }
     if (kai) o.kai = kai;      // 問題ごとの解説(図・選択肢・解説は、問題 ID に影響しない)
+    if (betsu) o.betsu = betsu;   // 別解(ほかの解き方・別の見方)
     if (alts[0].includes('/')) {
       const f = alts.map(z => z.split('/'));
       o.m = 'f';               // 分数入力
@@ -375,7 +377,8 @@ function tex(v) {
     return v.length;
   };
   // 1文字で1つのかたまりになる記号(ギリシャ文字、∠ △ など)
-  const G = { α: '\\alpha ', β: '\\beta ', θ: '\\theta ', π: '\\pi ', '∠': '\\angle ', '△': '\\triangle ', 'ℓ': '\\ell ', '□': '\\square ' };
+  // 全角の Ｒ は、量の記号の R(円の半径など)。数学Aでは半角の大文字が点の名前(立体)になるので、解説で量の R を書くときに使う
+  const G = { α: '\\alpha ', β: '\\beta ', θ: '\\theta ', π: '\\pi ', '∠': '\\angle ', '△': '\\triangle ', 'ℓ': '\\ell ', '□': '\\square ', 'Ｒ': 'R' };
   // 演算・関係の記号。不等号は教科書の形(≦ ≧)にする
   const O = {
     '＝': '=', '=': '=', '＋': '+', '+': '+', '−': '-', '-': '-', '×': '\\times ', '÷': '\\div ', '±': '\\pm ', '·': '\\cdot ', '⋅': '\\cdot ',
@@ -523,16 +526,23 @@ function mathHTML(v, plain) {
   const ps = parts(v);
   if (!ps.some(p => p[0] === 'text')) return KX(v);
   try {
-    let html = '';
+    let html = '', open = '';
     ps.forEach(([kind, s], k) => {
-      if (kind === 'text') { html += esc(s); return; }
+      if (kind === 'text') {
+        // 式のすぐ前の開きかっこは、式と同じ行に置く(かっこだけが行の終わりに残らないように)
+        const m = ps[k + 1] && ps[k + 1][0] === 'math' ? /[(「]+$/.exec(s) : null;
+        open = m ? m[0] : '';
+        html += esc(m ? s.slice(0, s.length - m[0].length) : s);
+        return;
+      }
       const math = katex.renderToString('\\displaystyle ' + tex(s), { throwOnError: true });
       // 式のすぐ後ろの「，」「。」などは、式と同じ行に置く(区切りの記号が行の先頭に来ないように)
-      const next = ps[k + 1], glue = next ? /^[，、。)]+/.exec(next[1]) : null;
-      if (glue) {
-        html += '<span class="nb">' + math + esc(glue[0]) + '</span>';
-        next[1] = next[1].slice(glue[0].length);
+      const next = ps[k + 1], glue = next ? /^[，、。)」]+/.exec(next[1]) : null;
+      if (glue || open) {
+        html += '<span class="nb">' + esc(open) + math + esc(glue ? glue[0] : '') + '</span>';
+        if (glue) next[1] = next[1].slice(glue[0].length);
       } else html += math;
+      open = '';
     });
     return '<span class="mixed">' + html + '</span>';
   } catch (e) { return plain(v); }
@@ -544,8 +554,23 @@ const choiceHTML = v => mathHTML(v, esc);
 const instructionHTML = v => parts(v).some(p => p[0] === 'math') ? mathHTML(v, esc) : esc(v);
 // 解説の1行。ふつうは問題文と同じ決まり(日本語はふつうの文字、式だけ KaTeX)。explainAsFormula の科目は、1行を1つの式として表示する
 const lineHTML = v => SUBJECT.explainAsFormula ? KX(v) : mathHTML(v);
-// その問題の解説(1行ずつの配列)。問題の行の kai → 科目の自動の解説 → どちらもなければ空
-const explainOf = q => q.kai || (SUBJECT.explain ? SUBJECT.explain(q) : []) || [];
+// その問題の解説と別解。問題の行の kai・betsu → 科目の自動の解説 → どちらもなければ空
+// 自動の解説(SUBJECT.explain)は、1行ずつの配列か、{ kai: 解説, betsu: [別解, 別解, …] } を返す
+function explainAll(q) {
+  const auto = q.kai || !SUBJECT.explain ? null : SUBJECT.explain(q);
+  const a = Array.isArray(auto) ? { kai: auto } : auto || {};
+  return { kai: q.kai || a.kai || [], betsu: q.betsu || a.betsu || [] };
+}
+const explainOf = q => explainAll(q).kai;     // 解説(1行ずつの配列)
+const betsuOf = q => explainAll(q).betsu;     // 別解(解説と同じ形の配列の一覧)
+// 答え合わせのあとに出す「解説」の欄。解説のあとに、小見出し「別解」で区切って別解を出す(2つ以上あれば 別解1・別解2)
+function kaiHTML(q) {
+  const { kai, betsu } = explainAll(q);
+  if (!kai.length) return '';
+  const block = lines => lines.map(l => '<div>' + lineHTML(l) + '</div>').join('');
+  return '<div class="kai"><b>解説</b>' + block(kai) +
+    betsu.map((b, k) => `<b class="betsu">別解${betsu.length > 1 ? k + 1 : ''}</b>` + block(b)).join('') + '</div>';
+}
 
 /* ============================================================
  * 7. 入力欄
@@ -885,8 +910,7 @@ function check() {
   checked = true;
   let html = ok ? '✓ 正解です' : 'もう一歩。正解は ' + answerHTML(q.x);
   // 解説(あるときだけ。正解でも不正解でも出す)
-  const kai = explainOf(q);
-  if (kai.length) html += '<div class="kai"><b>解説</b>' + kai.map(l => '<div>' + lineHTML(l) + '</div>').join('') + '</div>';
+  html += kaiHTML(q);
   $('#feedback').className = 'feedback ' + (ok ? 'ok' : 'ng');
   $('#feedback').innerHTML = html;
   $('#action').textContent = index < daily.length - 1 ? '次の問題' : 'スタンプを押す';
