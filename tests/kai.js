@@ -119,7 +119,9 @@ function mechanism() {
   c.ok('別解がなければ、今までと同じ(解説だけ)', /^<div class="kai"><b>解説<\/b>(<div>.*?<\/div>){2}<\/div>$/.test(h0) && !h0.includes('別解'));
   c.ok('解説がなければ、欄を出さない', app.run(`kaiHTML({q:'どの型にも当てはまらない問題',t:'Z'})`) === '');
   c.ok('自動の解説は、配列でも { kai, betsu } でも返せる', (() => { const a = load('suu1', { date: BASE, katex }); return a.run(`Array.isArray(SUBJECT.explain(Q.find(q=>q.t==='G')))`) && a.run(`betsuOf(Q.find(q=>q.t==='D')).length`) === 1 && a.run(`betsuOf(Q.find(q=>q.t==='G')).length`) === 0; })());
-  c.ok('suu2: 解説の欄は今までと同じ形(別解なし)', s2.run(`kaiHTML(Q[0])`) === s2.run(`'<div class="kai"><b>解説</b>' + SUBJECT.explain(Q[0]).map(l => '<div>' + KX(l) + '</div>').join('') + '</div>'`) && s2.run('Q.every(q=>betsuOf(q).length===0)'));
+  c.ok('suu2: 解説の欄は今までと同じ形(別解なし)', s2.run(`kaiHTML(Q[0])`) === s2.run(`'<div class="kai"><b>解説</b>' + SUBJECT.explain(Q[0]).map(l => '<div>' + KX(l) + '</div>').join('') + '</div>'`) && s2.run(`Q.filter(q=>q.u!=='calc').every(q=>betsuOf(q).length===0)`));
+  // 数学II 3学期(微分法と積分法)は、問題の行の kai と betsu で解説・別解を出す(tests/suu2.js で中身を確かめる)
+  c.ok('suu2: 微分法と積分法の問題には問題ごとの解説があり、別解は「別解」で区切って出る', s2.run(`Q.filter(q=>q.u==='calc').every(q=>q.kai&&q.kai.length>=2)`) && /<b class="betsu">別解<\/b>/.test(s2.run(`kaiHTML(Q.find(q=>q.u==='calc'&&q.betsu))`)));
   c.ok('量の記号の R(全角の Ｒ)は斜体、点の名前の R は立体', app.run(`tex('d＝Ｒ＋r')`) === 'd=R+r' && app.run(`tex('OR')`) === '\\mathrm{OR}');
   c.ok('数え方の数字(2点・3本・2乗)は、解説でもふつうの文字', J(app.json(`parts('2点A，B')`)[0]) === J(['text', '2点']) && J(app.json(`parts('偏差の2乗の平均値')`)) === J([['text', '偏差の2乗の平均値']]));
   return c;

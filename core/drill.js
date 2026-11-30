@@ -316,6 +316,11 @@ function visual(v) {
     } else if (c === '[' && v[i + 2] === ']' && v[i + 3] === '√') {   // [3]√ の 3
       it.push({ h: `<sup class="idx">${v[i + 1]}</sup>`, a: true });
       i += 3;
+    } else if (c === '_' && v[i + 1] === '{') {                   // 下付き(数学II 微分法と積分法の ∫_{a}^{b}・lim_{h→0})
+      const e = br(i + 1, '{', '}'), h = `<sub>${visual(v.slice(i + 2, e))}</sub>`;
+      i = e + 1;
+      if (it.length) it[it.length - 1].h += h;
+      else it.push({ h, a: false });
     } else if (c === '√') {                                    // 根号
       i++;
       let r = '';
@@ -383,15 +388,16 @@ function tex(v) {
   const O = {
     '＝': '=', '=': '=', '＋': '+', '+': '+', '−': '-', '-': '-', '×': '\\times ', '÷': '\\div ', '±': '\\pm ', '·': '\\cdot ', '⋅': '\\cdot ',
     '＜': '<', '＞': '>', '≤': '\\leqq ', '≦': '\\leqq ', '≥': '\\geqq ', '≧': '\\geqq ',
-    '∽': '\\backsim ', '∥': '\\parallel ', '⊥': '\\perp ', '：': ':', ',': ',\\ '
+    '∽': '\\backsim ', '∥': '\\parallel ', '⊥': '\\perp ', '：': ':', ',': ',\\ ',
+    '→': '\\to ', '≠': '\\neq '   // 数学II 微分法と積分法(lim_{h→0}、h≠0)
   };
   const SUB = { '₀': 0, '₁': 1, '₂': 2, '₃': 3, '₄': 4, '₅': 5, '₆': 6, '₇': 7, '₈': 8, '₉': 9 };   // 下付きの数字(Q₁ など)
   const BAR = '̄̅';                                                                       // 文字の上の横線(x̄ など)
-  const isT = c => c && /[^\x00-\x7f]/.test(c) && !G[c] && !O[c] && !(c in SUB) && !('²°√′⌒' + BAR).includes(c);   // 日本語などの文字
-  // 直前のかたまりに上付きを付ける
+  const isT = c => c && /[^\x00-\x7f]/.test(c) && !G[c] && !O[c] && !(c in SUB) && !('²°√′⌒∫' + BAR).includes(c);   // 日本語などの文字
+  // 直前のかたまりに上付きを付ける(∫・lim・[F(x)] は、下付き・上付きを付けられるかたまり sb。数学II 微分法と積分法)
   const up = h => {
     const L = it[it.length - 1];
-    if (L && L.a) { L.t += h; delete L.g; }
+    if (L && (L.a || L.sb)) { L.t += h; delete L.g; }
     else it.push({ t: '{}' + h, a: true });
   };
   let i = 0, idx = '', m;
@@ -405,6 +411,19 @@ function tex(v) {
     else if (c === '²') { up('^{2}'); i++; }
     else if (c === '°') { up('^{\\circ}'); i++; }
     else if (c === '[' && v[i + 2] === ']' && v[i + 3] === '√') { idx = v[i + 1]; i += 3; }
+    // ---- 数学II 微分法と積分法: ∫_{a}^{b}、lim_{h→0}、[F(x)]_{a}^{b}(下付き _{…} のある書き方だけ。ほかの問題の表示は変わらない) ----
+    else if (c === '_' && v[i + 1] === '{') {                            // 下付き(∫ の下端、lim の h→0、[ ] の下端)
+      const e = br(i + 1, '{', '}');
+      up(`_{${tex(v.slice(i + 2, e))}}`);
+      i = e + 1;
+    }
+    else if (c === '∫') { it.push({ t: '\\int ', sb: true }); i++; }
+    else if (v.startsWith('lim_{', i)) { it.push({ t: '\\lim ', sb: true }); i += 3; }
+    else if (c === '[' && v[br(i, '[', ']') + 1] === '_') {               // [F(x)]_{a}^{b}
+      const e = br(i, '[', ']');
+      it.push({ t: `\\left[${tex(v.slice(i + 1, e))}\\right]`, sb: true });
+      i = e + 1;
+    }
     else if (c === '√') {
       i++;
       let r = '';
@@ -504,6 +523,12 @@ function parts(v) {
     // 「第1四分位数」のように「第」のすぐ後ろの数字も、用語の一部なのでふつうの文字
     const count = !/\d/.test(c) || /[\d.]/.test(v[i - 1] || '') ? null : v[i - 1] === '第' ? /^\d+/.exec(v.slice(i)) : COUNTED.exec(v.slice(i));
     if (count) { add('text', count[0]); i += count[0].length - 1; }
+    else if (c === '_' && v[i + 1] === '{') {           // 下付き _{h→0} は、→ があっても式のまま(数学II 微分法と積分法)
+      let d = 0, e = i + 1;
+      for (; e < v.length; e++) { if (v[e] === '{') d++; else if (v[e] === '}' && --d === 0) break; }
+      add('math', v.slice(i, e + 1));
+      i = e;
+    }
     else if (JP.test(c) || (c === ' ' && spaceIsText(i))) add('text', c);
     else if (c === '：' && !(/\d/.test(v[i - 1] || '') && /\d/.test(v[i + 1] || ''))) add('text', c);   // 比(1：2)でない「：」は区切り
     else if (c === '(') {

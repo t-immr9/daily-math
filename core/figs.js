@@ -121,6 +121,26 @@ F.ttable=rows=>{const h=19,X=[28,82,138,192],H=h*(rows.length+1)+4;
  s+=['θ','sin θ','cos θ','tan θ'].map((t,k)=>txt([X[k],2+h/2],t,{it:k===0})).join('');
  rows.forEach((d,j)=>{const y=2+h*(j+1.5);s+=txt([X[0],y],d+'°')+['sin','cos','tan'].map((fn,k)=>txt([X[k+1],y],F.tval(fn,d))).join('')});
  return svg(220,H,s)};
+/* 面積の図(数学II 微分法と積分法)。o.f・o.g＝多項式の係数(次数の高い順。o.g がなければ x 軸)、o.a〜o.b の間を塗る。
+   o.ticks＝x 軸に書く数、o.v＝縦の直線 x＝… をかく位置。形の目安なので、縦と横の縮尺は同じでない */
+F.area=(o={})=>{const P=(c,x)=>c.reduce((s,k)=>s*x+k,0),fy=x=>P(o.f,x),gy=x=>o.g?P(o.g,x):0;
+ const pad=Math.max(.8,(o.b-o.a)*.35),X0=Math.min(o.a-pad,-.6),X1=Math.max(o.b+pad,.6);
+ let ys=[0];for(let i=0;i<=40;i++){const x=o.a+(o.b-o.a)*i/40;ys.push(fy(x),gy(x))}
+ let Y0=Math.min(...ys),Y1=Math.max(...ys);const m=(Y1-Y0)*.22||1;Y0-=m;Y1+=m;
+ const W=220,H=150,sx=x=>12+(x-X0)/(X1-X0)*(W-26),sy=y=>10+(Y1-y)/(Y1-Y0)*(H-24),cid='fa'+(F._n=(F._n||0)+1);
+ const path=fn=>{let d='';for(let i=0;i<=80;i++){const x=X0+(X1-X0)*i/80;d+=(i?'L':'M')+f(sx(x))+' '+f(sy(fn(x)))}return d};
+ let reg='';for(let i=0;i<=40;i++){const x=o.a+(o.b-o.a)*i/40;reg+=(i?'L':'M')+f(sx(x))+' '+f(sy(fy(x)))}
+ for(let i=40;i>=0;i--){const x=o.a+(o.b-o.a)*i/40;reg+='L'+f(sx(x))+' '+f(sy(gy(x)))}
+ const ox=sx(0),oy=sy(0),arw=(p,d)=>`<path d="M${f(p[0])} ${f(p[1])} l${d[0]} ${d[1]} l${d[2]} ${d[3]} z" fill="${INK}"/>`;
+ let s=`<path d="${reg}z" fill="#fca5a5" fill-opacity=".6" stroke="none"/>`;
+ (o.v||[]).forEach(x=>{s+=line([sx(x),sy(Y1)],[sx(x),sy(Y0)],{c:'#64748b',w:1})});
+ s+=line([sx(X0),oy],[W-6,oy],{w:1.1})+arw([W-4,oy],[-7,-3.5,0,7])+line([ox,H-4],[ox,6],{w:1.1})+arw([ox,4],[-3.5,7,7,0]);
+ s+=txt([W-8,oy-9],'x',{it:1})+txt([ox+9,9],'y',{it:1})+txt([ox-8,oy+9],'O',{it:1});
+ s+=`<clipPath id="${cid}"><rect x="0" y="4" width="${W}" height="${H-8}"/></clipPath><g clip-path="url(#${cid})"><path d="${path(fy)}" fill="none" stroke="${INK}" stroke-width="1.7"/>`;
+ if(o.g)s+=`<path d="${path(gy)}" fill="none" stroke="${C2}" stroke-width="1.7"/>`;
+ s+='</g>';
+ (o.ticks||[]).forEach(x=>{if(x)s+=txt([sx(x)+(x<0?-7:7),oy+10],String(x).replace('-','−'))});
+ return svg(W,H,s)};
 /* 検算用: 図の立体の頂点・辺・面の数 */
 F.count=key=>{const V=SOL[key](),fs=hull(V),e=fs.reduce((s,x)=>s+x.v.length,0)/2;return{v:V.length,e,f:fs.length}};
 return F})();

@@ -70,6 +70,80 @@ for (const q of Q) {
   } catch (e) { ok('チェック中にエラー: ' + q.q, false, e.message); }
 }
 
+// ---- 3b. 微分法と積分法(3学期)の答えを、問題文から別の計算(数値微分・数値積分・根の探索)で確かめる ----
+// 問題を作った Python(sympy)の計算は使わない。問題文の式を JavaScript の式に直して、その場で計算する
+const CQ = Q.filter(q => q.u === 'calc');
+const toJS = s => s.replace(/−/g, '-').replace(/＋/g, '+').replace(/×/g, '*')
+  .replace(/(\([^()]*\))\^\{(\d+)\}/g, '($1**$2)').replace(/([xtha])\^\{(\d+)\}/g, '($1**$2)')
+  .replace(/(\d|\)|[xtha])(?=[(xtha])/g, '$1*');
+const fn = (s, v = 'x') => Function(v, 'a', 'return ' + toJS(s));
+const val = q => q.m === 'f' ? Number(q.f[0][0].replace('−', '-')) / Number(q.f[0][1]) : Number(q.a[0].replace(/−/g, '-'));
+const vals = q => q.a[0].replace(/−/g, '-').split('，').map(Number).sort((p, r) => p - r);
+const deriv = (f, x) => (-f(x + 2e-3) + 8 * f(x + 1e-3) - 8 * f(x - 1e-3) + f(x - 2e-3)) / 12e-3;   // 5点の差分(3次までの多項式で正確)
+const simpson = (f, A, B, n = 2000) => { const d = (B - A) / n; let s = f(A) + f(B); for (let k = 1; k < n; k++) s += (k % 2 ? 4 : 2) * f(A + k * d); return s * d / 3; };
+const near = (p, r, e = 1e-6) => Math.abs(p - r) <= e * Math.max(1, Math.abs(r));
+const crit = f => { const out = []; for (let x = -12; x < 12; x += 1e-3) { const p = deriv(f, x), r = deriv(f, x + 1e-3); if (p === 0 || p * r < 0) { let lo = x, hi = x + 1e-3; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (deriv(f, lo) * deriv(f, m) <= 0) hi = m; else lo = m; } const c = Math.round(lo * 1e6) / 1e6; if (!out.some(z => Math.abs(z - c) < 1e-4)) out.push(c); } } return out; };
+const zeros = f => { const out = [], add = c => { if (!out.some(z => Math.abs(z - c) < 1e-4)) out.push(c); };
+  for (let x = -12; x < 12; x += 1e-3) { const p = f(x), r = f(x + 1e-3); if (p * r < 0) { let lo = x, hi = x + 1e-3; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (f(lo) * f(m) <= 0) hi = m; else lo = m; } add(lo); } }
+  crit(f).forEach(c => { if (Math.abs(f(c)) < 1e-6) add(c); });            // 重解(x 軸に接する)
+  return out.sort((p, r) => p - r); };
+const areaAbs = (h, A, B) => { const cut = [A, ...zeros(h).filter(z => z > A + 1e-9 && z < B - 1e-9), B]; let s = 0; for (let k = 0; k + 1 < cut.length; k++) s += Math.abs(simpson(h, cut[k], cut[k + 1])); return s; };
+const polyEq = (s1, s2, v = 'x') => { const f = fn(s1, v), g = fn(s2, v); return [-2, -0.5, 0, 1, 2.5, 3].every(x => near(f(x), g(x), 1e-9)); };
+let calcChecked = 0;
+for (const q of CQ) {
+  const s = q.q, tag = '微分法と積分法: ' + s; let m, ok2 = null;
+  try {
+    if ((m = /^f\(x\)＝(.+) で，x が (−?\d+) から (−?\d+) まで変化するとき$/.exec(s))) { const f = fn(m[1]), A = +m[2].replace('−', '-'), B = +m[3].replace('−', '-'); ok2 = near((f(B) - f(A)) / (B - A), val(q)); }
+    else if ((m = /^lim_\{h→0\}(.+)$/.exec(s))) { const f = fn(m[1], 'h'); ok2 = near(f(1e-7), val(q), 1e-5) && near(f(-1e-7), val(q), 1e-5); }
+    else if ((m = /^([ys])＝(.+)$/.exec(s))) { const v = m[1] === 's' ? 't' : 'x', f = fn(m[2], v), g = fn(q.a[0], v); ok2 = [-2, -1, 0.5, 1.5, 3].every(x => near(deriv(f, x), g(x))); }
+    else if ((m = /^f\(x\)＝(.+) のとき，f′\((−?\d+)\)$/.exec(s))) ok2 = near(deriv(fn(m[1]), +m[2].replace('−', '-')), val(q));
+    else if ((m = /^曲線 y＝(.+) 上の点 \((−?\d+), (−?\d+)\) における接線$/.exec(s))) { const f = fn(m[1]), A = +m[2].replace('−', '-'), B = +m[3].replace('−', '-'), L = fn(q.a[0]);
+      ok2 = near(f(A), B) && near(L(A), B) && near(L(A + 1) - L(A), deriv(f, A)) && near(L(A + 2) - 2 * L(A + 1) + L(A), 0); }
+    else if ((m = /^f\(x\)＝(.+?) (の(極大|極小)値|が(極大|極小)値をとる x の値)$/.exec(s))) { const f = fn(m[1]), kind = m[3] || m[4];
+      const cs = crit(f).filter(c => { const p = deriv(f, c - 0.01), r = deriv(f, c + 0.01); return kind === '極大' ? p > 0 && r < 0 : p < 0 && r > 0; });
+      ok2 = cs.length === 1 && (m[3] ? near(f(cs[0]), val(q)) : near(cs[0], val(q), 1e-5)); }
+    else if ((m = /^f\(x\)＝(.+) \((−?\d+)≦x≦(−?\d+)\) の(最大|最小)値$/.exec(s))) { const f = fn(m[1]), A = +m[2].replace('−', '-'), B = +m[3].replace('−', '-'), ys = [];
+      for (let k = 0; k <= 30000; k++) ys.push(f(A + (B - A) * k / 30000)); ok2 = near(m[4] === '最大' ? Math.max(...ys) : Math.min(...ys), val(q)); }
+    else if ((m = /^f\(x\)＝(.+) が x＝(−?\d+) で極値をとる$/.exec(s))) { const p = +m[2].replace('−', '-'), A = val(q), f = x => fn(m[1])(x, A);
+      ok2 = near(deriv(f, p), 0, 1e-6) && deriv(f, p - 0.01) * deriv(f, p + 0.01) < 0; }
+    else if ((m = /^(.+)＝0$/.exec(s))) { const z = zeros(fn(m[1]));
+      ok2 = /個数/.test(q.i) ? z.length === val(q) : (vals(q).length === z.length && vals(q).every((r, k) => near(r, z[k], 1e-5) && Math.abs(fn(m[1])(r)) < 1e-9)); }
+    else if ((m = /^∫(.+)dx＝□x\^\{(\d)\}＋C$/.exec(s))) { const f = fn(m[1]), k = +m[2]; ok2 = [-1, 0.5, 2].every(x => near(val(q) * k * x ** (k - 1), f(x))); }
+    else if ((m = /^∫(?!_)(.+)d([xt])$/.exec(s))) { const v = m[2], f = fn(m[1], v), g = fn(q.a[0].replace(/\+C$/, ''), v); ok2 = /\+C$/.test(q.a[0]) && [-2, -1, 0.5, 1.5, 3].every(x => near(deriv(g, x), f(x))); }
+    else if ((m = /^F′\(x\)＝(.+)，F\((−?\d+)\)＝(−?\d+) を満たす関数 F\(x\)$/.exec(s))) { const f = fn(m[1]), F = fn(q.a[0]); ok2 = near(F(+m[2].replace('−', '-')), +m[3].replace('−', '-')) && [-2, 0.5, 2].every(x => near(deriv(F, x), f(x))); }
+    else if ((m = /^d\/dx∫_\{(\d+)\}\^\{x\}\((.+)\)dt$/.exec(s))) { const f = fn(m[2], 't'), A = +m[1], G = x => simpson(f, A, x); ok2 = [-1, 0.5, 2].every(x => near(deriv(G, x), fn(q.a[0])(x), 1e-5)); }
+    else if (/^∫_\{/.test(s)) {   // 定積分と、その和・差
+      let total = 0; const re = /([＋−]?)∫_\{(−?\d+)\}\^\{(−?\d+)\}(.+?)dx/g; let mm, rest = s;
+      while ((mm = re.exec(s))) { const body = mm[4]; total += (mm[1] === '−' ? -1 : 1) * simpson(fn(body), +mm[2].replace('−', '-'), +mm[3].replace('−', '-')); rest = rest.replace(mm[0], ''); }
+      ok2 = rest === '' && near(total, val(q)); }
+    else if ((m = /^放物線 y＝(.+?) と x 軸(?:，2直線 x＝(−?\d+)，x＝(−?\d+)|，直線 x＝(−?\d+))? ?で囲まれた(2つの部分の面積の和|部分)$/.exec(s))) { const f = fn(m[1]), z = zeros(f);
+      const A = m[2] ? +m[2].replace('−', '-') : z[0], B = m[3] ? +m[3].replace('−', '-') : m[4] ? +m[4].replace('−', '-') : z[z.length - 1];
+      ok2 = near(areaAbs(f, A, B), val(q), 1e-6) && (!!m[4] === (m[5] === '2つの部分の面積の和')); }
+    else if ((m = /^放物線 y＝(.+?) と(直線|放物線) y＝(.+) で囲まれた部分$/.exec(s))) { const f = fn(m[1]), g = fn(m[3]), h = x => f(x) - g(x), z = zeros(h); ok2 = z.length === 2 && near(Math.abs(simpson(h, z[0], z[1])), val(q), 1e-6); }
+    ok(tag, ok2 === true, ok2 === null ? '問題文の形を読めない' : '答えが合わない');
+    if (ok2 !== null) calcChecked++;
+  } catch (e) { ok('チェック中にエラー: ' + tag, false, e.message); }
+}
+ok('微分法と積分法: 16単元すべてに問題があり、全問を別の計算で確かめた', new Set(CQ.map(q => q.t)).size === 16 && calcChecked === CQ.length, `${calcChecked}/${CQ.length}`);
+// 方程式の実数解の単元: 個数を答える問題は 3割以下(当てずっぽうで当たりやすいため。先生の指示)
+{ const J = CQ.filter(q => q.t === 'J'); ok('実数解の個数の問題は単元の3割以下', J.filter(q => /個数/.test(q.i)).length <= J.length * 0.3, J.filter(q => /個数/.test(q.i)).length + '/' + J.length); }
+// 昨年度(R7)の学年末考査・対策プリントの問題は使わない
+const NG = ['f(x)＝x^{2} で，x が 2 から 3 まで変化するとき', 'f(x)＝x^{2} で，x が 1 から 2 まで変化するとき', 'lim_{h→0}(4−2h＋3h^{2})', 'lim_{h→0}(6−5h＋2h^{2})',
+  'y＝7', 'y＝5', 'y＝−3x^{3}', 'y＝−2x^{2}', 'y＝5x^{2}−3x', 'y＝3x^{2}−5x', 'y＝x^{3}/3＋x^{2}', 'y＝2x^{3}/3＋2x^{2}', 'y＝(2x−1)^{2}', 'y＝(3x−2)^{2}', 'y＝(x＋4)(2x−1)', 'y＝(x＋3)(2x−3)',
+  's＝−3t^{2}＋2t＋1', 's＝−2t^{2}＋3t＋2', 'f(x)＝x^{3}−3x^{2}＋4x−1 のとき，f′(2)', 'f(x)＝x^{3}−3x^{2}＋4x−1 のとき，f′(3)',
+  '曲線 y＝x^{2}＋2x＋3 上の点 (0, 3) における接線', '曲線 y＝−x^{2}＋2x＋1 上の点 (2, 1) における接線',
+  '∫2dx', '∫5dx', '∫12x^{2}dx', '∫15x^{2}dx', '∫(3x^{2}−4x＋2)dx', '∫(6x^{2}−2x＋3)dx', '∫(x＋1)(3x−1)dx', '∫(x＋2)(3x−1)dx',
+  '∫_{1}^{3}2xdx', '∫_{−1}^{2}(3x^{2}−4x＋1)dx', '∫_{−1}^{2}(x−2)(x＋1)dx', '∫_{−1}^{1}x^{2}dx', '∫_{1}^{3}(x^{2}−x＋1)dx', '∫_{−2}^{1}(x＋2)(x−1)dx',
+  'F′(x)＝3x^{2}＋4x，F(3)＝4 を満たす関数 F(x)', 'F′(x)＝6x^{2}−2x＋1，F(1)＝5 を満たす関数 F(x)',
+  '放物線 y＝x^{2}＋2 と x 軸，2直線 x＝1，x＝2 で囲まれた部分', '放物線 y＝x^{2}＋1 と x 軸，2直線 x＝−1，x＝0 で囲まれた部分', '放物線 y＝−x^{2}＋2x＋3 と x 軸で囲まれた部分', '放物線 y＝−x^{2}−3x と x 軸で囲まれた部分',
+  '放物線 y＝−x^{2}＋x＋6 と直線 y＝x−3 で囲まれた部分', '放物線 y＝x^{2}−1 と直線 y＝−x＋1 で囲まれた部分'];
+ok('昨年度の考査・対策プリントの問題を使っていない', !CQ.some(q => NG.includes(q.q)), CQ.filter(q => NG.includes(q.q)).map(q => q.q).join(' / '));
+const NGF = [/−x\^\{3\}＋3x\^\{2\}＋9x−11(?![\dx])/, /(?<![−\d])x\^\{3\}−3x\^\{2\}＋2(?![\dx])/, /−x\^\{3\}＋2x\^\{2\}−ax/, /x\^\{3\}−3x\^\{2\}＋ax＋7/, /x\^\{2\}−3x と x 軸，直線 x＝−1/, /x\^\{2\}−4x＋3 と x 軸，直線 x＝4/];
+ok('昨年度の考査・対策プリントの関数を使っていない', !CQ.some(q => NGF.some(r => r.test(q.q))), CQ.filter(q => NGF.some(r => r.test(q.q))).map(q => q.q).join(' / '));
+// 面積の単元は全問に図があり、図がかける
+const figs = run(`Q.filter(q=>q.u==='calc'&&(q.t==='O'||q.t==='P')).map(q=>q.fig?FIG[q.fig[0]](...q.fig.slice(1)):'')`);
+ok('面積の2単元は全問に図があり、SVG がかける', figs.length === 22 && figs.every(h => /^<svg class="fig"/.test(h) && /<path d="M[\d.\- L]+z" fill="#fca5a5"/.test(h)), figs.length + '問');
+
 // ---- 4. キー操作どおりに入力して正解になるか(全問・全部の書き方) ----
 const typeKeys = (field, str) => { let r = `active='${field}';`, i = 0;
   while (i < str.length) { if (str.startsWith('^{', i)) { r += "keyPress('上付き');"; i += 2; } else if (str[i] === '}') { r += "keyPress('上付き');"; i++; }
@@ -92,11 +166,50 @@ ok('文字の順が逆でも正解 (a²b)³ → b³a⁶', play(byQ('(a^{2}b)^{3}
 ok('マイナス乗のまま答えると不正解 a³×a⁻⁵ → a⁻²', play(byQ('a^{3}×a^{−5}'), typeKeys('numerator', 'a^{-2}') + typeKeys('denominator', '1')) === false);
 ok('合成で +2π した角は不正解(−π＜α≤π)', play(byQ('sin θ−cos θ'), "raw.full='√2sin(θ+§0)';fractions=[{n:'7π',d:'4'}]") === false);
 ok('加法定理は項の順が逆でも正解', play('sp', "raw.answer='cosβsinα＋sinβcosα'") === true);
+// 微分法と積分法: その単元の専用キー(x 上付き ＋ t C ，)と数字だけで、キーを押して正解になる
+const pressAll = (field, str) => { let r = `active='${field}';`, i = 0;
+  while (i < str.length) { const k = str.startsWith('^{', i) ? '上付き' : str[i] === '}' ? '上付き' : str[i] === '-' ? '−' : str[i] === '+' ? '＋' : str[i];
+    r += `keyPress(${JSON.stringify(k)});`; i += str.startsWith('^{', i) ? 2 : 1; } return r; };
+const keysOf = str => [...str.replace(/\^\{/g, '^')].map(ch => ch === '^' || ch === '}' ? '上付き' : ch === '-' ? '−' : ch === '+' ? '＋' : ch);
+for (const q of CQ) {
+  const L = run(`keyLayout(Q.find(z=>z.id===${JSON.stringify(q.id)}))`), fields = q.m === 'f' ? [['numerator', q.f[0][0]], ['denominator', q.f[0][1]]] : [['answer', q.a[0]]];
+  const need = fields.flatMap(([, s]) => keysOf(s)), miss = need.filter(k => !L.includes(k));
+  ok('微分法と積分法: その単元のキーだけで答えを入力できる: ' + q.q, miss.length === 0, miss.join(' '));
+  typed++; ok('微分法と積分法: キーを押して入力すると正解になる: ' + q.q, play(q.id, fields.map(([f, s]) => pressAll(f, s)).join('')) === true);
+}
+ok('微分法と積分法の16単元は、同じ専用キー(x 上付き ＋ t C ，)', new Set(CQ.map(q => run(`keyLayout(Q.find(z=>z.id===${JSON.stringify(q.id)}))`).join(''))).size === 1 && ['x', '上付き', '＋', 't', 'C', '，'].every(k => run(`keyLayout(Q.find(q=>q.u==='calc'))`).includes(k)));
+const byCQ = s => CQ.find(q => q.q === s).id;
+ok('不定積分は項の順がちがっても正解(C＋x³−x²)', play(byCQ('∫(3x^{2}−2x)dx'), "raw.answer='C＋x^{3}−x^{2}'") === true && play(byCQ('∫(3x^{2}−2x)dx'), "raw.answer='−x^{2}＋x^{3}＋C'") === true);
+ok('不定積分で C を書き忘れると不正解', play(byCQ('∫(3x^{2}−2x)dx'), "raw.answer='x^{3}−x^{2}'") === false);
+ok('微分の答えは項の順がちがっても正解(5＋2x)', play(byCQ('y＝x^{2}＋5x'), "raw.answer='5＋2x'") === true);
+ok('極値をとる x の値は「x＝」を付けても正解', play(byCQ('f(x)＝x^{3}−12x＋1 が極小値をとる x の値'), "raw.answer='x＝2'") === true);
+ok('実数解は順がちがっても正解', play(byCQ('x^{3}−4x＝0'), "raw.answer='2，−2，0'") === true && play(byCQ('x^{3}−4x＝0'), "raw.answer='0，2'") === false);
+ok('係数の穴うめは分数で答える(∫x²dx＝□x³＋C → 1/3)', run(`Q.find(q=>q.q==='∫x^{2}dx＝□x^{3}＋C').m`) === 'f' && play(byCQ('∫x^{2}dx＝□x^{3}＋C'), "raw.numerator='1';raw.denominator='3'") === true);
 
 // ---- 4b. 解説: 全問にあり、最後の行が正解と同じか ----
-const EX = run('Q.map(q=>[q.id,explain(q)])'), nz = s => s.replace(/\s/g, '').replace(/−/g, '-').replace(/＋/g, '+').replace(/^\((.*)\)\/\((.*)\)$/, '$1/$2');
+// 解説は explainOf(問題の行の kai → 科目の自動の解説)。2学期までの問題は kai がないので、今までどおり explain(q) と同じ
+const EX = run('Q.map(q=>[q.id,explainOf(q),betsuOf(q)])'), nz = s => s.replace(/\s/g, '').replace(/−/g, '-').replace(/＋/g, '+').replace(/^\((.*)\)\/\((.*)\)$/, '$1/$2');
+ok('2学期までの問題の解説は、今までの explain(q) と同じ', run(`Q.filter(q=>q.u!=='calc').every(q=>JSON.stringify(explainOf(q))===JSON.stringify(explain(q)))`));
+// 微分法と積分法: 解説・別解は2〜4行、最後の行は正解と同じ形で終わる(正解の前は「＝」か空白。数学I・A の解説の決まりと同じ)、＝ でつながった数の計算が正しい
+const numOf = s => { const e = s.replace(/−/g, '-').replace(/＋/g, '+').replace(/×/g, '*').replace(/\((-?\d+)\)\^\{(\d+)\}/g, '($1)**$2').replace(/(\d)\^\{(\d+)\}/g, '$1**$2');
+  if (!/^[\d+\-*/().]+$/.test(e) || !/\d/.test(e)) return null; try { const v = Function('return ' + e)(); return isFinite(v) ? v : null; } catch (er) { return null; } };
+let chainN = 0;
+for (const [id, ex, bs] of EX) {
+  const q = Q.find(z => z.id === id);
+  if (q.u !== 'calc') continue;
+  [ex, ...bs].forEach((lines, k) => {
+    const tag = (k ? '[別解] ' : '') + q.q, pm = s => s.replace(/−/g, '-').replace(/＋/g, '+'), last = pm(lines[lines.length - 1] || ''), X = pm(q.x);
+    const pre = last.endsWith(X) ? last.slice(0, last.length - X.length) : null;
+    ok('微分法と積分法: 解説は2〜4行: ' + tag, lines.length >= 2 && lines.length <= 4, lines.length + '行');
+    ok('微分法と積分法: 解説の最後が正解と同じ: ' + tag, pre !== null && (pre === '' || /[＝ ]$/.test(pre)), `解説 ${last} / 正解 ${q.x}`);
+    lines.forEach(l => { const ps = l.split('＝').map(numOf).filter(v => v !== null); if (ps.length >= 2) { chainN++; ok('微分法と積分法: 途中の計算が正しい: ' + l, ps.every(v => Math.abs(v - ps[0]) < 1e-9 * Math.max(1, Math.abs(v))), ps.join(' / ')); } });
+  });
+}
+ok('微分法と積分法: 数で確かめられる途中の計算がある', chainN >= 60, chainN + '個');
 for (const [id, ex] of EX) {
-  const q = Q.find(z => z.id === id), tail = ex.length ? ex[ex.length - 1].split(/＝| だから /).pop() : '';
+  const q = Q.find(z => z.id === id);
+  if (q.u === 'calc') continue;   // 微分法と積分法は上で確かめた
+  const tail = ex.length ? ex[ex.length - 1].split(/＝| だから /).pop() : '';
   ok('解説がある: ' + q.q, ex.length > 0);
   ok('解説の最後が正解と同じ: ' + q.q, nz(tail) === nz(q.x), `解説 ${tail} / 正解 ${q.x}`);
 }
@@ -105,8 +218,8 @@ const kp = path.join(__dirname, '..', 'core', 'katex', 'katex.min.js');
 ok('katex フォルダ(katex.min.js・katex.min.css・fonts)がある', fs.existsSync(kp) && fs.existsSync(path.join(__dirname, '..', 'core', 'katex', 'katex.min.css')) && fs.existsSync(path.join(__dirname, '..', 'core', 'katex', 'fonts')));
 if (fs.existsSync(kp)) {
   const katex = require(kp); let bad = 0;
-  for (const [id, ex] of EX) { const q = Q.find(z => z.id === id);
-    for (const s of [q.q, q.x, ...ex]) { const t = run(`tex(${JSON.stringify(s)})`); try { katex.renderToString(t, { throwOnError: true }); } catch (e) { bad++; console.log('  KaTeXで表示できない: ' + s + ' → ' + t); } } }
+  for (const [id, ex, bs] of EX) { const q = Q.find(z => z.id === id);
+    for (const s of [q.q, q.x, ...ex, ...bs.flat()]) { const t = run(`tex(${JSON.stringify(s)})`); try { katex.renderToString(t, { throwOnError: true }); } catch (e) { bad++; console.log('  KaTeXで表示できない: ' + s + ' → ' + t); } } }
   ok('問題・正解・解説がすべて KaTeX で表示できる', bad === 0, bad + '件');
 }
 

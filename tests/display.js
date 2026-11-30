@@ -45,7 +45,8 @@ function suu2Same() {
   const G = JSON.parse(fs.readFileSync(path.join(__dirname, 'display', 'suu2-stage2.json'), 'utf8'));
   const app = load('suu2', { date: BASE, katex });
   const ids = app.json('Q.map(q=>q.id)');
-  c.ok('問題の数が同じ', ids.length === G.length);
+  // 記録のあとに足した問題(3学期の微分法と積分法)は、記録の問題の後ろに並ぶ。記録の問題は1問も減らない・並びも変わらない
+  c.ok('記録の問題がすべて、同じ並びで先頭にある(足した問題は後ろ)', ids.length >= G.length && G.every((g, i) => ids[i] === g.id), `新 ${ids.length} / 記録 ${G.length}`);
   G.forEach(g => {
     const i = ids.indexOf(g.id);
     c.ok('問題文の表示が同じ: ' + g.id, i >= 0 && app.run(`questionHTML(Q[${i}].q)`) === g.question);
@@ -54,7 +55,8 @@ function suu2Same() {
   });
   // 指示の文: 式のない文は今までどおりの文字だけ。式のある文(表示が変わったもの)は、記録した新しい表示と同じ
   const C = JSON.parse(fs.readFileSync(path.join(__dirname, 'display', 'suu2-instructions.json'), 'utf8'));
-  const all = [...new Set(app.json('Q.map(q=>q.i||"")'))].filter(Boolean);
+  // 記録した問題(段階2の問題)の指示だけを比べる。あとから足した問題の指示は、render() の検査(KaTeX でエラーにならない等)で確かめる
+  const all = [...new Set(app.json(`Q.slice(0,${G.length}).map(q=>q.i||"")`))].filter(Boolean);
   const esc = s => s.replace(/[&<>]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[x]));
   all.forEach(s => {
     const html = app.run(`instructionHTML(${J(s)})`), rec = C.find(x => x.instruction === s);
@@ -128,6 +130,16 @@ function symbols() {
   [['△ABC', '\\triangle \\mathrm{ABC}'], ['∠C＝90°', '\\angle \\mathrm{C}=90^{\\circ}'], ['BC＝5', '\\mathrm{BC}=5'], ['sin A＝BC/AB', '\\sin A=\\frac{\\mathrm{BC}}{\\mathrm{AB}}'],
     ['A＝30°', 'A=30^{\\circ}'], ['2R＝8', '2R=8'], ['cos²A', '\\cos ^{2}A']].forEach(([s, want]) =>
     c.ok('数学Iの三角比の表示: ' + s, s1.run(`tex(${J(s)})`) === want, s1.run(`tex(${J(s)})`)));
+  // 数学II 微分法と積分法(3学期): ∫ の上端・下端、lim の h→0、[F(x)]ₐᵇ、d/dx、f′(x)
+  const s2 = load('suu2', { date: BASE, katex });
+  [['定積分', '∫_{1}^{3}(2x＋1)dx', '\\int _{1}^{3}(2x+1)dx'], ['不定積分', '∫3x^{2}dx', '\\int 3x^{2}dx'], ['極限値', 'lim_{h→0}(5＋3h)', '\\lim _{h\\to 0}(5+3h)'],
+    ['[F(x)] の上端・下端', '[x^{3}/3＋x]_{0}^{3}', '\\left[\\frac{x^{3}}{3}+x\\right]_{0}^{3}'], ['d/dx', 'd/dx∫_{1}^{x}(t^{2}＋3t)dt', '\\frac{d}{dx}\\int _{1}^{x}(t^{2}+3t)dt'],
+    ['f′(x)', 'f′(2)＝4', "f'(2)=4"], ['≠', 'h≠0', 'h\\neq 0']].forEach(([name, s, want]) => {
+    const got = s2.run(`tex(${J(s)})`); let err = ''; try { katex.renderToString(got, { throwOnError: true }); } catch (e) { err = e.message; }
+    c.ok(`数学IIの微分法と積分法の表示(${name}): ${s}`, got === want && !err, `できた形 ${got} / 決めた形 ${want} ${err}`);
+  });
+  c.ok('lim_{h→0} の → は、文と式に分けても式のまま', J(s2.json(`parts('lim_{h→0}(5＋3h)')`)) === J([['math', 'lim_{h→0}(5＋3h)']]));
+  c.ok('下付きのない [3]√ はこれまでどおり累乗根', tex('[3]√{8}') === '\\sqrt[3]{8}');
   c.ok('立方体ABCD−EFGH の「−」は名前のつなぎ', tex('ABCD−EFGH') === '\\mathrm{ABCD}{-}\\mathrm{EFGH}' && tex('AB−CD') === '\\mathrm{AB}{-}\\mathrm{CD}' && tex('a−b') === 'a-b');
   split.forEach(([s, want]) => c.ok('文と式の分け方: ' + s, J(parts(s)) === J(want), J(parts(s))));
   // KaTeX が読めないときは、今までの visual() の表示になる
