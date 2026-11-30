@@ -23,7 +23,11 @@ function questions(id) {
   const app = load(id, { date: BASE, katex: katexStub });
   const Q = app.json(`Q.map(q=>[${FIELDS.map(f => `q.${f}===undefined?null:q.${f}`).join(',')}])`)
     .map(r => FIELDS.reduce((o, f, i) => (o[f] = r[i], o), {}));
-  c.ok('問題の数が同じ', Q.length === G.length, `新 ${Q.length} / 記録 ${G.length}`);
+  // 記録のあとに足した問題(数学A 3学期の「整数の性質」など)は、記録の問題の後ろに並び、記録の問題と ID が重ならない。記録の問題は1問も減らない・変わらない
+  const added = Q.slice(G.length), known = new Set(G.map(g => g.id));
+  c.ok('記録の問題が1問も減っていない', Q.length >= G.length, `新 ${Q.length} / 記録 ${G.length}`);
+  c.ok('足した問題は記録の問題の後ろにあり、記録の問題と ID が重ならない', added.every(q => !known.has(q.id)), `足した問題 ${added.length}`);
+  if (added.length) c.note = `記録 ${G.length} 問・足した問題 ${added.length} 問`;
   G.forEach((g, i) => {
     const q = Q[i] || {}, diff = FIELDS.filter(f => !same(q[f], g[f]));
     c.ok('問題が記録と同じ: ' + g.q, diff.length === 0, diff.map(f => `${f}: 新 ${J(q[f])} / 記録 ${J(g[f])}`).join(' ; '));
@@ -78,8 +82,12 @@ function codes(id) {
     const made = load(id, { date: BASE, katex: katexStub, stored: J(g.stored) }).run('exportCode()');
     // 段階5で、新しく書き出すコードは v:2 になり、科目の印 s が付いた。スタンプ・復習・単元の中身は、今までのコード(記録の decoded)と同じ
     const now = JSON.parse(atob(made));
+    // 単元を記録していない(または空の)記録では、単元は PLAN の既定(初期オンの単元。なければ全部)になる。
+    // 記録のあとに PLAN を変えた科目(数学A 3学期: 整数の性質を足して初期オン)では、その既定は今の PLAN から求める
+    const noUnits = !Array.isArray(g.stored.units) || !g.stored.units.length;
+    const defUnits = noUnits ? load(id, { date: BASE, katex: katexStub }).json(Array.isArray(g.stored.units) ? 'PLAN.map(e=>e.id)' : 'PLAN.filter(e=>e.on).map(e=>e.id)') : g.decoded.units;
     c.ok('同じ記録から、中身(スタンプ・復習・単元)が同じコードができる: ' + g.name,
-      now.v === 2 && now.s === id && same({ days: now.days, wrong: now.wrong, units: now.units }, { days: g.decoded.days, wrong: g.decoded.wrong, units: g.decoded.units }), atob(made));
+      now.v === 2 && now.s === id && same({ days: now.days, wrong: now.wrong, units: now.units }, { days: g.decoded.days, wrong: g.decoded.wrong, units: defUnits }), atob(made));
     c.ok('記録にある今までのコードは v:1(科目の印なし)のまま: ' + g.name, g.decoded.v === 1 && !('s' in g.decoded) && same(JSON.parse(atob(g.code)), g.decoded));
     c.ok('今までのコードを空の端末に読みこめる: ' + g.name, same(imported(g.code), g.importedIntoEmpty), J(imported(g.code)));
     c.ok('今までのコードを記録のある端末に読みこめる: ' + g.name, same(imported(g.code, stamps3), g.importedIntoStamps3), J(imported(g.code, stamps3)));

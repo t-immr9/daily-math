@@ -105,12 +105,62 @@ for (const q of Q) {
         '∠AOBの2辺OA，OBから等しい距離にある点の集まり': '∠AOBの二等分線', '線分ABの中点を作図するときに使う線': '線分ABの垂直二等分線',
         '円Oの外部の点Pから接線を作図するとき，∠PAO＝90°になる理由': '半円の弧に対する円周角は90°' }[q.q];
       ok('作図の4択: ' + tag, q.ch.length === 4 && a.length === 1 && q.ch['アイウエ'.indexOf(a)] === right);
+    } else if ('KLMNOPQRS'.includes(q.t)) {
+      // 整数の性質(3学期)。data.js とは別の計算(ユークリッドの互除法をくり返し割り算でなく引き算で・素数の表・総当たり)で確かめる
+      const g = (x, y) => { while (x !== y) { if (x > y) x -= y; else y -= x; } return x; };
+      const n = N(q.q.replace(/\^\{\d+\}/g, ''));
+      const list = s => s.split('，').map(Number);
+      const prime = p => p > 1 && [...Array(p).keys()].slice(2).every(d => p % d);
+      const facVal = s => s.split('×').reduce((v, f) => { const m = /^(\d+)(?:\^\{(\d+)\})?$/.exec(f); ok('素因数分解の形(素数^{指数}): ' + tag, !!m && prime(+m[1]) && (!m[2] || +m[2] > 1), f); return v * (+m[1]) ** (+(m[2] || 1)); }, 1);
+      let m;
+      if ((m = /^(\d+) の正の約数をすべて$/.exec(q.q))) exp = [...Array(+m[1]).keys()].map(k => k + 1).filter(d => m[1] % d === 0).join('，');
+      else if ((m = /^(\d+) と (\d+) の正の公約数をすべて$/.exec(q.q))) exp = [...Array(+m[1]).keys()].map(k => k + 1).filter(d => m[1] % d === 0 && m[2] % d === 0).join('，');
+      else if (/の最大公約数$/.test(q.q)) {
+        const [x, y] = (m = /^(\d+)＝.*，(\d+)＝/.exec(q.q)) ? [+m[1], +m[2]] : n;
+        if (m) ok('素因数分解の式が正しい: ' + tag, /＝(.+)，/.exec(q.q) && facVal(/＝(.+)，/.exec(q.q)[1]) === x && facVal(/，\d+＝(.+) の/.exec(q.q)[1]) === y);
+        exp = '' + g(x, y);
+      } else if (/の最小公倍数$/.test(q.q)) {
+        const [x, y] = (m = /^(\d+)＝.*，(\d+)＝/.exec(q.q)) ? [+m[1], +m[2]] : n;
+        let l = x; while (l % y) l += x; exp = '' + l;
+      } else if (q.t === 'L') { ok('素因数分解: ' + tag, facVal(a) === +q.q); exp = a; }
+      else if (q.t === 'N') { const [x, y, z] = n; exp = q.q.endsWith('＋□') ? '' + (x - y * z) : '' + ((x - z) / y); const [qq, rr] = q.q.endsWith('＋□') ? [z, x - y * z] : [(x - z) / y, z]; ok('割り算の商は整数、余りは 0 以上で割る数より小さい: ' + tag, Number.isInteger(qq) && rr >= 0 && rr < y); }
+      else if (q.t === 'O') exp = '' + g(n[0], n[1]);
+      else if ((m = /^(\d+) から (\d+) までの自然数のうち，(\d+) と互いに素な数をすべて$/.exec(q.q))) { exp = []; for (let k = +m[1]; k <= +m[2]; k++) if (g(k, +m[3]) === 1) exp.push(k); exp = exp.join('，'); }
+      else if ((m = /^(\d+) 以上 (\d+) 以下の自然数のうち，(\d+) と互いに素な数の個数$/.exec(q.q))) { exp = 0; for (let k = +m[1]; k <= +m[2]; k++) if (g(k, +m[3]) === 1) exp++; exp = '' + exp; }
+      else if (q.t === 'Q') {
+        m = /^(\d+)x([＋−])(\d+)y＝1/.exec(q.q); const A = +m[1], B = (m[2] === '＋' ? 1 : -1) * m[3], r = /^x＝(\d+)，y＝(−?\d+)$/.exec(a);
+        const x = +r[1], y = +r[2].replace('−', '-');
+        // 総当たり: x が 1 から x−1 では整数解がなく、x のとき y が整数
+        let small = 0; for (let t = 1; t < x; t++) for (let u = -200; u <= 200; u++) if (A * t + B * u === 1) small++;
+        ok('x が最も小さい自然数の整数解: ' + tag, A * x + B * y === 1 && small === 0);
+        exp = a;
+      } else if (q.t === 'R') {
+        m = /^(\d+)x([＋−])(\d+)y＝1/.exec(q.q); const A = +m[1], B = (m[2] === '＋' ? 1 : -1) * m[3];
+        const lin = s => { const r = /^(−?\d*)k([＋−]\d+)$/.exec(s); return [+(r[1] === '' ? 1 : r[1] === '−' ? -1 : r[1].replace('−', '-')), +r[2].replace('−', '-').replace('＋', '')]; };
+        const given = /すべての整数解を ([xy])＝(.+) と表すとき，([xy])$/.exec(q.q), [p, c] = lin(given[2]), [p2, c2] = lin(a);
+        const [px, cx, py, cy] = given[1] === 'x' ? [p, c, p2, c2] : [p2, c2, p, c];
+        // 代入して、すべての k で成り立つ。|x|,|y|≦60 の整数解はすべて、ある k で表される
+        let all = true; for (let k = -20; k <= 20; k++) if (A * (px * k + cx) + B * (py * k + cy) !== 1) all = false;
+        let cover = true; for (let x = -60; x <= 60; x++) for (let y = -60; y <= 60; y++) if (A * x + B * y === 1 && ((x - cx) % px !== 0 || py * ((x - cx) / px) + cy !== y)) cover = false;
+        ok('一般解: 代入して成り立ち、すべての整数解を表す: ' + tag, all && cover && px === Math.abs(B) && py === -A * Math.sign(B), `x＝${px}k＋${cx}，y＝${py}k＋${cy}`);
+        exp = a;
+      } else if (q.t === 'S') {
+        if (q.q.includes('x＝□')) { m =/^1＝(\d+)×(\d+)−(\d+)×(\d+) より，(\d+)x＋(\d+)y＝1 の整数解の1つは x＝□，y＝(\d+)$/.exec(q.q);
+          ok('逆算の式が正しい: ' + tag, +m[1] * +m[2] - +m[3] * +m[4] === 1 && +m[5] === +m[3] && +m[6] === +m[1] && m[7] === m[2]); exp = '−' + m[4];
+          ok('求めた解を代入すると 1: ' + tag, +m[5] * -m[4] + +m[6] * +m[7] === 1);
+        } else { m = /^(\d+)＝(\d+)×(\d+)＋(\d+)，\d+＝\d+×(\d+)＋1 を逆にたどります/.exec(q.i); const [A, B, q1, r1, q2] = [+m[1], +m[2], +m[3], +m[4], +m[5]];
+          const m2 = /^1＝(\d+)−\((\d+)−(\d+)×(\d+)\)×(\d+)＝(\d+)×□−(\d+)×(\d+)$/.exec(q.q);
+          ok('互除法の2段が正しい: ' + tag, A === B * q1 + r1 && B === r1 * q2 + 1 && r1 < B);
+          ok('問題文の式が互除法の式と合う: ' + tag, !!m2 && +m2[1] === B && +m2[2] === A && +m2[3] === B && +m2[4] === q1 && +m2[5] === q2 && +m2[6] === B && +m2[7] === A && +m2[8] === q2);
+          let c = null; for (let t = -50; t <= 50; t++) if (B * t - A * q2 === 1) c = t; exp = '' + c; }
+      }
+      ok('整数の性質: ' + tag, exp !== undefined && a === exp, 'exp ' + exp + ' / ' + a);
     } else ok('検算のない単元: ' + tag, false);
   } catch (e) { ok('チェック中にエラー: ' + tag, false, e.message); }
 }
 // 図: 指定した図がすべて描ける(オイラーの多面体定理の問題以外はすべて図あり)
 for (const q of Q) {
-  if (!q.fig) { ok('図がある: ' + q.q, (q.t === 'H' && q.i.startsWith('へこみ')) || q.t === 'I' || q.t === 'J'); continue; }
+  if (!q.fig) { ok('図がある: ' + q.q, (q.t === 'H' && q.i.startsWith('へこみ')) || q.t === 'I' || q.t === 'J' || 'KLMNOPQRS'.includes(q.t)); continue; }   // 整数の性質は図なし
   let s = ''; try { s = run(`FIG[${JSON.stringify(q.fig[0])}](...${JSON.stringify(q.fig.slice(1))})`); } catch (e) { s = e.message; }
   ok('図が描ける: ' + q.q, /^<svg[\s\S]*<\/svg>$/.test(s) && !/NaN|undefined/.test(s), s.slice(0, 60));
 }
@@ -119,8 +169,10 @@ const shapes = { box: [8, 12, 6], prism3: [6, 9, 5], prism5: [10, 15, 7], pyr4: 
 for (const k in shapes) { const c = run(`FIG.count('${k}')`); ok('図の立体の形: ' + k, [c.v, c.e, c.f].join() === shapes[k].join(), JSON.stringify(c)); }
 
 // ---- 4. その単元のキーだけで答えを入力でき、正解になるか(全問・全部の書き方) ----
+// 上付き(^{ … })は「上付き」キーを2回(始めと終わり)押して入力する(素因数分解。そのキーがある単元だけ)
 const tokenize = (str, keys) => { const ks = [...keys, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '−'].sort((a, b) => b.length - a.length), out = []; let s = str.replace(/-/g, '−');
-  while (s.length) { const k = ks.find(k => s.startsWith(k)); if (!k) return null; out.push(k); s = s.slice(k.length); } return out; };
+  while (s.length) { if (keys.includes('上付き') && (s.startsWith('^{') || s[0] === '}')) { out.push('上付き'); s = s.slice(s[0] === '}' ? 1 : 2); continue; }
+    const k = ks.find(k => s.startsWith(k)); if (!k) return null; out.push(k); s = s.slice(k.length); } return out; };
 const play = (id, setter) => run(`(()=>{daily=[Q.find(q=>q.id===${JSON.stringify(id)})];index=0;results=[];checked=false;fractions=[];render();raw.answer='';raw.numerator='';raw.denominator='';${setter};check();return results[0]})()`);
 const typeS = (field, keys) => `active='${field}';` + keys.map(k => `keyPress(${JSON.stringify(k)});`).join('');
 let typed = 0;
@@ -157,6 +209,21 @@ ok('まちがい: 4択で2つ入力', ans(byQ('△ABCの重心は，どの3本�
 const choiceIds = Q.filter(q => q.t === 'I' || q.t === 'J'); ok('作図の問題に選択肢がある', choiceIds.every(q => Array.isArray(q.ch) && q.ch.length >= 3));
 ok('作図以外の問題には選択肢がない', Q.filter(q => q.t !== 'I' && q.t !== 'J').every(q => !q.ch));
 ok('まちがい: 3√2 と √32 は別', ans(byQ('PA＝3，PB＝6 のとき，PT'), '√32') === false);
+// 整数の性質(3学期)
+const fx = byQ('3x＋4y＝1 の整数解のうち，x が最も小さい自然数であるもの');
+ok('整数解: x＝…，y＝… の順を入れかえても正解', ans(fx, 'y＝−2，x＝3') === true && ans(fx, 'x＝3，y＝−2') === true);
+ok('まちがい: 整数解で y＝ を書かない(どちらが y かわからない)', ans(fx, '3，−2') === false);
+ok('まちがい: 整数解の x と y の取り違え', ans(fx, 'x＝−2，y＝3') === false);
+ok('まちがい: 整数解の符号', ans(fx, 'x＝3，y＝2') === false);
+ok('約数: 順序が違っても正解', ans(byQ('18 の正の約数をすべて'), '18，9，6，3，2，1') === true);
+ok('まちがい: 約数の漏れ', ans(byQ('18 の正の約数をすべて'), '1，2，3，6，18') === false);
+ok('素因数分解: 因数の順が違っても正解', ans(byQ('72'.replace('72', '90')), '5×3^{2}×2') === true);
+ok('まちがい: 素因数分解を指数でまとめていない', ans(byQ('90'), '2×3×3×5') === false);
+ok('まちがい: 素因数分解の指数', ans(byQ('90'), '2×3^{3}×5') === false);
+const gen = byQ('3x＋8y＝1 の整数解の1つは x＝3，y＝−1。すべての整数解を x＝8k＋3 と表すとき，y');
+ok('一般解: 項の順が違っても正解', ans(gen, '−1−3k') === true && ans(gen, 'y＝−3k−1') === true);
+ok('まちがい: 一般解の k の係数の符号', ans(gen, '3k−1') === false);
+ok('まちがい: 一般解の係数の取り違え(a と b)', ans(gen, '−8k−1') === false);
 
 // ---- 6. キー配置: 1〜9は3×3、その下が − 0 ⌫ ----
 const seen = new Set();

@@ -4,10 +4,20 @@ const SUBJECT = {
   title: '毎日3分数学(数学A)',
   storage: 'daily-mathA-progress',   // 保存名。絶対に変えない(変えると全生徒のスタンプが消える)
   // 単元の一覧(on:true は最初から選ばれている単元)
-  plan: [{id:'tc',sec:'図形の性質(円)',name:'接線と弦の作る角',u:'circ',t:'A',on:true},
-    {id:'pw',sec:'図形の性質(円)',name:'方べきの定理',u:'circ',t:'B',on:true},
-    {id:'cc',sec:'図形の性質(円)',name:'2つの円の位置関係',u:'circ',t:'C',on:true},
-    {id:'ct',sec:'図形の性質(円)',name:'共通接線',u:'circ',t:'D',on:true},
+  // 3学期(2027年1月公開)は「整数の性質」を初期オン、2学期の単元を初期オフにした(先生の指示 2026-11-30)
+  plan: [{id:'yk',sec:'整数の性質',name:'約数・公約数・最大公約数',u:'int',t:'K',on:true},
+    {id:'sb',sec:'整数の性質',name:'素因数分解と最大公約数',u:'int',t:'L',on:true},
+    {id:'lm',sec:'整数の性質',name:'最小公倍数',u:'int',t:'M',on:true},
+    {id:'wz',sec:'整数の性質',name:'互除法の割り算(a＝bq＋r)',u:'int',t:'N',on:true},
+    {id:'gj',sec:'整数の性質',name:'互除法で最大公約数',u:'int',t:'O',on:true},
+    {id:'ts',sec:'整数の性質',name:'互いに素',u:'int',t:'P',on:true},
+    {id:'fk',sec:'整数の性質',name:'1次不定方程式の整数解を1つ',u:'int',t:'Q',on:true},
+    {id:'ip',sec:'整数の性質',name:'1次不定方程式の一般解',u:'int',t:'R',on:true},
+    {id:'gy',sec:'整数の性質',name:'互除法の逆算',u:'int',t:'S',on:true},
+    {id:'tc',sec:'図形の性質(円)',name:'接線と弦の作る角',u:'circ',t:'A',on:false},
+    {id:'pw',sec:'図形の性質(円)',name:'方べきの定理',u:'circ',t:'B',on:false},
+    {id:'cc',sec:'図形の性質(円)',name:'2つの円の位置関係',u:'circ',t:'C',on:false},
+    {id:'ct',sec:'図形の性質(円)',name:'共通接線',u:'circ',t:'D',on:false},
     {id:'cs',sec:'作図',name:'作図の手順(並べかえ)',u:'cons',t:'I',on:false},
     {id:'cq',sec:'作図',name:'作図のしくみ(4択)',u:'cons',t:'J',on:false},
     {id:'sp',sec:'空間図形',name:'空間の直線と平面',u:'space',t:'E',on:false},
@@ -131,7 +141,86 @@ bank('cons','J','作図のしくみ',[
  
  ['円Oの外部の点Pから接線を作図するとき，∠PAO＝90°になる理由','ア',0,{fig:0,ch:S3,kai:['点A は、PO を直径とする円の周上にある','半円の弧に対する円周角は 90°','答えは ア']}]
 ],one);
-const KEYS={A:KC,B:KC,C:KC,D:KC,E:KS,F:KS,G:NK,H:NK,I:KO,J:KO};
+/* ============================================================
+ * 3学期: 第3章1 整数の性質(2026-11-30 先生と確認した一覧。授業プリント No.1・No.2 の範囲)
+ * 行は数の組から作る(問題文はこの関数で決まるので、関数や数を書きかえると問題 ID が変わる。変えるときは削除＋追加として扱う)。
+ * 昨年度の学年末考査の数値は使わない。解説の途中の式は tests/kai.js が数で確かめ、答えは tests/suuA.js が別の計算で確かめる。
+ * ============================================================ */
+const KI1=['，','×','上付き'],KI2=['，'],KI3=['x','y','k','＝','＋','，'];
+const I_gcd=(a,b)=>b?I_gcd(b,a%b):a, I_div=n=>{const d=[];for(let k=1;k<=n;k++)if(n%k===0)d.push(k);return d;};
+const I_fac=n=>{const f=[];for(let p=2;n>1;p++){let e=0;while(n%p===0){n/=p;e++;}if(e)f.push([p,e]);}return f;};
+const I_fs=f=>f.map(([p,e])=>e>1?`${p}^{${e}}`:''+p).join('×'), I_fstr=n=>I_fs(I_fac(n));
+const I_flat=n=>I_fac(n).flatMap(([p,e])=>Array(e).fill(p)).join('×');
+const I_steps=(a,b)=>{const s=[];while(b){s.push([a,b,Math.floor(a/b),a%b]);[a,b]=[b,a%b];}return s;};
+const I_eq=([a,b,q,r])=>`${a}＝${b}×${q}＋${r}`;
+const I_list=l=>l.join('，'), I_m=v=>v<0?'−'+(-v):''+v, I_sg=v=>v<0?'−'+(-v):'＋'+v;   // I_sg: 項の前に付ける符号つきの数
+const I_pairs=d=>{const o=[];for(let k=1;k*k<=d;k++)if(d%k===0)o.push(`${k}×${d/k}`);return o;};
+// 1. 約数・公約数・最大公約数
+const I_divRow=n=>[`${n} の正の約数をすべて`,I_list(I_div(n)),0,{kai:[`${n} を2つの自然数の積で表して考える`,`${n}＝${I_pairs(n).join('＝')}`,`${n} の正の約数は ${I_list(I_div(n))}`]}];
+const I_comRow=(a,b)=>{const c=I_div(a).filter(d=>b%d===0),g=I_gcd(a,b);return [`${a} と ${b} の正の公約数をすべて`,I_list(c),0,{kai:[`${a} の正の約数は ${I_list(I_div(a))}`,`${b} の正の約数は ${I_list(I_div(b))}`,`共通な約数は ${I_list(c)}`],
+  betsu:[[`公約数は、最大公約数の約数になる。${a} と ${b} の最大公約数は ${g}`,`${g} の正の約数は ${I_list(c)}`]]}];};
+const I_gcdRow=(a,b)=>{const c=I_div(a).filter(d=>b%d===0),g=I_gcd(a,b);return [`${a} と ${b} の最大公約数`,''+g,0,{kai:[`${a} の正の約数は ${I_list(I_div(a))}`,`${b} の正の約数は ${I_list(I_div(b))}`,`公約数 ${I_list(c)} のうち最大のものは ${g}`],
+  betsu:[[`素因数分解すると ${a}＝${I_fstr(a)}，${b}＝${I_fstr(b)}`,`共通な素因数をすべて取り出して、かけると ${I_fstr(g)}＝${g}`]]}];};
+bank('int','K','約数・最大公約数',[...[18,20,28,30,42,45].map(I_divRow),...[[12,18],[16,28],[20,32],[28,42],[30,45]].map(p=>I_comRow(...p)),...[[18,30],[24,30],[36,48],[32,48],[27,45]].map(p=>I_gcdRow(...p))],
+  '求めなさい(2つ以上あるときは「，」で区切る)');
+// 2. 素因数分解と最大公約数
+const I_facRow=n=>[''+n,I_fstr(n),'素因数分解しなさい(指数は「上付き」キーで入力する)',{kai:['素数で割れるだけ割っていく',`${n}＝${I_flat(n)}`,`同じ素数を指数でまとめて ${n}＝${I_fstr(n)}`]}];
+const I_minF=(a,b)=>{const fb=new Map(I_fac(b));return I_fac(a).filter(([p])=>fb.has(p)).map(([p,e])=>[p,Math.min(e,fb.get(p))]);};
+const I_maxF=(a,b)=>{const m=new Map(I_fac(a));I_fac(b).forEach(([p,e])=>m.set(p,Math.max(e,m.get(p)||0)));return [...m].sort((x,y)=>x[0]-y[0]);};
+const I_fgRow=(a,b)=>{const g=I_gcd(a,b),s=I_steps(Math.max(a,b),Math.min(a,b));return [`${a}＝${I_fstr(a)}，${b}＝${I_fstr(b)} の最大公約数`,''+g,0,{kai:['共通な素因数を、それぞれ指数の小さいほうで取り出して、かける',`最大公約数は ${I_fs(I_minF(a,b))}＝${g}`],
+  betsu:[[`互除法で ${s.map(I_eq).join('，')}`,`最大公約数は ${g}`]]}];};
+bank('int','L','素因数分解',[...[36,40,54,56,63,84,90,100].map(I_facRow),...[[36,60],[54,72],[56,84],[40,100],[60,90],[72,108]].map(p=>I_fgRow(...p))],'求めなさい');
+// 3. 最小公倍数(授業: 例5・練習9 は倍数を並べる、ワーク135 は素因数分解)
+const I_mul=(a,n)=>Array.from({length:n},(_,k)=>a*(k+1));
+const I_lcmRow=(a,b)=>{const l=a*b/I_gcd(a,b);return [`${a} と ${b} の最小公倍数`,''+l,0,{kai:[`${a} の正の倍数は ${I_list(I_mul(a,l/a+1))}，……`,`${b} の正の倍数は ${I_list(I_mul(b,l/b+1))}，……`,`共通な倍数のうち最小のものは ${l}`],
+  betsu:[[`大きいほうの ${b} の倍数 ${I_list(I_mul(b,l/b))} を順に調べる`,`${a} で割り切れる最初の数は ${l}`]]}];};
+const I_flRow=(a,b)=>{const l=a*b/I_gcd(a,b);return [`${a}＝${I_fstr(a)}，${b}＝${I_fstr(b)} の最小公倍数`,''+l,0,{kai:['すべての素因数を、それぞれ指数の大きいほうで取り出して、かける',`最小公倍数は ${I_fs(I_maxF(a,b))}＝${l}`]}];};
+bank('int','M','最小公倍数',[...[[4,6],[6,8],[6,10],[8,12],[9,12],[10,15],[12,18],[14,21]].map(p=>I_lcmRow(...p)),...[[36,60],[40,100]].map(p=>I_flRow(...p))],'求めなさい');
+// 4. 互除法の1段(割り算の式 a＝b×q＋r の穴埋め)
+const I_qRow=(a,b)=>{const q=Math.floor(a/b),r=a%b;return [`${a}＝${b}×□＋${r}`,''+q,0,{kai:[`□ は ${a} を ${b} で割った商`,`${b}×${q}＝${b*q}，${a}−${b*q}＝${r} で、余り ${r} は ${b} より小さい`,`□＝${q}`]}];};
+const I_rRow=(a,b)=>{const q=Math.floor(a/b),r=a%b;return [`${a}＝${b}×${q}＋□`,''+r,0,{kai:[`□ は ${a} を ${b} で割った余り`,`${a}−${b}×${q}＝${a}−${b*q}＝${r}`,`□＝${r}`]}];};
+bank('int','N','互除法の割り算',[...[[87,24],[95,36],[100,27],[123,45],[150,64]].map(p=>I_qRow(...p)),...[[77,21],[91,35],[132,50],[119,34],[143,52]].map(p=>I_rRow(...p))],
+  '割り算の式 a＝b×q＋r(q は商，r は余り)です。□に入る数を答えなさい');
+// 5. 互除法で最大公約数(2〜4段)
+const I_gjRow=(a,b)=>{const s=I_steps(a,b),g=I_gcd(a,b),L=s.map(I_eq),half=Math.ceil(L.length/2);
+  return [`${a} と ${b}`,''+g,0,{kai:[...(L.length<=2?[L.join('，')]:[L.slice(0,half).join('，'),L.slice(half).join('，')]),`よって，最大公約数は ${g}`],
+    betsu:[[`素因数分解すると ${a}＝${I_fstr(a)}，${b}＝${I_fstr(b)}`,`共通な素因数を取り出して、最大公約数は ${I_fstr(g)===''+g?g:I_fstr(g)+'＝'+g}`]]}];};
+bank('int','O','互除法',[[84,36],[91,65],[119,85],[133,95],[153,119],[161,115],[203,145],[209,133],[253,161],[299,221]].map(p=>I_gjRow(...p)),'互除法で最大公約数を求めなさい');
+// 6. 互いに素(先生の指示で、最大公約数が 1 になる問題は3割ほどにした)
+const I_cpRow=(a,b)=>{const g=I_gcd(a,b),s=I_steps(Math.max(a,b),Math.min(a,b));return [`${a} と ${b} の最大公約数`,''+g,0,{kai:[`素因数分解すると ${a}＝${I_fstr(a)}，${b}＝${I_fstr(b)}`,
+  g===1?'共通な素因数がないから、互いに素で、最大公約数は 1':`共通な素因数があるから、互いに素ではなく、最大公約数は ${g}`],betsu:[[`互除法で ${s.map(I_eq).join('，')}`,`最大公約数は ${g}`]]}];};
+const I_primes=N=>I_fac(N).map(([p])=>p);
+const I_cpList=(N,lo,hi)=>{const l=[];for(let k=lo;k<=hi;k++)if(I_gcd(k,N)===1)l.push(k);return l;};
+const I_notDiv=N=>I_primes(N).map(p=>p+' でも').join(' ')+'割り切れない数';   // 「2 でも 5 でも割り切れない数」
+const I_cpLRow=(N,lo,hi)=>[`${lo} から ${hi} までの自然数のうち，${N} と互いに素な数をすべて`,I_list(I_cpList(N,lo,hi)),0,{kai:[`${N}＝${I_fstr(N)} だから、${I_notDiv(N)}を選ぶ(1 は、どの数とも互いに素)`,I_list(I_cpList(N,lo,hi))]}];
+const I_cpCRow=(N,lo,hi)=>{const l=I_cpList(N,lo,hi);return [`${lo} 以上 ${hi} 以下の自然数のうち，${N} と互いに素な数の個数`,''+l.length,0,{kai:[`${N}＝${I_fstr(N)} だから、${I_notDiv(N)}を数える`,`${lo} 以上 ${hi} 以下では ${I_list(l)}`,`個数は ${l.length}`]}];};
+bank('int','P','互いに素',[...[[9,16],[35,48],[16,22],[27,33],[25,40],[26,39]].map(p=>I_cpRow(...p)),...[[10,1,10],[12,1,12]].map(p=>I_cpLRow(...p)),...[[30,2,12],[42,2,15],[70,2,15],[66,2,15]].map(p=>I_cpCRow(...p))],
+  '求めなさい(2つ以上あるときは「，」で区切る)');
+// 7〜8. 1次不定方程式 ax＋by＝1(s＝1)・ax−by＝1(s＝−1)。x が最も小さい自然数の解を x₀，y₀ とする
+const I_eqs=(a,b,s)=>`${a}x${s>0?'＋':'−'}${b}y＝1`;
+const I_x0=(a,b,s)=>{for(let x=1;;x++)if((1-a*x)%b===0)return [x,(1-a*x)/(s*b)];};
+const I_lin=(v,c)=>c===0?v:`${v}${c>0?'−':'＋'}${Math.abs(c)}`;           // x−3、y＋1(v−c の形)
+const I_fxRow=(a,b,s)=>{const [x0,y0]=I_x0(a,b,s),tried=Array.from({length:x0-1},(_,k)=>k+1),r=1-a*x0,by=s*b*y0;
+  return [`${I_eqs(a,b,s)} の整数解のうち，x が最も小さい自然数であるもの`,`x＝${x0}，y＝${I_m(y0)}`,0,{
+    kai:['x＝1，2，3，…… を順に代入して、y が整数になるものをさがす',`x＝${I_list(tried)} では y は整数にならない`,
+      `x＝${x0} のとき ${s>0?'':'−'}${b}y＝1−${a*x0}＝${I_m(r)} だから y＝${I_m(y0)}`,`x＝${x0}，y＝${I_m(y0)}`],
+    betsu:[['y の値を決めて、x をさがしてもよい',`y＝${I_m(y0)} のとき ${a}x＝1${I_sg(-by)}＝${a*x0} だから x＝${x0}`,`x＝${x0}，y＝${I_m(y0)}`]]}];};
+bank('int','Q','不定方程式の整数解',[[2,3,1],[3,4,1],[3,5,1],[4,5,1],[2,5,1],[5,3,1],[3,7,1],[5,7,1],[2,3,-1],[3,4,-1],[4,7,-1],[7,4,-1]].map(p=>I_fxRow(...p)),'求めなさい(「x＝…，y＝…」の形で入力する)');
+// 一般解: x＝bk＋x₀、y＝−ak＋y₀(ax＋by＝1)/ y＝ak＋y₀(ax−by＝1)
+const I_genRow=(a,b,s,askY)=>{const [x0,y0]=I_x0(a,b,s),cy=-s*a,X=`${b}k${I_sg(x0)}`,Y=`${I_m(cy)}k${I_sg(y0)}`;
+  const base=`${a}×${x0}${s>0?'＋':'−'}${b}×${y0<0?'('+I_m(y0)+')':y0}＝1`,rel=`${a}(${I_lin('x',x0)})＝${s>0?'−':''}${b}(${I_lin('y',y0)})`;
+  const head=`${I_eqs(a,b,s)} の整数解の1つは x＝${x0}，y＝${I_m(y0)}。すべての整数解を`;
+  // y を聞く問題は「y＝」を付けた答えも正解にする(x＝ は共通の判定で外れるが、y＝ は外れないため、別の書き方として書く)
+  return askY?[`${head} x＝${X} と表すとき，y`,`${Y}|y＝${Y}`,0,{kai:[`もとの式から ${base} を引くと ${rel}`,`${I_lin('x',x0)}＝${b}k を代入すると ${I_lin('y',y0)}＝${I_m(cy)}k`,`y＝${Y}`]}]
+    :[`${head} y＝${Y} と表すとき，x`,X,0,{kai:[`もとの式から ${base} を引くと ${rel}`,`${I_lin('y',y0)}＝${I_m(cy)}k を代入すると ${I_lin('x',x0)}＝${b}k`,`x＝${X}`]}];};
+bank('int','R','一般解',[[3,8,1],[3,5,1],[2,7,1],[5,7,1],[4,9,1],[5,3,-1],[7,5,-1],[3,4,-1],[5,8,1],[7,3,1]].map((p,i)=>I_genRow(...p,i%2===0)),'k の式で答えなさい(k は整数)');
+// 9. 互除法の逆算(2段で余りが 1 になる組)
+const I_backRows=(a,b)=>{const [[,,q1,r1],[,,q2]]=I_steps(a,b),cb=1+q1*q2,ca=q2;
+  // 互除法の2つの式は指示の文に出し、問題文は逆にたどる式だけにする(スマホで式の途中で折り返さないように)
+  return [[`1＝${b}−(${a}−${b}×${q1})×${q2}＝${b}×□−${a}×${q2}`,''+cb,`${a}＝${b}×${q1}＋${r1}，${b}＝${r1}×${q2}＋1 を逆にたどります。□に入る数を答えなさい`,{kai:[`${b}＝${r1}×${q2}＋1 より 1＝${b}−${r1}×${q2}，${r1} に ${a}−${b}×${q1} を代入した式`,`${b}−${a}×${q2}＋${b}×${q1*q2}＝${b}×${cb}−${a}×${q2}`,`□＝${cb}`]}],
+    [`1＝${b}×${cb}−${a}×${ca} より，${a}x＋${b}y＝1 の整数解の1つは x＝□，y＝${cb}`,I_m(-ca),0,{kai:[`${a}x＋${b}y＝1 の形に並べかえると ${a}×(${I_m(-ca)})＋${b}×${cb}＝1`,`□＝${I_m(-ca)}`]}]];};
+bank('int','S','互除法の逆算',[[17,13],[31,7],[13,10],[19,4],[29,9]].flatMap(p=>I_backRows(...p)),'□に入る数を答えなさい');
+const KEYS={A:KC,B:KC,C:KC,D:KC,E:KS,F:KS,G:NK,H:NK,I:KO,J:KO,K:KI1,L:KI1,M:KI1,N:KI2,O:KI2,P:KI2,Q:KI3,R:KI3,S:KI3};
 // 単元(型)ごとの専用キー。書いていない型は数字だけ
 SUBJECT.keys = { byType: KEYS, other: NK };
 
