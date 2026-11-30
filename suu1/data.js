@@ -4,12 +4,27 @@ const SUBJECT = {
   title: '毎日3分数学(数学I)',
   storage: 'daily-math1-progress',   // 保存名。絶対に変えない(変えると全生徒のスタンプが消える)
   // 単元の一覧(on:true は最初から選ばれている単元)
-  plan: [{id:'eq',sec:'2次方程式・2次不等式',name:'2次方程式の復習',u:'m1',t:'A',on:false},
-    {id:'ds',sec:'2次方程式・2次不等式',name:'判別式と実数解の個数',u:'m1',t:'B',on:true},
-    {id:'cx',sec:'2次方程式・2次不等式',name:'グラフとx軸の共有点',u:'m1',t:'C',on:true},
-    {id:'iq',sec:'2次方程式・2次不等式',name:'2次不等式',u:'m1',t:'D',on:true},
-    {id:'is',sec:'2次方程式・2次不等式',name:'2次不等式(接する・共有点がない)',u:'m1',t:'E',on:true},
-    {id:'im',sec:'2次方程式・2次不等式',name:'2次不等式の解のまとめ',u:'m1',t:'F',on:true},
+  // 3学期(2027年1月公開)は「図形と計量」を初期オン、2学期の単元を初期オフにした(先生の指示 2026-11-30)
+  plan: [{id:'sk',sec:'図形と計量',name:'鋭角の三角比',u:'trig',t:'L',on:true},
+    {id:'mk',sec:'図形と計量',name:'30°・45°・60° の三角比',u:'trig',t:'M',on:true},
+    {id:'hy',sec:'図形と計量',name:'三角比の表',u:'trig',t:'N',on:true},
+    {id:'ry',sec:'図形と計量',name:'三角比の利用',u:'trig',t:'O',on:true},
+    {id:'sg',sec:'図形と計量',name:'三角比の相互関係(鋭角)',u:'trig',t:'P',on:true},
+    {id:'kk',sec:'図形と計量',name:'90°−A の三角比',u:'trig',t:'Q',on:true},
+    {id:'dn',sec:'図形と計量',name:'0°〜180° の三角比',u:'trig',t:'R',on:true},
+    {id:'hk',sec:'図形と計量',name:'180°−θ の三角比',u:'trig',t:'S',on:true},
+    {id:'so',sec:'図形と計量',name:'三角比の相互関係(鈍角)',u:'trig',t:'T',on:true},
+    {id:'kd',sec:'図形と計量',name:'三角比から角を求める',u:'trig',t:'U',on:true},
+    {id:'sn',sec:'図形と計量',name:'正弦定理',u:'trig',t:'V',on:true},
+    {id:'yh',sec:'図形と計量',name:'余弦定理(辺の長さ)',u:'trig',t:'W',on:true},
+    {id:'yz',sec:'図形と計量',name:'余弦定理(角)',u:'trig',t:'X',on:true},
+    {id:'mn',sec:'図形と計量',name:'三角形の面積',u:'trig',t:'Y',on:true},
+    {id:'eq',sec:'2次方程式・2次不等式',name:'2次方程式の復習',u:'m1',t:'A',on:false},
+    {id:'ds',sec:'2次方程式・2次不等式',name:'判別式と実数解の個数',u:'m1',t:'B',on:false},
+    {id:'cx',sec:'2次方程式・2次不等式',name:'グラフとx軸の共有点',u:'m1',t:'C',on:false},
+    {id:'iq',sec:'2次方程式・2次不等式',name:'2次不等式',u:'m1',t:'D',on:false},
+    {id:'is',sec:'2次方程式・2次不等式',name:'2次不等式(接する・共有点がない)',u:'m1',t:'E',on:false},
+    {id:'im',sec:'2次方程式・2次不等式',name:'2次不等式の解のまとめ',u:'m1',t:'F',on:false},
     {id:'df',sec:'データの分析',name:'データの整理',u:'m1',t:'G',on:false},
     {id:'av',sec:'データの分析',name:'代表値',u:'m1',t:'H',on:false},
     {id:'qt',sec:'データの分析',name:'範囲・四分位数・外れ値',u:'m1',t:'I',on:false},
@@ -68,7 +83,190 @@ bank('m1','J','分散',[['平均値 5，値 8','3','偏差を求めなさい'],[
 const rr='相関係数を求めなさい';
 bank('m1','K','相関係数',[
  ['相関係数 r','−1≦r≦1','r のとりうる値の範囲を求めなさい',{kai:['相関係数 r は、−1 以上 1 以下の値をとる','−1≦r≦1']}],['共分散 6，標準偏差 2 と 5','0.6',rr],['共分散 −8，標準偏差 4 と 4','−0.5',rr],['共分散 12，標準偏差 3 と 5','0.8',rr],['共分散 −9，標準偏差 3 と 5','−0.6',rr],['共分散 0，標準偏差 2 と 3','0',rr],['共分散 3，標準偏差 1 と 5','0.6',rr],['x：1，3 ／ y：2，6','2','共分散を求めなさい'],['x：1，3，5，7 ／ y：2，4，4，6','3','共分散を求めなさい']]);
-const KEYS={A:KQ,B:KQ,C:KC,D:KI,E:KI,F:KI,G:KS,H:KS,I:KS,J:KS,K:KS};
+/* ============================================================
+ * 3学期: 第4章 図形と計量(2026-11-30 先生と確認した一覧。14単元・175問。授業スライド 4-1〜4-13 の範囲)
+ * 値の表示は授業スライドの書き方(1/√2，1/√3，2/√5 のように、計算で分母に √ が出る形)。有理化した形も正解(答えの | のあと)。
+ * 昨年度の学年末考査の数値は使っていない。問題文は下の数から関数で作る(数や関数を変えると問題 ID が変わる。変えるときは削除＋追加)。
+ * ============================================================ */
+const KT=['√','，','.','°'];   // 14単元とも同じ専用キー(キーの有無がヒントにならないように)
+// ---- 数 p√r/q の計算(約分し、√ の中の平方因数を外す) ----
+const T_gcd=(a,b)=>b?T_gcd(b,a%b):Math.abs(a);
+const T_v=(p,q=1,r=1)=>{let k=1;for(let i=2;i*i<=r;i++)while(r%(i*i)===0){r/=i*i;k*=i;}p*=k;if(q<0){p=-p;q=-q;}const g=T_gcd(Math.abs(p),q)||1;return p?{p:p/g,q:q/g,r}:{p:0,q:1,r:1};};
+const T_mul=(x,y)=>T_v(x.p*y.p,x.q*y.q,x.r*y.r), T_inv=x=>T_v(x.q*Math.sign(x.p),Math.abs(x.p)*x.r,x.r), T_div=(x,y)=>T_mul(x,T_inv(y));
+const T_add=(x,y)=>T_v(x.p*y.q+y.p*x.q,x.q*y.q);          // 有理数どうしの和
+const T_sqrt=x=>T_v(1,x.q,x.p*x.q);                        // √(p/q)(有理数の平方根)
+const T_neg=x=>T_v(-x.p,x.q,x.r);
+const T_rat=x=>{if(!x.p)return'0';const a=Math.abs(x.p);return(x.p<0?'−':'')+(x.r>1?(a===1?'':a)+'√'+x.r:''+a)+(x.q>1?'/'+x.q:'');};   // 有理化した形
+const T_nat=x=>{if(x.r>1&&x.q%x.r===0){const d=x.q/x.r;return(x.p<0?'−':'')+Math.abs(x.p)+'/'+(d>1?d:'')+'√'+x.r;}return T_rat(x);};      // 授業の形(1/√2 など)
+const T_ans=x=>{const n=T_nat(x),r=T_rat(x);return n===r?n:n+'|'+r;};
+const T_par=x=>x.p<0||x.q>1||x.r>1?'('+T_nat(x)+')':T_nat(x);   // 2乗するときのかっこ
+const T_pm=x=>x.p<0?'('+T_nat(x)+')':T_nat(x);                    // かけ算の右側(負の数はかっこ)
+const T_p=s=>{s=String(s);if(s.includes('/')){const[a,b]=s.split('/');return T_div(T_p(a),T_p(b));}const n=s[0]==='−',t=n?s.slice(1):s,m=/^(\d*)√(\d+)$/.exec(t),v=m?T_v(+(m[1]||1),1,+m[2]):T_v(+t);return n?T_neg(v):v;};
+const T_num=x=>x.p*Math.sqrt(x.r)/x.q;
+// 半円上の点: 角 → [半径, x 座標, y 座標](授業の図と同じ取り方)
+const T_PT={0:['1','1','0'],30:['2','√3','1'],45:['√2','1','1'],60:['2','1','√3'],90:['1','0','1'],120:['2','−1','√3'],135:['√2','−1','1'],150:['2','−√3','1'],180:['1','−1','0']};
+const T_tri=(f,d)=>{const[r,x,y]=T_PT[d].map(T_p);return f==='sin'?T_div(y,r):f==='cos'?T_div(x,r):T_div(y,x);};
+// 直角三角形の辺(対辺・隣辺・斜辺)。30°・45°・60°
+const T_RT={30:['1','√3','2'],45:['1','1','√2'],60:['√3','1','2']},T_RTL={30:'30°，60°，90° の直角三角形の辺の比は 1：2：√3',45:'45°，45°，90° の直角三角形の辺の比は 1：1：√2'};T_RTL[60]=T_RTL[30];
+const T_dec=s=>/\.\d*0$/.test(s)?s+'|'+s.replace(/0+$/,''):s;     // 0.3090 は 0.309 でも正解
+const T_rows=d=>{let s=d-1-(d%2);s=Math.max(1,Math.min(86,s));return[s,s+1,s+2,s+3];};   // 表の抜粋(4行)
+// 三角形の形(3辺 → ∠A，∠B)
+const T_shape=(a,b,c)=>{const g=(x,y,z)=>Math.acos((y*y+z*z-x*x)/(2*y*z))*180/Math.PI;return{A:g(a,b,c),B:g(b,c,a)};};
+const T_n=s=>T_num(T_p(s));
+
+// ---- L. 鋭角の三角比(直角三角形) ----
+const T_rtRow=([a,b,c,f])=>{const[n,d,nn,dn]={sin:[a,c,'BC','AB'],cos:[b,c,'CA','AB'],tan:[a,b,'BC','CA']}[f],v=T_div(T_p(n),T_p(d)),fr=n+'/'+d;
+  return [`∠C＝90°，BC＝${a}，CA＝${b}，AB＝${c} のとき ${f} A`,T_ans(v),0,{fig:['rtri',{a,b,c}],kai:['A の対辺は BC，隣辺は CA，斜辺は AB',`${f} A＝${nn}/${dn}＝${fr}${fr===T_nat(v)?'':'＝'+T_nat(v)}`]}];};
+bank('trig','L','鋭角の三角比',[['5','12','13','sin'],['12','5','13','cos'],['8','15','17','tan'],['15','8','17','sin'],['4','3','5','tan'],['√5','2','3','sin'],['√5','2','3','tan'],
+  ['1','2','√5','sin'],['√3','1','2','cos'],['2','√5','3','cos'],['1','1','√2','sin'],['7','24','25','cos'],['√6','√3','3','tan'],['12','5','13','tan'],['1','2','√5','cos']].map(T_rtRow),'図の直角三角形で，値を求めなさい');
+
+// ---- M. 30°・45°・60° の三角比 ----
+const T_famRow=(f,d)=>{const[o,a,h]=T_RT[d],[n,m]={sin:[o,h],cos:[a,h],tan:[o,a]}[f],v=T_tri(f,d),fr=n+'/'+m;
+  return [`${f} ${d}°`,T_ans(v),0,{kai:[T_RTL[d],`${f} ${d}°＝${fr}${fr===T_nat(v)?'':'＝'+T_nat(v)}`]}];};
+bank('trig','M','30°・45°・60° の三角比',[...['sin','cos','tan'].flatMap(f=>[30,45,60].map(d=>T_famRow(f,d))),
+  ['sin 30°＋cos 60°','1',0,{kai:['sin 30°＝1/2，cos 60°＝1/2','sin 30°＋cos 60°＝1/2＋1/2＝1']}],
+  ['sin 60°×tan 60°','3/2',0,{kai:['sin 60°＝√3/2，tan 60°＝√3','sin 60°×tan 60°＝√3/2×√3＝3/2']}],
+  ['sin 45°×cos 45°','1/2',0,{kai:['sin 45°＝1/√2，cos 45°＝1/√2','sin 45°×cos 45°＝1/√2×1/√2＝1/2']}],
+  ['sin 60°×cos 30°','3/4',0,{kai:['sin 60°＝√3/2，cos 30°＝√3/2','sin 60°×cos 30°＝√3/2×√3/2＝3/4']}],
+  ['2 sin 45°','√2',0,{kai:['sin 45°＝1/√2','2 sin 45°＝2×1/√2＝√2']}]],'値を求めなさい');
+
+// ---- N. 三角比の表 ----
+const T_tabI='三角比の表(図)を使って値を求めなさい';
+const T_tabRow=(f,d)=>{const v=FIG.tval(f,d);return [`${f} ${d}°`,T_dec(v),T_tabI,{fig:['ttable',T_rows(d)],kai:[`三角比の表で ${d}° の行の ${f} の列を読む`,`${f} ${d}°＝${v}`]}];};
+const T_tabRev=(f,d)=>{const v=FIG.tval(f,d);return [`${f} A＝${v}`,`${d}°`,'三角比の表(図)を使って，鋭角 A を求めなさい',{fig:['ttable',T_rows(d)],kai:[`三角比の表の ${f} の列から ${v} をさがす`,`その行の角を読んで A＝${d}°`]}];};
+bank('trig','N','三角比の表',[...[['sin',37],['cos',23],['tan',31],['sin',68],['cos',74],['tan',59],['sin',12]].map(p=>T_tabRow(...p)),
+  ...[['sin',41],['cos',28],['tan',64],['sin',9],['cos',77]].map(p=>T_tabRev(...p))]);
+
+// ---- O. 三角比の利用(∠C＝90° の直角三角形で辺の長さ) ----
+const T_useRow=([g,gv,d,ask])=>{const f=g==='AB'?(ask==='BC'?'sin':'cos'):'tan',t=T_tri(f,d),v=T_mul(T_p(gv),t);
+  const why={sin:'BC は ∠A の対辺，AB は斜辺だから BC＝AB sin A',cos:'AC は ∠A の隣辺，AB は斜辺だから AC＝AB cos A',tan:'BC は ∠A の対辺，AC は隣辺だから BC＝AC tan A'}[f];
+  const s={a:'',b:'',c:''};s[g==='AB'?'c':'b']=gv;
+  return [`${g}＝${gv}，∠A＝${d}° のとき ${ask}`,T_ans(v),0,{fig:['rtri',{...s,A:d+'°',ang:d,red:ask==='BC'?'a':'b'}],kai:[why,`${ask}＝${gv} ${f} ${d}°＝${gv}×${T_nat(t)}＝${T_nat(v)}`]}];};
+bank('trig','O','三角比の利用',[['AB','8',30,'BC'],['AB','6',60,'AC'],['AB','10',45,'BC'],['AB','4',60,'BC'],['AB','12',30,'AC'],['AC','5',45,'BC'],['AC','3',60,'BC'],
+  ['AC','12',30,'BC'],['AB','2√2',45,'AC'],['AB','20',30,'BC']].map(T_useRow),'∠C＝90° の直角三角形 ABC(図)で，辺の長さを求めなさい');
+
+// ---- P・T. 三角比の相互関係(鋭角 A／鈍角 θ) ----
+const T_rel=(ob,f,gs,ask)=>{
+  const X=ob?'θ':'A',g=T_p(gs),one=T_v(1),L=[];let s,c;
+  if(f==='tan'){const ic=T_add(one,T_mul(g,g)),c2=T_inv(ic);c=T_mul(T_sqrt(c2),T_v(ob?-1:1));s=T_mul(g,c);
+    L.push(`1＋tan²${X}＝1/cos²${X} から 1/cos²${X}＝1＋${T_par(g)}²＝${T_nat(ic)}`,`cos²${X}＝${T_nat(c2)}，cos ${X}${ob?'＜':'＞'}0 だから cos ${X}＝${ob?'−':''}√{${T_nat(c2)}}＝${T_nat(c)}`);
+    if(ask==='sin')L.push(`sin ${X}＝tan ${X} cos ${X}＝${T_nat(g)}×${T_pm(c)}＝${T_nat(s)}`);}
+  else{const h=T_add(one,T_neg(T_mul(g,g)));
+    if(f==='sin'){s=g;c=T_mul(T_sqrt(h),T_v(ob?-1:1));L.push(`sin²${X}＋cos²${X}＝1 から cos²${X}＝1−sin²${X}＝1−${T_par(g)}²＝${T_nat(h)}`,`cos ${X}${ob?'＜':'＞'}0 だから cos ${X}＝${ob?'−':''}√{${T_nat(h)}}＝${T_nat(c)}`);}
+    else{c=g;s=T_sqrt(h);L.push(`sin²${X}＋cos²${X}＝1 から sin²${X}＝1−cos²${X}＝1−${T_par(g)}²＝${T_nat(h)}`,`sin ${X}＞0 だから sin ${X}＝√{${T_nat(h)}}＝${T_nat(s)}`);}
+    if(ask==='tan')L.push(`tan ${X}＝sin ${X}/cos ${X}＝${T_nat(s)}×${T_pm(T_inv(c))}＝${T_nat(T_div(s,c))}`);}
+  const v={sin:s,cos:c,tan:T_div(s,c)}[ask],o={kai:L};
+  // 別解(鋭角のとき): 直角三角形をかいて三平方の定理
+  if(!ob){const N=T_v(Math.abs(g.p),1,g.r),D=T_v(g.q),nm={sin:['斜辺','対辺'],cos:['斜辺','隣辺'],tan:['隣辺','対辺']}[f];
+    let opp,adj,hyp,third;
+    if(f==='tan'){adj=D;opp=N;hyp=T_sqrt(T_add(T_mul(D,D),T_mul(N,N)));third=`三平方の定理より 斜辺は √{${T_par(D)}²＋${T_par(N)}²}＝${T_nat(hyp)}`;}
+    else{hyp=D;const k=T_sqrt(T_add(T_mul(D,D),T_neg(T_mul(N,N))));if(f==='sin'){opp=N;adj=k;}else{adj=N;opp=k;}third=`三平方の定理より ${f==='sin'?'隣辺':'対辺'}は √{${T_par(D)}²−${T_par(N)}²}＝${T_nat(k)}`;}
+    const[pn,pd]={sin:[opp,hyp],cos:[adj,hyp],tan:[opp,adj]}[ask],raw=T_nat(pn)+'/'+T_nat(pd);
+    o.betsu=[[`${f} A＝${gs} だから，${nm[0]} ${T_nat(f==='tan'?D:D)}，${nm[1]} ${T_nat(N)} の直角三角形を考える`,third,`${ask} A＝${raw}${raw===T_nat(v)?'':'＝'+T_nat(v)}`]];}
+  return [`${ob?'θ は鈍角':'A は鋭角'}，${f} ${X}＝${gs} のとき ${ask} ${X}`,T_ans(v),0,o];};
+bank('trig','P','三角比の相互関係',[['cos','1/3','sin'],['cos','1/3','tan'],['sin','2/3','cos'],['sin','2/3','tan'],['sin','12/13','cos'],['cos','8/17','sin'],['cos','2/5','sin'],['sin','1/3','cos'],
+  ['cos','3/5','tan'],['sin','√5/3','cos'],['tan','2','cos'],['tan','3','cos'],['tan','1/2','cos'],['tan','2√2','cos']].map(p=>T_rel(false,...p)),'値を求めなさい');
+
+// ---- Q. 90°−A の三角比 ----
+const T_90=(f,d)=>{const g=f==='sin'?'cos':'sin',e=90-d;return [`${f} ${d}°＝${g} □`,`${e}°`,0,{kai:[`${f}(90°−A)＝${g} A を使う`,`${f} ${d}°＝${f}(90°−${e}°)＝${g} ${e}°`,`□＝${e}°`]}];};
+const T_90t=d=>{const e=90-d;return [`tan ${d}°＝1/tan □`,`${e}°`,0,{kai:['tan(90°−A)＝1/tan A を使う',`tan ${d}°＝tan(90°−${e}°)＝1/tan ${e}°`,`□＝${e}°`]}];};
+bank('trig','Q','90°−A の三角比',[...[['sin',70],['cos',85],['sin',58],['cos',62],['sin',89],['cos',67],['sin',64],['cos',81]].map(p=>T_90(...p)),T_90t(72),T_90t(59)],
+  '45°以下の角の三角比で表します。□に入る角を答えなさい');
+
+// ---- R. 0°〜180° の三角比(答えが 0・±1 になる問題は半分以下に。先生の指示) ----
+const T_obRow=(f,d)=>{const[r,x,y]=T_PT[d],v=T_tri(f,d),pr=s=>s[0]==='−'?'('+s+')':s,fr={sin:`${y}/${r}`,cos:`${x}/${r}`,tan:`${y}/${pr(x)}`}[f],o={kai:[`半径 ${r} の半円上で，${d}° の点の座標は (${x}, ${y})`,`${f} ${d}°＝${fr}${fr===T_nat(v)?'':'＝'+T_nat(v)}`]};
+  if(d>90&&d<180){const e=180-d,sg=f==='sin'?'':'−';o.betsu=[[`${f}(180°−θ)＝${sg}${f} θ を使う`,`${f} ${d}°＝${f}(180°−${e}°)＝${sg}${f} ${e}°＝${T_nat(v)}`]];}
+  return [`${f} ${d}°`,T_ans(v),0,o];};
+bank('trig','R','0°〜180° の三角比',[...[['sin',120],['sin',135],['sin',150],['cos',120],['cos',135],['tan',120],['tan',150],['tan',135],['sin',180],['cos',0],['cos',180],['cos',90]].map(p=>T_obRow(...p)),
+  ['sin 135°×cos 135°','−1/2',0,{kai:['sin 135°＝1/√2，cos 135°＝−1/√2','sin 135°×cos 135°＝1/√2×(−1/√2)＝−1/2']}],
+  ['cos 135°×tan 135°','1/√2|√2/2',0,{kai:['cos 135°＝−1/√2，tan 135°＝−1','cos 135°×tan 135°＝(−1/√2)×(−1)＝1/√2']}]],'値を求めなさい');
+
+// ---- S. 180°−θ の三角比 ----
+const T_180=(f,d)=>{const e=180-d,sg=f==='sin'?'':'−';return [`${f} ${d}°＝${sg}${f} □`,`${e}°`,'□に入る鋭角を答えなさい',{kai:[`${f}(180°−θ)＝${sg}${f} θ を使う`,`${f} ${d}°＝${f}(180°−${e}°)＝${sg}${f} ${e}°`,`□＝${e}°`]}];};
+const T_180t=(f,d)=>{const e=180-d,sg=f==='sin'?'':'−',w=FIG.tval(f,e),v=sg+w;return [`${f} ${d}°`,T_dec(v),T_tabI,{fig:['ttable',T_rows(e)],kai:[`${f}(180°−θ)＝${sg}${f} θ を使う`,`${f} ${d}°＝${f}(180°−${e}°)＝${sg}${f} ${e}°`,`表から ${f} ${e}°＝${w} だから ${f} ${d}°＝${v}`]}];};
+bank('trig','S','180°−θ の三角比',[...[['sin',140],['cos',160],['tan',110],['sin',175],['cos',128]].map(p=>T_180(...p)),
+  ...[['sin',155],['cos',108],['tan',145],['cos',162],['sin',116],['tan',102]].map(p=>T_180t(...p))]);
+
+bank('trig','T','三角比の相互関係',[['sin','2/3','cos'],['sin','1/4','cos'],['sin','12/13','tan'],['cos','−1/3','sin'],['cos','−1/3','tan'],['cos','−2/3','sin'],['cos','−3/5','sin'],['cos','−5/13','tan'],
+  ['tan','−2','cos'],['tan','−1/2','cos'],['tan','−2√2','cos'],['tan','−2','sin']].map(p=>T_rel(true,...p)),'値を求めなさい');
+
+// ---- U. 三角比から角を求める(0°・90°・180° になる式は半分以下。先生の指示) ----
+bank('trig','U','三角比から角',[
+  ['sin θ＝√3/2','60°，120°',0,{kai:['半径 2 の半円上で，y 座標が √3 の点は2つ','θ＝60°，120°']}],
+  ['sin θ＝1/√2','45°，135°',0,{kai:['半径 √2 の半円上で，y 座標が 1 の点は2つ','θ＝45°，135°']}],
+  ['sin θ＝1','90°',0,{kai:['半径 1 の半円上で，y 座標が 1 の点は (0, 1)','θ＝90°']}],
+  ['sin θ＝0','0°，180°',0,{kai:['半径 1 の半円上で，y 座標が 0 の点は (1, 0) と (−1, 0)','θ＝0°，180°']}],
+  ['cos θ＝1/2','60°',0,{kai:['半径 2 の半円上で，x 座標が 1 の点は1つ','θ＝60°']}],
+  ['cos θ＝√3/2','30°',0,{kai:['半径 2 の半円上で，x 座標が √3 の点は1つ','θ＝30°']}],
+  ['cos θ＝−1/2','120°',0,{kai:['半径 2 の半円上で，x 座標が −1 の点は1つ','θ＝120°']}],
+  ['cos θ＝−√3/2','150°',0,{kai:['半径 2 の半円上で，x 座標が −√3 の点は1つ','θ＝150°']}],
+  ['cos θ＝1/√2','45°',0,{kai:['半径 √2 の半円上で，x 座標が 1 の点は1つ','θ＝45°']}],
+  ['cos θ＝−1','180°',0,{kai:['半径 1 の半円上で，x 座標が −1 の点は (−1, 0)','θ＝180°']}],
+  ['cos θ＝0','90°',0,{kai:['半径 1 の半円上で，x 座標が 0 の点は (0, 1)','θ＝90°']}],
+  ['tan θ＝1/√3','30°',0,{kai:['x 座標が √3，y 座標が 1 の点をとると tan θ＝1/√3','θ＝30°']}],
+  ['tan θ＝−√3','120°',0,{kai:['x 座標が −1，y 座標が √3 の点をとると tan θ＝√3/(−1)＝−√3','θ＝120°']}],
+  ['tan θ＝−1/√3','150°',0,{kai:['x 座標が −√3，y 座標が 1 の点をとると tan θ＝1/(−√3)＝−1/√3','θ＝150°']}],
+  ['tan θ＝−1','135°',0,{kai:['x 座標が −1，y 座標が 1 の点をとると tan θ＝1/(−1)＝−1','θ＝135°']}],
+  ['tan θ＝1','45°',0,{kai:['x 座標が 1，y 座標が 1 の点をとると tan θ＝1/1＝1','θ＝45°']}]],
+  '0°≦θ≦180° のとき，θ を求めなさい(2つのときは「，」で区切る)');
+
+// ---- V. 正弦定理 ----
+const T_SN={30:'1/2',45:'1/√2',60:'√3/2',120:'√3/2',135:'1/√2',150:'1/2'};
+const T_Rrow=(k,side,d)=>{const K=k.toUpperCase(),sv=T_p(side),s=T_tri('sin',d),R2=T_mul(sv,T_inv(s)),R=T_mul(R2,T_v(1,2)),o=(180-d)/2,sh=K==='A'?{A:d,B:o}:K==='B'?{A:o,B:d}:{A:o,B:o};
+  return [`${k}＝${side}，${K}＝${d}° のとき，外接円の半径 R`,T_ans(R),0,{fig:['tri',{...sh,s:{[k]:side},g:{[K]:d+'°'},circ:true}],
+    kai:[`正弦定理 ${k}/sin ${K}＝2R から`,`2R＝${side}/sin ${d}°＝${side}×${T_pm(T_inv(s))}＝${T_nat(R2)}`,`R＝${T_nat(R)}`]}];};
+const T_SNrow=(txt,kn,kv,K1,d1,ask,K2,d2,sh)=>{const v=T_mul(T_mul(T_p(kv),T_inv(T_tri('sin',d1))),T_tri('sin',d2));
+  return [txt,T_ans(v),0,{fig:['tri',{...sh,s:{[kn]:kv},g:{[K1]:d1+'°',[K2]:d2+'°'},red:ask}],
+    kai:[`正弦定理より ${ask}/sin ${d2}°＝${kv}/sin ${d1}°`,`${ask}＝${kv}/sin ${d1}°×sin ${d2}°＝${kv}×${T_pm(T_inv(T_tri('sin',d1)))}×${T_SN[d2]}＝${T_nat(v)}`]}];};
+bank('trig','V','正弦定理',[T_Rrow('a','4',30),T_Rrow('a','√3',60),T_Rrow('b','3√2',45),T_Rrow('a','2√3',120),T_Rrow('c','7',150),T_Rrow('a','5√2',45),T_Rrow('b','6√3',60),
+  T_SNrow('b＝6，A＝45°，B＝30° のとき a','b','6','B',30,'a','A',45,{A:45,B:30}),
+  T_SNrow('a＝4，A＝45°，B＝60° のとき b','a','4','A',45,'b','B',60,{A:45,B:60}),
+  T_SNrow('a＝√2，A＝30°，B＝45° のとき b','a','√2','A',30,'b','B',45,{A:30,B:45}),
+  T_SNrow('c＝3√2，C＝45°，A＝30° のとき a','c','3√2','C',45,'a','A',30,{A:30,B:105}),
+  T_SNrow('a＝2，A＝30°，C＝135° のとき c','a','2','A',30,'c','C',135,{A:30,B:15}),
+  T_SNrow('b＝3√2，B＝60°，C＝45° のとき c','b','3√2','B',60,'c','C',45,{A:75,B:60})],'△ABC(図)で求めなさい');
+
+// ---- W. 余弦定理(2辺とその間の角から，残りの辺) ----
+const T_CS={30:'√3/2',45:'1/√2',60:'1/2',120:'−1/2',135:'−1/√2',150:'−√3/2'};
+const T_cosSide=(txt,x,y,d,nx,ny,K,ask)=>{const X=T_p(x),Y=T_p(y),t=T_mul(T_mul(T_v(2),T_mul(X,Y)),T_tri('cos',d)),sq=T_add(T_add(T_mul(X,X),T_mul(Y,Y)),T_neg(t)),v=T_sqrt(sq),xn=T_n(x),yn=T_n(y),zn=T_num(v);
+  const sides={[nx]:xn,[ny]:yn,[ask]:zn},sh=T_shape(sides.a,sides.b,sides.c),pq=s=>s.includes('√')?`(${s})²`:`${s}²`;
+  return [txt,T_ans(v),0,{fig:['tri',{...sh,s:{[nx]:x,[ny]:y},g:{[K]:d+'°'},red:ask}],kai:[`余弦定理 ${ask}²＝${nx}²＋${ny}²−2${nx}${ny} cos ${K} より`,
+    `${ask}²＝${pq(x)}＋${pq(y)}−2×${x}×${y}×${T_pm(T_tri('cos',d))}＝${T_nat(T_mul(X,X))}＋${T_nat(T_mul(Y,Y))}${t.p>0?'−':'＋'}${T_nat(T_v(Math.abs(t.p),t.q,t.r))}＝${T_nat(sq)}`,
+    `${ask}＞0 だから ${ask}＝${sq.p===1&&sq.q===1?'':'√'+T_nat(sq)}${T_nat(v)===('√'+T_nat(sq))?'':(sq.p===1&&sq.q===1?'':'＝')+T_nat(v)}`]}];};
+bank('trig','W','余弦定理',[T_cosSide('a＝3，b＝5，C＝60° のとき c','3','5',60,'a','b','C','c'),T_cosSide('a＝2，b＝3，C＝60° のとき c','2','3',60,'a','b','C','c'),
+  T_cosSide('b＝1，c＝3，A＝120° のとき a','1','3',120,'b','c','A','a'),T_cosSide('a＝4，b＝2，C＝60° のとき c','4','2',60,'a','b','C','c'),
+  T_cosSide('b＝√3，c＝1，A＝30° のとき a','√3','1',30,'b','c','A','a'),T_cosSide('a＝3，b＝√2，C＝135° のとき c','3','√2',135,'a','b','C','c'),
+  T_cosSide('a＝5，b＝3，C＝120° のとき c','5','3',120,'a','b','C','c'),T_cosSide('c＝√2，a＝2，B＝45° のとき b','√2','2',45,'c','a','B','b'),
+  T_cosSide('b＝4，c＝6，A＝60° のとき a','4','6',60,'b','c','A','a'),T_cosSide('a＝2，b＝2√3，C＝30° のとき c','2','2√3',30,'a','b','C','c'),
+  T_cosSide('b＝1，c＝√2，A＝135° のとき a','1','√2',135,'b','c','A','a')],'△ABC(図)で求めなさい');
+
+// ---- X. 余弦定理(3辺から角) ----
+const T_cosAng=(a,b,c,K,ask)=>{const S={a,b,c},k=K.toLowerCase(),[y,z]=['a','b','c'].filter(n=>n!==k),pq=s=>s.includes('√')?`(${s})²`:`${s}²`,P=s=>T_p(s);
+  const num=T_add(T_add(T_mul(P(S[y]),P(S[y])),T_mul(P(S[z]),P(S[z]))),T_neg(T_mul(P(S[k]),P(S[k])))),den=T_mul(T_v(2),T_mul(P(S[y]),P(S[z]))),cv=T_div(num,den);
+  const ang=Object.keys(T_CS).find(d=>T_nat(T_tri('cos',+d))===T_nat(cv)),dn=`2×${S[y]}×${S[z]}`,dv=T_nat(den),frac=`${T_nat(num)}/${dv.includes('√')||dv.includes('/')?'('+dv+')':dv}`;
+  const L=[`余弦定理より cos ${K}＝(${y}²＋${z}²−${k}²)/2${y}${z}`,`cos ${K}＝(${pq(S[y])}＋${pq(S[z])}−${pq(S[k])})/(${dn})＝${frac}${frac===T_nat(cv)?'':'＝'+T_nat(cv)}`];
+  if(ask==='ang')L.push(`${K}＝${ang}°`);
+  const sh=T_shape(T_n(a),T_n(b),T_n(c));
+  return [`a＝${a}，b＝${b}，c＝${c} のとき ${ask==='ang'?K:'cos '+K}`,ask==='ang'?ang+'°':T_ans(cv),0,{fig:['tri',{...sh,s:{a,b,c},red:K}],kai:L}];};
+bank('trig','X','余弦定理',[T_cosAng('7','5','8','A','ang'),T_cosAng('7','5','8','A','cos'),T_cosAng('13','7','8','A','ang'),T_cosAng('√7','2','3','A','ang'),
+  T_cosAng('√2','3','√5','C','ang'),T_cosAng('√3','2','√13','C','ang'),T_cosAng('1','√5','√2','B','ang'),T_cosAng('√3','1','1','A','ang'),
+  T_cosAng('1','√3','2','A','ang'),T_cosAng('√7','1','√3','A','ang'),T_cosAng('5','6','7','C','cos'),T_cosAng('4','5','6','A','cos')],'△ABC(図)で求めなさい');
+
+// ---- Y. 三角形の面積 ----
+const T_area=(txt,x,y,nx,ny,K,d,sinTxt,pre)=>{const s=d?T_tri('sin',d):T_p(sinTxt),v=T_mul(T_mul(T_v(1,2),T_mul(T_p(x),T_p(y))),s),k=K.toLowerCase();
+  const sh=d?(()=>{const Z=T_n(x),W=T_n(y),r=d*Math.PI/180,third=Math.sqrt(Z*Z+W*W-2*Z*W*Math.cos(r)),S={[nx]:Z,[ny]:W,[k]:third};return T_shape(S.a,S.b,S.c);})():pre.sh;
+  const L=pre&&pre.kai?[...pre.kai]:[];if(!L.length)L.push(`S＝1/2·${nx}${ny} sin ${K}`);
+  L.push(`S＝1/2×${x}×${y}×${d?'sin '+d+'°＝1/2×'+x+'×'+y+'×'+T_nat(s):T_nat(s)}＝${T_nat(v)}`);
+  return [txt,T_ans(v),0,{fig:['tri',{...sh,s:{[nx]:x,[ny]:y},g:d?{[K]:d+'°'}:{}}],kai:L}];};
+const T_sh=(K,deg,x,y)=>{const r=deg*Math.PI/180,z=Math.sqrt(x*x+y*y-2*x*y*Math.cos(r));return K==='A'?T_shape(z,x,y):T_shape(x,y,z);};
+bank('trig','Y','三角形の面積',[T_area('a＝4，b＝5，C＝30°','4','5','a','b','C',30),T_area('b＝6，c＝4，A＝45°','6','4','b','c','A',45),T_area('a＝3，c＝4，B＝60°','3','4','a','c','B',60),
+  T_area('b＝2，c＝5，A＝150°','2','5','b','c','A',150),T_area('a＝6，b＝4，C＝135°','6','4','a','b','C',135),T_area('b＝3，c＝3，A＝120°','3','3','b','c','A',120),
+  T_area('a＝2√2，b＝5，C＝45°','2√2','5','a','b','C',45),T_area('a＝5，c＝8，B＝90°','5','8','a','c','B',90),
+  ['1辺の長さが 4 の正三角形','4√3',0,{fig:['tri',{A:60,B:60,s:{a:'4',b:'4',c:'4'}}],kai:['正三角形の1つの角は 60°','S＝1/2×4×4×sin 60°＝1/2×4×4×√3/2＝4√3']}],
+  T_area('b＝4，c＝7，sin A＝3/7','4','7','b','c','A',0,'3/7',{sh:T_sh('A',Math.asin(3/7)*180/Math.PI,4,7),kai:['S＝1/2·bc sin A']}),
+  T_area('a＝3，b＝5，cos C＝4/5','3','5','a','b','C',0,'3/5',{sh:T_sh('C',Math.acos(.8)*180/Math.PI,3,5),kai:['sin²C＝1−cos²C＝1−(4/5)²＝9/25','sin C＞0 だから sin C＝3/5']})],'△ABC(図)の面積 S を求めなさい');
+
+const KEYS={A:KQ,B:KQ,C:KC,D:KI,E:KI,F:KI,G:KS,H:KS,I:KS,J:KS,K:KS,L:KT,M:KT,N:KT,O:KT,P:KT,Q:KT,R:KT,S:KT,T:KT,U:KT,V:KT,W:KT,X:KT,Y:KT};
 // 単元(型)ごとの専用キー。書いていない型は数字だけ
 SUBJECT.keys = { byType: KEYS, other: NK };
 

@@ -84,6 +84,43 @@ const SOL={
  icosa:()=>{const p=[];for(const a of[-1,1])for(const b of[-1,1])p.push([0,a,b*g],[a,b*g,0],[a*g,0,b]);return rot(p,.3,.35)}
 };
 Object.keys(SOL).forEach(key=>{const big=['octa','dodeca','icosa'].includes(key);F[key]=()=>solid(SOL[key](),{s:big?38:80,k:big?.35:.5,al:big?30:35})});
+/* ---- 三角比(数学I 3学期)。図は形の目安(数値は問題文にもある) ---- */
+/* 角の印(P の角。Q1・Q2 の向き)と、直角の印 */
+const unit=(P,Q)=>{const dx=Q[0]-P[0],dy=Q[1]-P[1],L=Math.hypot(dx,dy)||1;return[dx/L,dy/L]};
+const arc=(P,Q1,Q2,r,c)=>{const u=unit(P,Q1),v=unit(P,Q2),s=u[0]*v[1]-u[1]*v[0]>0?1:0;return`<path d="M${f(P[0]+u[0]*r)} ${f(P[1]+u[1]*r)} A${r} ${r} 0 0 ${s} ${f(P[0]+v[0]*r)} ${f(P[1]+v[1]*r)}" fill="none" stroke="${c||INK}" stroke-width="${c?2:1.2}"/>`};
+const rmark=(P,Q1,Q2,s=9)=>{const u=unit(P,Q1),v=unit(P,Q2);return`<path d="M${f(P[0]+u[0]*s)} ${f(P[1]+u[1]*s)} L${f(P[0]+(u[0]+v[0])*s)} ${f(P[1]+(u[1]+v[1])*s)} L${f(P[0]+v[0]*s)} ${f(P[1]+v[1]*s)}" fill="none" stroke="${INK}" stroke-width="1.1"/>`};
+/* 角の二等分線の向きに、角の大きさの文字 */
+const angLab=(P,Q1,Q2,s,d,c)=>{const u=unit(P,Q1),v=unit(P,Q2),w=unit([0,0],[u[0]+v[0],u[1]+v[1]]),h=Math.acos(Math.max(-1,Math.min(1,u[0]*v[0]+u[1]*v[1])))/2;d=Math.min(56,Math.max(d,13/Math.sin(h||1)));return txt([P[0]+w[0]*d,P[1]+w[1]*d],s,{c})};   /* 角が小さいときは、文字を頂点から離す */
+const labO=(c,p,s,k,o)=>{const dx=p[0]-c[0],dy=p[1]-c[1],L=Math.hypot(dx,dy)||1;return txt([p[0]+dx/L*k,p[1]+dy/L*k],s,o)};
+const nv=s=>{if(!s)return 0;const m=/^(\d*)√(\d+)$/.exec(s);return m?(+(m[1]||1))*Math.sqrt(+m[2]):+s};
+/* 直角三角形 ABC(∠C＝90°。A が左下、C が右下、B が C の真上)。o.a＝BC，o.b＝CA，o.c＝AB の長さの文字、o.A＝∠A の文字、
+   o.ang＝∠A の大きさ(形を決める。なければ a と b から)、o.red＝赤くする辺('a'・'b'・'c') */
+F.rtri=(o={})=>{const ang=o.ang||Math.atan2(nv(o.a),nv(o.b))*180/Math.PI,t=Math.tan(ang*Math.PI/180),W=Math.min(150,88/t),H=W*t,x0=(220-W)/2,y0=H+24;
+ const A=[x0,y0],C=[x0+W,y0],B=[x0+W,y0-H],cen=[(A[0]+B[0]+C[0])/3,(A[1]+B[1]+C[1])/3],side={a:[B,C],b:[C,A],c:[A,B]};
+ let s='';['a','b','c'].forEach(k=>{const[P,Q]=side[k],red=o.red===k;s+=line(P,Q,red?{c:C1,w:2.6}:{});if(o[k])s+=labO(cen,add(P,Q,.5),o[k],12,{})});   /* 求める辺は赤い線だけ(問題文の BC・AC と見比べる) */
+ s+=rmark(C,A,B)+arc(A,C,B,18)+(o.A?angLab(A,C,B,o.A,34):'')+lab(cen,A,'A',10)+lab(cen,B,'B',10)+lab(cen,C,'C',10);
+ return svg(220,f(y0+20),s)};
+/* 三角形 ABC(o.A・o.B＝∠A・∠B の大きさで形を決める。BC が下)。o.s＝{a,b,c} 辺の長さの文字、o.g＝{A,B,C} 角の文字、
+   o.red＝赤くする辺('a'…)か角('A'…)、o.circ＝外接円もかく */
+F.tri=(o={})=>{const r=d=>d*Math.PI/180,A=r(o.A),B=r(o.B),Cn=Math.PI-A-B,a=Math.sin(A),c=Math.sin(Cn);
+ let P={B:[0,0],C:[a,0],A:[c*Math.cos(B),c*Math.sin(B)]};
+ const cx=a/2,cy=(A<Math.PI/2?1:-1)*Math.sqrt(Math.max(0,.25-cx*cx));
+ const xs=[P.A[0],P.B[0],P.C[0]],ys=[P.A[1],P.B[1],P.C[1]];if(o.circ){xs.push(cx-.5,cx+.5);ys.push(cy-.5,cy+.5)}
+ const mx=Math.min(...xs),Mx=Math.max(...xs),my=Math.min(...ys),My=Math.max(...ys),S=Math.min(176/(Mx-mx),(o.circ?112:96)/(My-my)),W=(Mx-mx)*S+44,Hh=(My-my)*S+44,
+  sc=p=>[22+(p[0]-mx)*S,Hh-22-(p[1]-my)*S];
+ P={A:sc(P.A),B:sc(P.B),C:sc(P.C)};const cen=[(P.A[0]+P.B[0]+P.C[0])/3,(P.A[1]+P.B[1]+P.C[1])/3],side={a:['B','C'],b:['C','A'],c:['A','B']},sv=o.s||{},gv=o.g||{};
+ let s=o.circ?circ(sc([cx,cy]),.5*S,{c:'#94a3b8'}):'';
+ ['a','b','c'].forEach(k=>{const[p,q]=side[k].map(n=>P[n]),red=o.red===k;s+=line(p,q,red?{c:C1,w:2.6}:{});const L=sv[k]||(red?k:'');if(L)s+=labO(cen,add(p,q,.5),L,12,red&&!sv[k]?{c:C1,it:1}:{})});
+ ['A','B','C'].forEach(k=>{const[q1,q2]=['A','B','C'].filter(n=>n!==k).map(n=>P[n]),red=o.red===k;if(gv[k]||red)s+=arc(P[k],q1,q2,15,red?C1:0);if(gv[k])s+=angLab(P[k],q1,q2,gv[k],30);s+=lab(cen,P[k],k,10)});
+ return svg(f(W),f(Hh),s)};
+/* 三角比の表の値(小数第5位を四捨五入) */
+F.tval=(fn,d)=>(Math.round(Math[fn](d*Math.PI/180)*1e4)/1e4).toFixed(4);
+/* 三角比の表の抜粋(rows＝角の一覧) */
+F.ttable=rows=>{const h=19,X=[28,82,138,192],H=h*(rows.length+1)+4;
+ let s=`<rect x="4" y="2" width="212" height="${H-4}" fill="none" stroke="${INK}" stroke-width="1.2"/>`+line([4,2+h],[216,2+h])+[55,110,165].map(x=>line([x,2],[x,H-2],{w:.8})).join('');
+ s+=['θ','sin θ','cos θ','tan θ'].map((t,k)=>txt([X[k],2+h/2],t,{it:k===0})).join('');
+ rows.forEach((d,j)=>{const y=2+h*(j+1.5);s+=txt([X[0],y],d+'°')+['sin','cos','tan'].map((fn,k)=>txt([X[k+1],y],F.tval(fn,d))).join('')});
+ return svg(220,H,s)};
 /* 検算用: 図の立体の頂点・辺・面の数 */
 F.count=key=>{const V=SOL[key](),fs=hull(V),e=fs.reduce((s,x)=>s+x.v.length,0)/2;return{v:V.length,e,f:fs.length}};
 return F})();

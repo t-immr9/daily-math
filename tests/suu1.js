@@ -110,6 +110,89 @@ for (const q of Q) {
   } catch (e) { ok('チェック中にエラー: ' + tag, false, e.message); }
 }
 
+// ---- 3b. 3学期(図形と計量)の答えを、問題文から別の計算(Math.sin など)で求め直して確かめる ----
+{
+  const R = Math.PI / 180, F = { sin: Math.sin, cos: Math.cos, tan: Math.tan };
+  const r4 = v => (Math.round(v * 1e4) / 1e4).toFixed(4);
+  const degs = s => s.replace(/°/g, '').split('，').map(Number);
+  const allVals = q => q.m === 'f' ? q.f.map(([n, d]) => val(n) / val(d)) : q.a.map(a => /°|，/.test(a) ? degs(a)[0] : val(a));
+  const expr = s => eval(s.replace(/(sin|cos|tan) (\d+)°/g, (_, f, d) => `Math.${f}(${d}*Math.PI/180)`).replace(/(\d) Math/g, '$1*Math').replace(/×/g, '*').replace(/＋/g, '+').replace(/−/g, '-'));
+  const side = s => val(s);
+  const NG = ['sin 52°', 'cos 20°', 'tan 46°', 'sin 46°', 'cos 75°', 'sin 130°', 'cos 175°', 'tan 115°', '0.9925', '0.6293', '7.1154', 'a＝6，A＝30°', 'b＝8，A＝60°，B＝45°',
+    'a＝5，c＝2√2，B＝135°', 'a＝3，b＝5，c＝7', 'b＝4，c＝3，A＝30°', 'cos A＝4/5', 'tan θ＝−√2', 'sin θ＝1/2', 'cos θ＝−1/√2', 'tan θ＝√3', 'BC＝√7', 'AB＝√13'];
+  let n3 = 0;
+  for (const q of Q.filter(q => q.t >= 'L' && q.t <= 'Y')) {
+    const tag = q.q, s = q.q, vs = allVals(q), v0 = vs[0];
+    let want = null, m;
+    try {
+      ok('3学期: 昨年度の考査の数値を使っていない: ' + tag, !NG.some(w => s === w || s.includes(w + ' ') || s.includes(w + '，') || s.endsWith(w)));
+      ok('3学期: 別の書き方も同じ値: ' + tag, vs.every(v => close(v, v0)));
+      if (q.t === 'L') {
+        m = /BC＝(\S+)，CA＝(\S+)，AB＝(\S+) のとき (sin|cos|tan) A$/.exec(s); const [a, b, c] = [m[1], m[2], m[3]].map(side);
+        ok('3学期: 直角三角形の3辺が三平方の定理を満たす: ' + tag, close(a * a + b * b, c * c));
+        want = { sin: a / c, cos: b / c, tan: a / b }[m[4]];
+      } else if (q.t === 'M' || (q.t === 'R')) want = expr(s);
+      else if (q.t === 'N' || (q.t === 'S' && !s.includes('□'))) {
+        if ((m = /^(sin|cos|tan) (\d+)°$/.exec(s))) {
+          const d = +m[2], w = F[m[1]](d * R), ac = d > 90 ? 180 - d : d, txt = (w < 0 ? '−' : '') + r4(Math.abs(w));
+          ok('3学期: 表の値と同じ: ' + tag, q.a[0] === txt, q.a[0] + ' / ' + txt);
+          ok('3学期: 図の表にその角の行がある: ' + tag, run(`FIG.ttable(${JSON.stringify(run(`Q.find(q=>q.id===${JSON.stringify(q.id)}).fig[1]`))})`).includes(r4(Math.abs(F[m[1]](ac * R)))));
+          want = +txt.replace('−', '-'); n3++; continue;
+        }
+        m = /^(sin|cos|tan) A＝([\d.]+)$/.exec(s); const hit = []; for (let d = 1; d <= 89; d++) if (r4(F[m[1]](d * R)) === m[2]) hit.push(d);
+        ok('3学期: 表で角が1つに決まり、答えと同じ: ' + tag, hit.length === 1 && hit[0] === degs(q.a[0])[0], JSON.stringify(hit)); n3++; continue;
+      } else if (q.t === 'O') {
+        m = /^(AB|AC)＝(\S+)，∠A＝(\d+)° のとき (BC|AC)$/.exec(s); const g = side(m[2]), A = +m[3] * R;
+        want = m[1] === 'AB' ? (m[4] === 'BC' ? g * Math.sin(A) : g * Math.cos(A)) : g * Math.tan(A);
+      } else if (q.t === 'P' || q.t === 'T') {
+        m = /^(A は鋭角|θ は鈍角)，(sin|cos|tan) [Aθ]＝(\S+) のとき (sin|cos|tan) [Aθ]$/.exec(s); const g = val(m[3]), ob = m[1] !== 'A は鋭角';
+        const t = m[2] === 'sin' ? (ob ? Math.PI - Math.asin(g) : Math.asin(g)) : m[2] === 'cos' ? Math.acos(g) : (ob ? Math.PI + Math.atan(g) : Math.atan(g));
+        ok('3学期: 角が問題文の範囲にある: ' + tag, ob ? t > Math.PI / 2 && t < Math.PI : t > 0 && t < Math.PI / 2);
+        want = F[m[4]](t);
+      } else if (q.t === 'Q' || q.t === 'S') {
+        const e = degs(q.a[0])[0];
+        if ((m = /^(sin|cos) (\d+)°＝(cos|sin) □$/.exec(s))) ok('3学期: 90°−A: ' + tag, close(F[m[1]](m[2] * R), F[m[3]](e * R)) && e <= 45);
+        else if ((m = /^tan (\d+)°＝1\/tan □$/.exec(s))) ok('3学期: 90°−A(tan): ' + tag, close(Math.tan(m[1] * R), 1 / Math.tan(e * R)) && e <= 45);
+        else { m = /^(sin|cos|tan) (\d+)°＝(−?)(sin|cos|tan) □$/.exec(s); ok('3学期: 180°−θ: ' + tag, m[1] === m[4] && close(F[m[1]](m[2] * R), (m[3] ? -1 : 1) * F[m[4]](e * R)) && e > 0 && e < 90); }
+        n3++; continue;
+      } else if (q.t === 'U') {
+        m = /^(sin|cos|tan) θ＝(\S+)$/.exec(s); const v = val(m[2]), sol = [];
+        for (let d = 0; d <= 180; d++) if (!(m[1] === 'tan' && d === 90) && close(F[m[1]](d * R), v)) sol.push(d);
+        ok('3学期: 角がすべて答えにある: ' + tag, sameSet(sol, degs(q.a[0])), sol.join(',')); n3++; continue;
+      } else if (q.t === 'V') {
+        if ((m = /^([abc])＝(\S+)，([ABC])＝(\d+)° のとき，外接円の半径 R$/.exec(s))) want = side(m[2]) / (2 * Math.sin(m[4] * R));
+        else {
+          m = /^([abc])＝(\S+)，([ABC])＝(\d+)°，([ABC])＝(\d+)° のとき ([abc])$/.exec(s); const ang = { [m[3]]: +m[4], [m[5]]: +m[6] };
+          ['A', 'B', 'C'].forEach(k => { if (!(k in ang)) ang[k] = 180 - Object.values(ang).reduce((p, c) => p + c, 0); });
+          want = side(m[2]) / Math.sin(ang[m[1].toUpperCase()] * R) * Math.sin(ang[m[7].toUpperCase()] * R);
+        }
+      } else if (q.t === 'W') {
+        m = /^([abc])＝(\S+)，([abc])＝(\S+)，([ABC])＝(\d+)° のとき ([abc])$/.exec(s); const x = side(m[2]), y = side(m[4]);
+        ok('3学期: 間の角と求める辺が対応: ' + tag, m[5].toLowerCase() === m[7] && ![m[1], m[3]].includes(m[7]));
+        want = Math.sqrt(x * x + y * y - 2 * x * y * Math.cos(m[6] * R));
+      } else if (q.t === 'X') {
+        m = /^a＝(\S+)，b＝(\S+)，c＝(\S+) のとき (cos )?([ABC])$/.exec(s); const S = { a: side(m[1]), b: side(m[2]), c: side(m[3]) }, k = m[5].toLowerCase(), [y, z] = ['a', 'b', 'c'].filter(n => n !== k);
+        const cv = (S[y] ** 2 + S[z] ** 2 - S[k] ** 2) / (2 * S[y] * S[z]);
+        if (m[4]) want = cv; else { ok('3学期: 余弦定理の角: ' + tag, close(Math.cos(degs(q.a[0])[0] * R), cv)); n3++; continue; }
+      } else if (q.t === 'Y') {
+        if ((m = /^1辺の長さが (\d+) の正三角形$/.exec(s))) want = Math.sqrt(3) / 4 * m[1] ** 2;
+        else {
+          m = /^([abc])＝(\S+)，([abc])＝(\S+)，(?:([ABC])＝(\d+)°|sin ([ABC])＝(\S+)|cos ([ABC])＝(\S+))$/.exec(s); const x = side(m[2]), y = side(m[4]);
+          const sn = m[6] ? Math.sin(m[6] * R) : m[8] ? val(m[8]) : Math.sqrt(1 - val(m[10]) ** 2), K = (m[5] || m[7] || m[9]).toLowerCase();
+          ok('3学期: 2辺とその間の角: ' + tag, ![m[1], m[3]].includes(K));
+          want = x * y * sn / 2;
+        }
+      }
+      ok('3学期: 答えが正しい: ' + tag, want !== null && close(want, v0), `${v0} / 計算 ${want}`); n3++;
+    } catch (e) { ok('3学期: 検算中にエラー: ' + tag, false, e.message); }
+  }
+  ok('3学期: 14単元・175問を検算した', n3 === 175 && new Set(Q.filter(q => q.t >= 'L' && q.t <= 'Y').map(q => q.t)).size === 14, n3 + '問');
+  // 有理化していない形(授業の形)で表示し、有理化した形も正解
+  ok('3学期: sin 45° は 1/√2 と表示し、√2/2 も正解', (() => { const q = Q.find(q => q.q === 'sin 45°' && q.t === 'M'); return q.f[0].join('/') === '1/√2' && q.f.some(z => z.join('/') === '√2/2'); })());
+  ok('3学期: 0°〜180° の単元で、答えが 0・±1 の問題は半分以下', (() => { const R2 = Q.filter(q => q.t === 'R'); return R2.filter(q => q.a && ['0', '1', '−1'].includes(q.a[0])).length * 2 <= R2.length; })());
+  ok('3学期: 角を求める単元で、0・±1 の式は半分以下', (() => { const U = Q.filter(q => q.t === 'U'); return U.filter(q => /＝(0|1|−1)$/.test(q.q)).length * 2 <= U.length; })());
+}
+
 // ---- 4. その単元のキーだけで答えを入力でき、正解になるか(全問・全部の書き方) ----
 const tokenize = (str, keys) => { const ks = [...keys, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '−'].sort((a, b) => b.length - a.length), out = []; let s = str.replace(/-/g, '−');
   while (s.length) { const k = ks.find(k => s.startsWith(k)); if (!k) return null; out.push(k); s = s.slice(k.length); } return out; };

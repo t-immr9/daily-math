@@ -124,6 +124,10 @@ function symbols() {
   // 大文字: 図形の科目(数学A)は点の名前で立体、ほかの科目は量の記号で斜体
   const s1 = load('suu1', { date: BASE, katex });
   c.ok('数学Iの判別式 D は斜体', s1.run(`tex('D')`) === 'D' && s1.run(`tex('Q₁＝10')`) === 'Q_{1}=10');
+  // 数学I の三角比(3学期): 三角形・辺・∠ の後ろの頂点は図形の名前で立体、sin A の A と a＝4，A＝30° の A は角の大きさで斜体
+  [['△ABC', '\\triangle \\mathrm{ABC}'], ['∠C＝90°', '\\angle \\mathrm{C}=90^{\\circ}'], ['BC＝5', '\\mathrm{BC}=5'], ['sin A＝BC/AB', '\\sin A=\\frac{\\mathrm{BC}}{\\mathrm{AB}}'],
+    ['A＝30°', 'A=30^{\\circ}'], ['2R＝8', '2R=8'], ['cos²A', '\\cos ^{2}A']].forEach(([s, want]) =>
+    c.ok('数学Iの三角比の表示: ' + s, s1.run(`tex(${J(s)})`) === want, s1.run(`tex(${J(s)})`)));
   c.ok('立方体ABCD−EFGH の「−」は名前のつなぎ', tex('ABCD−EFGH') === '\\mathrm{ABCD}{-}\\mathrm{EFGH}' && tex('AB−CD') === '\\mathrm{AB}{-}\\mathrm{CD}' && tex('a−b') === 'a-b');
   split.forEach(([s, want]) => c.ok('文と式の分け方: ' + s, J(parts(s)) === J(want), J(parts(s))));
   // KaTeX が読めないときは、今までの visual() の表示になる

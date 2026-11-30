@@ -47,7 +47,7 @@ function makeQuestions(u, t, g, rows, ins) {
       o.fig = fig;
       o.ch = ch;
       o.exact = !!ch;          // 選択肢のある問題は、並び順まで完全一致で判定する
-    }
+    } else if (fig) o.fig = fig;   // 図のない科目でも、図を書いた問題にだけ付ける(数学I 3学期の三角比。ほかの問題の形は変わらない)
     if (kai) o.kai = kai;      // 問題ごとの解説(図・選択肢・解説は、問題 ID に影響しない)
     if (betsu) o.betsu = betsu;   // 別解(ほかの解き方・別の見方)
     if (alts[0].includes('/')) {
@@ -438,7 +438,8 @@ function tex(v) {
     else if (m = /^[A-Z]+/.exec(v.slice(i))) {
       // 大文字: 図形の科目(SUBJECT.pointNames)では点・図形の名前なので立体(A、AB、ABC)。
       // ほかの科目では量の記号(判別式 D など)なので斜体。下付きが付く1文字(Q₁)も量の記号なので斜体
-      const quantity = !SUBJECT.pointNames || (m[0].length === 1 && v[i + 1] in SUB);
+      // ただし、ほかの科目でも 2文字以上の大文字(辺 BC、△ABC)と、∠・△ のすぐ後ろの大文字(∠C)は、図形の名前なので立体(数学I の三角比。sin A の A は角の大きさなので斜体)
+      const quantity = !SUBJECT.pointNames ? m[0].length === 1 && !(v[i - 1] && '∠△'.includes(v[i - 1])) : (m[0].length === 1 && v[i + 1] in SUB);
       if (quantity) { it.push({ t: c, a: true }); i++; }
       else {
         it.push({ t: `\\mathrm{${m[0]}}`, a: true });
